@@ -1,0 +1,24 @@
+{
+  "slug": "coupe",
+  "categorie": "glossaire",
+  "nom": "La Coupe",
+  "resume": "Le style personnel qui émerge quand les dérivations d'un mage convergent vers un motif reconnaissable — une signature qu'on peut identifier sans même voir le sort être lancé.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Nature": "Style personnel reconnaissable, issu de la convergence des dérivations",
+    "Se déclenche": "Progressivement, par accumulation — jamais à un instant précis"
+  },
+  "paragraphes": [
+    "Avec de la pratique, les dérivations d'un même mage, à travers des dizaines de sorts différents, finissent par converger vers un style reconnaissable — une manière de faire qui devient sienne au point qu'on peut l'identifier sans le voir lancer le sort lui-même. C'est ce qu'on appelle la Coupe.",
+    "La Coupe n'est pas un palier qu'on débloque à un instant précis, ni une compétence qu'on obtient après une révélation sur soi-même. C'est l'accumulation, année après année, de dérivations personnelles suffisamment cohérentes entre elles pour former un motif reconnaissable. Un mage peut ainsi passer des années à dériver des sorts sans même avoir conscience que sa Coupe existe déjà, avant qu'un jour, quelqu'un d'autre — souvent plus facilement que lui-même — la reconnaisse dans sa façon de se battre.",
+    "L'ancienne Égide de Vaereth a taillé la sienne dans le domaine des liens, jusqu'à savoir séparer une âme de son corps. Le conseiller d'Orynx a taillé la sienne dans la perception d'autrui, jusqu'à entendre les vibrations des âmes voisines. Reste une question ouverte dans le lore : une Coupe peut-elle changer au cours d'une vie — une piste suggérée par la trajectoire de Magnolia, mais non formalisée comme règle générale."
+  ],
+  "liens": [
+    "derivation",
+    "etoffe",
+    "piece-entiere",
+    "magnolia-bloodraven",
+    "conseiller-dorynx",
+    "egide-de-vaereth"
+  ]
+}

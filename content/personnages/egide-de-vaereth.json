@@ -1,0 +1,27 @@
+{
+  "slug": "egide-de-vaereth",
+  "categorie": "personnages",
+  "nom": "L'ancienne Égide de Vaereth",
+  "resume": "Contemporaine de Maeve et son alliée discrète, cette Égide sans nom connu a permis, grâce à son domaine des liens, l'accès à l'espace devenu les Prémisses.",
+  "affinite": "entre-deux",
+  "fiche": {
+    "Statut": "Ancienne Égide de Vaereth — identité inconnue",
+    "Affiliation": "Vaereth",
+    "Pouvoir": "Coupe taillée dans le domaine des liens, capable notamment de séparer une âme de son corps"
+  },
+  "paragraphes": [
+    "Le nom de cette Égide ne nous est pas parvenu, mais son rôle fut déterminant dans les événements qui ont façonné le présent du récit. Contemporaine de Maeve et s'entendant bien avec elle, elle est celle qui permit l'accès à un espace situé entre les dimensions — ce qui deviendra plus tard les Prémisses.",
+    "Grâce à son affinité avec le domaine des connexions et des liens, propre à Vaereth, elle aida Maeve et Yvain à trouver, ou peut-être à tisser elle-même, ce lieu où le regard des dieux ne portait pas — expliquant comment une Égide aussi surveillée que Maeve put entretenir une relation avec un mortel assez longtemps pour aller jusqu'à la transgression.",
+    "Sa Coupe, taillée dans le domaine de Vaereth, la rend notamment capable de séparer une âme de son corps : une âme ainsi séparée reste une Étoffe active, avec sa propre fiole, mais sans corps pour la porter ni signaler qu'elle est en train de se vider — un pouvoir aussi utile que redouté.",
+    "Son identité, son sort après le bannissement de Maeve et l'exil d'Yvain, et ce qu'elle sait peut-être encore aujourd'hui sur la nature véritable des Prémisses restent des questions ouvertes du lore."
+  ],
+  "liens": [
+    "vaereth",
+    "maeve",
+    "yvain",
+    "premisses",
+    "systeme-des-egides",
+    "etoffe",
+    "repli"
+  ]
+}

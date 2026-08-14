@@ -1,0 +1,21 @@
+{
+  "slug": "derivation",
+  "categorie": "glossaire",
+  "nom": "La dérivation",
+  "resume": "La traduction personnelle et intransmissible d'une ligne directrice — ce que chaque mage doit construire lui-même pour pouvoir réellement lancer un sort.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Nature": "Traduction personnelle et intransmissible d'une ligne directrice",
+    "Enseignable": "Non — seul un guidage vers sa propre dérivation est possible"
+  },
+  "paragraphes": [
+    "La dérivation est ce que chaque mage doit construire lui-même, à partir de la ligne directrice, pour pouvoir réellement lancer le sort. Personne ne peut l'enseigner directement, parce qu'elle dépend de la texture propre de l'Étoffe de celui qui l'exécute. Un professeur peut guider un élève vers sa propre dérivation, mais ne peut jamais la lui donner toute faite.",
+    "C'est vrai dès le premier exercice à l'académie : même un sortilège de base, pratiqué par des centaines d'étudiants chaque année, prend une forme légèrement différente dans les mains de chacun. Un élève débutant produit souvent une dérivation maladroite, proche de la ligne directrice qu'on lui a enseignée — ce qui donne l'impression, à tort, que la magie serait générique à ce stade. Elle ne l'est jamais vraiment : elle est simplement encore peu affirmée.",
+    "Avec de la pratique, les dérivations d'un même mage, à travers des dizaines de sorts différents, finissent par converger vers un style reconnaissable : la Coupe."
+  ],
+  "liens": [
+    "ligne-directrice",
+    "etoffe",
+    "coupe"
+  ]
+}

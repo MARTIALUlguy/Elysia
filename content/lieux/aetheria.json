@@ -1,0 +1,36 @@
+{
+  "slug": "aetheria",
+  "categorie": "lieux",
+  "nom": "Aetheria",
+  "resume": "Le monde de l'ordre, structuré autour de la Trame et de sept provinces, où la magie n'est jamais tout à fait uniforme puisqu'elle dépend, en dernier ressort, de l'Étoffe propre à chacun.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Type": "Monde, plan dimensionnel",
+    "Force dominante": "La Trame",
+    "Gouvernance": "Le Grand Conseil (les sept Archimages) et le système des Égides",
+    "Provinces": "Aethergard, Gaya, Sideria, Veridian, Orynx, Fabrica, Hydros"
+  },
+  "paragraphes": [
+    "Aetheria est un monde structuré, où la Trame est la source de toute magie. Elle n'a pas de présence physique — on ne peut ni la toucher ni la voir — mais elle imprègne l'ensemble du plan dimensionnel, un peu comme une couleur de fond imprègne toute une toile sans être elle-même un objet posé dessus. C'est ce qui permet à toute âme présente sur Aetheria de rester en contact avec elle, même sans magie active, et c'est aussi ce qui permet à la fiole d'Étoffe des mages de se régénérer avec le temps.",
+    "Sept provinces se partagent le territoire, chacune dirigée par un Archimage siégeant au Grand Conseil : Aethergard (théorie magique pure et phénomènes dimensionnels), Gaya (magie organique et croissance), Sideria (forges, artefacts et soldats), Veridian (jungle et cristaux vivants), Orynx (art et émotion), Fabrica (inventions et automates), et Hydros (routes maritimes et commerce).",
+    "Chaque province enseigne ses propres lignes directrices, mais aucune ne se lance telle quelle : chaque mage doit la traduire en une dérivation personnelle, propre à la texture de son âme. C'est cette nécessité qui rend la magie d'Aetheria beaucoup moins uniforme qu'elle ne le paraît de loin — même deux étudiants formés par le même Archimage ne lancent jamais un sort de façon strictement identique.",
+    "La société d'Aetheria repose sur une hiérarchie claire — le Grand Conseil des Archimages, et le système des Égides, des mortels choisis par les dieux pour incarner une part de leur pouvoir. Sa stabilité reste fragile : chaque province dépend des autres, et l'équilibre du monde entier tient en partie à la santé du panthéon qui l'a créé — notamment à la vacance, aujourd'hui préoccupante, du trône d'Aelion."
+  ],
+  "liens": [
+    "la-trame",
+    "grand-conseil",
+    "systeme-des-egides",
+    "etoffe",
+    "ligne-directrice",
+    "derivation",
+    "aethergard",
+    "gaya",
+    "sideria",
+    "veridian",
+    "orynx",
+    "fabrica",
+    "hydros",
+    "elysia",
+    "aelion"
+  ]
+}

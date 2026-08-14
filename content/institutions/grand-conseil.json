@@ -1,0 +1,28 @@
+{
+  "slug": "grand-conseil",
+  "categorie": "institutions",
+  "nom": "Le Grand Conseil",
+  "resume": "Les sept Archimages des provinces d'Aetheria, réunis en instance de gouvernance — et de surveillance du système des Égides.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Composition": "Les sept Archimages des provinces d'Aetheria",
+    "Rôle": "Gouvernance d'Aetheria, surveillance du système des Égides"
+  },
+  "paragraphes": [
+    "Le Grand Conseil réunit les sept Archimages d'Aetheria — Valerius (Aethergard), Agla (Gaya), l'Archimage non nommé de Sideria, Sildae (Veridian), Caeris (Orynx), Osian (Fabrica) et Thyren (Hydros) — dans une instance de gouvernance qui structure toute la société d'Aetheria.",
+    "Le Grand Conseil surveille également le système des Égides : c'est lui qui a le pouvoir de bannir ou d'emprisonner une Égide défaillante, comme ce fut le cas pour Maeve après sa transgression avec Yvain.",
+    "C'est ce même Grand Conseil que Valerius convoque en secret après le duel d'exhibition de Kaelen et Magnolia, jugeant que les implications dimensionnelles de leur lien dépassent le cadre d'un simple combat étudiant."
+  ],
+  "liens": [
+    "aetheria",
+    "valerius",
+    "agla",
+    "sildae",
+    "caeris",
+    "osian",
+    "thyren",
+    "archimage-de-sideria",
+    "systeme-des-egides",
+    "maeve"
+  ]
+}

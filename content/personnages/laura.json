@@ -1,0 +1,22 @@
+{
+  "slug": "laura",
+  "categorie": "personnages",
+  "nom": "Laura",
+  "resume": "La sœur de Kaelen, restée à Élysia — dont le souvenir, un soir de deuil, surgit dans le regard de Magnolia au moment décisif de l'incident du Parvis.",
+  "affinite": "elysia",
+  "fiche": {
+    "Statut": "Sœur de Kaelen",
+    "Origine": "Élysia"
+  },
+  "paragraphes": [
+    "Laura est la sœur de Kaelen. Elle n'apparaît dans les documents sources qu'à travers un souvenir : lors de l'incident du Parvis, alors que Kaelen s'apprête à frapper Magnolia en pleine crise, il voit dans les yeux de celle-ci le reflet de Laura, le soir de la mort de leur père — un instant qui le fait reculer et l'épargner.",
+    "C'est ce souvenir précis, et lui seul, que les documents sources rattachent à Laura ; sa vie à Élysia, sa relation avec Kaelen et son sort pendant l'absence de son frère restent des questions ouvertes."
+  ],
+  "notesManquantes": "Les documents sources ne donnent aucun autre détail sur Laura que cette mention lors de l'incident du Parvis.",
+  "liens": [
+    "kaelen",
+    "pere-de-kaelen",
+    "incident-du-parvis",
+    "magnolia-bloodraven"
+  ]
+}

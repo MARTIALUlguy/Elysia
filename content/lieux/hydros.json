@@ -1,0 +1,22 @@
+{
+  "slug": "hydros",
+  "categorie": "lieux",
+  "nom": "Hydros",
+  "resume": "Province des routes maritimes et du commerce, qui relie entre elles les sept provinces d'Aetheria.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Type": "Province d'Aetheria",
+    "Spécialité": "Routes maritimes, commerce",
+    "Archimage": "Thyren",
+    "Rôle": "Connecte les provinces"
+  },
+  "paragraphes": [
+    "Hydros est la province d'Aetheria consacrée aux routes maritimes et au commerce, sous l'autorité de l'Archimage Thyren. Sa fonction est de connecter les sept provinces entre elles, assurant la circulation des échanges à travers l'empire."
+  ],
+  "notesManquantes": "Les documents sources ne détaillent pas davantage la géographie ou la culture d'Hydros au-delà de ce rôle.",
+  "liens": [
+    "aetheria",
+    "thyren",
+    "grand-conseil"
+  ]
+}

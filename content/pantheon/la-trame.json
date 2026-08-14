@@ -1,0 +1,29 @@
+{
+  "slug": "la-trame",
+  "categorie": "pantheon",
+  "nom": "La Trame",
+  "resume": "L'entité primordiale, infinie et unifiée, d'où tout émane et où tout retourne — l'ordre absolu, source de la magie d'Aetheria et destination finale de toute âme.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Nature": "Entité primordiale, infinie et unifiée",
+    "Représente": "L'ordre absolu, l'harmonie parfaite, l'équilibre originel",
+    "Présence": "Imprègne l'ensemble du plan dimensionnel d'Aetheria — non localisable, non tangible"
+  },
+  "paragraphes": [
+    "Au commencement, il n'y avait que la Trame : une entité primitive, infinie et unifiée, contenant toute existence, toute conscience, toute matière et toute énergie. Elle est à la fois tout et rien — un tissu divin d'où tout émane et où tout retourne.",
+    "Au fil d'un temps immémorial, des fragments de la Trame développèrent une volonté propre : ce fut la naissance des dieux, qui vécurent en harmonie en son sein jusqu'à l'apparition du Voile. Pour isoler cette menace, une partie de la Trame fut fracturée par les dieux, donnant naissance au concept même d'espace et à une infinité de dimensions — la majorité des dieux perdant leur conscience dans l'opération pour retourner s'y fondre et la stabiliser.",
+    "Sur Aetheria, la Trame n'est pas un endroit qu'on visite ni une réserve qu'on va puiser au loin : elle est présente sur l'ensemble du plan dimensionnel, de la même manière qu'une couleur de fond imprègne toute une toile sans être elle-même un objet posé sur cette toile. C'est ce qui permet à la fiole d'Étoffe de tout mage de se remplir avec le temps, et c'est vers elle que se dissout, lentement, toute âme entrée en Repli sur ce monde.",
+    "Certaines des dimensions nées de la fracturation originelle ont conservé un infime fragment de la Trame en leur sein ; d'autres n'en ont hérité aucun — une différence invisible à l'œil, mais qui détermine le sort d'une âme repliée loin d'Aetheria."
+  ],
+  "liens": [
+    "le-voile",
+    "aetheria",
+    "aelion",
+    "ithariel",
+    "vaereth",
+    "nyxthar",
+    "fiole",
+    "repli",
+    "etoffe"
+  ]
+}

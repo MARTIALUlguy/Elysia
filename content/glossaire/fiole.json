@@ -1,0 +1,25 @@
+{
+  "slug": "fiole",
+  "categorie": "glossaire",
+  "nom": "La fiole",
+  "resume": "L'image de la réserve d'Étoffe active d'un mage : elle se vide à l'usage et se remplit près de la Trame — jusqu'à ce qu'un épuisement total la brise.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Nature": "Métaphore de la réserve d'Étoffe active d'un mage",
+    "Usage courant": "Se vide à l'usage, se remplit près de la Trame",
+    "Épuisement total": "Provoque le Repli"
+  },
+  "paragraphes": [
+    "L'image la plus fidèle pour comprendre comment l'Étoffe se comporte au fil du temps est celle d'une fiole. Chaque sort y puise : un usage modéré la vide partiellement, puis, tant que le mage se trouve sur Aetheria, là où la Trame imprègne le plan dimensionnel, elle se remplit à nouveau, petit à petit. Un mage n'a donc jamais besoin de gérer sa magie comme une ressource qui s'épuise pour toujours à chaque combat : c'est une ressource vivante, qui se repose et se régénère, à condition de rester dans le rayonnement de la Trame.",
+    "Si un mage vide entièrement sa fiole — jusqu'à la dernière goutte — elle ne se remplit plus : elle se brise. C'est l'entrée dans le Repli, l'état où l'âme, privée de toute Étoffe active, se referme sur elle-même.",
+    "Loin d'Aetheria — à Élysia, dans le Voile, ou dans une dimension sans lien avec la Trame — ce remplissage naturel ne peut plus se produire de la même manière, faute de Trame environnante pour l'alimenter. Utiliser sa magie en dehors d'Aetheria deviendrait donc un pari sans filet, chaque sort dépensé là-bas pouvant ne jamais se reconstituer avant le retour."
+  ],
+  "notesManquantes": "Ce que devient précisément le remplissage de la fiole hors d'Aetheria — un arrêt total ou un simple ralentissement — est une conséquence logique proposée mais explicitement non confirmée comme canon dans les documents sources.",
+  "liens": [
+    "etoffe",
+    "repli",
+    "la-trame",
+    "aetheria",
+    "elysia"
+  ]
+}

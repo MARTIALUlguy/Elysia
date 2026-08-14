@@ -1,0 +1,39 @@
+{
+  "slug": "kaelen",
+  "categorie": "personnages",
+  "nom": "Kaelen",
+  "resume": "Astralin de 18 ans venu des ruines d'Élysia, invoqué accidentellement à Aethergard par Magnolia Bloodraven — et porteur, sans le savoir, de l'âme de Yvain à travers l'Astralithe qui l'a transformé.",
+  "affinite": "elysia",
+  "fiche": {
+    "Âge": "18 ans",
+    "Statut": "Astralin, involontairement porteur de l'âme de Yvain",
+    "Origine": "Élysia",
+    "Pouvoir": "Matière Stellaire, issue de l'Astralithe",
+    "Affiliation": "Aucune formelle — combattant des ruines d'Élysia, aujourd'hui élève surveillé de l'Académie Aethergard",
+    "Lien singulier": "Lien d'âme bidirectionnel avec Magnolia Bloodraven"
+  },
+  "paragraphes": [
+    "Kaelen a grandi à Élysia, monde en ruines où il combat déjà à 18 ans pour survivre. Quatre ans avant le début du récit, il tue l'Impératrice Kallista, mettant fin au règne qu'elle avait bâti sur l'exploitation de l'Astralithe — sans que les documents sources ne précisent les circonstances exactes de cet affrontement.",
+    "Le jour où commence le récit, en plein combat dans les ruines d'Élysia, il est arraché à son monde par une invocation accidentelle : Magnolia Bloodraven, étudiante de l'Académie Aethergard, le fait apparaître sans le vouloir. Désespéré, Kaelen tente de se suicider dans les Prémisses pour briser ce lien inconnu — sans succès, le lien étant indestructible. Il rencontre ensuite Valerius, Archimage d'Aethergard, devant qui il démontre sa Matière Stellaire, une énergie cristalline noire et violette. Valerius juge son retour impossible pour l'instant et entreprend d'étudier son origine.",
+    "Peu après survient l'incident du Parvis : en pleine crise, Kaelen menace Magnolia de son épée ; elle tente un sort de protection qu'il contourne grâce à sa vitesse surhumaine. Au moment de frapper, il voit dans ses yeux le reflet de sa sœur Laura, le soir de la mort de leur père — un souvenir qui le fait reculer. Il l'épargne, mais est placé en cellule de confinement sous surveillance.",
+    "Sous la tutelle de Valerius, Kaelen étudie la magie de téléportation et la structure d'Aetheria ; il découvre que les Prémisses peuvent stocker des objets ou des personnes pendant une courte durée, sans qu'il contrôle où elles sont ensuite renvoyées. Il propose un duel d'exhibition contre Damian, étudiant de Sideria, avec Magnolia à ses côtés — l'occasion d'activer les Prémisses en conditions réelles pour la première fois, et d'en sortir vainqueur. Le confinement de Kaelen est levé ; Valerius, impressionné mais méfiant, convoque en secret les sept Archimages.",
+    "Aujourd'hui, l'objectif de Kaelen reste de rentrer à Élysia pour protéger sa famille — un projet bloqué par son lien avec Magnolia, dont la rupture tuerait les deux consciences. L'hypothèse de Valerius veut qu'il soit une anomalie dimensionnelle liée à la vacance du trône d'Aelion, puisque Maeve était son Égide et que Yvain, dont l'âme réside en lui via l'Astralithe, lui était lié. Avec Magnolia et l'âme de Yvain qu'il porte, Kaelen cherche désormais un moyen d'ouvrir un portail interdimensionnel vers le Voile, afin de libérer Maeve et restaurer l'équilibre cosmique. Il est, à ce jour, le seul à pouvoir accéder aux Prémisses et y emmener quelqu'un d'autre, par contact physique direct — un héritage qui semble lui venir de la familiarité de Yvain avec cet espace."
+  ],
+  "liens": [
+    "magnolia-bloodraven",
+    "elysia",
+    "astralithe",
+    "matiere-stellaire",
+    "premisses",
+    "valerius",
+    "kallista",
+    "damian",
+    "laura",
+    "pere-de-kaelen",
+    "yvain",
+    "maeve",
+    "aelion",
+    "academie-aethergard",
+    "entretissage"
+  ]
+}

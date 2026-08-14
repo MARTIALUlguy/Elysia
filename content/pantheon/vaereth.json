@@ -1,0 +1,23 @@
+{
+  "slug": "vaereth",
+  "categorie": "pantheon",
+  "nom": "Vaereth",
+  "resume": "Le dieu qui tisse les liens entre toutes choses — relations, causes à effets, équilibre cosmique — et dont l'ancienne Égide permit, en secret, la naissance des Prémisses.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Domaine": "Les liens et le destin",
+    "Contribution": "Tisse les liens entre toutes choses — fils du destin, connexions cosmiques",
+    "Héritage": "Relations, causes à effets, équilibre cosmique"
+  },
+  "paragraphes": [
+    "Vaereth est l'un des quatre dieux fondateurs. Sa contribution à la création du monde matériel fut de tisser les liens entre toutes choses — les fils du destin, les connexions cosmiques — léguant au monde les relations, les causes à effets et l'équilibre cosmique.",
+    "C'est parce que son domaine est celui des liens et des connexions qu'il n'est pas étonnant que son ancienne Égide ait été, de toutes les Égides, celle capable de tisser — ou simplement de trouver — un espace hors de la vue divine : ce qui deviendra plus tard les Prémisses, où Maeve et Yvain purent vivre leur relation interdite."
+  ],
+  "liens": [
+    "egide-de-vaereth",
+    "premisses",
+    "aelion",
+    "ithariel",
+    "nyxthar"
+  ]
+}

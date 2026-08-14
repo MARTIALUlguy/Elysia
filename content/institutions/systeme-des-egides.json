@@ -1,0 +1,25 @@
+{
+  "slug": "systeme-des-egides",
+  "categorie": "institutions",
+  "nom": "Le système des Égides",
+  "resume": "Des mortels choisis par les dieux pour incarner une partie de leur pouvoir sur le plan matériel — en échange d'une longévité accrue, et sous une règle stricte qui ne tolère aucune transgression.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Nature": "Mortels choisis par les dieux pour incarner une partie de leur pouvoir divin",
+    "Contrepartie": "Longévité accrue, capacités surpassant les limites humaines",
+    "Règle stricte": "Interdiction de céder une partie de son pouvoir à un mortel",
+    "Surveillance": "Le Grand Conseil"
+  },
+  "paragraphes": [
+    "Les dieux ne pouvant agir directement sur le monde matériel, ils créèrent le système des Égides : des mortels choisis pour incarner une partie de leur pouvoir divin. Un mortel choisi par un dieu devient son Égide, incarne une partie de son pouvoir, et doit accomplir sa volonté — en échange d'une longévité accrue et de capacités surpassant les limites humaines.",
+    "Une règle stricte encadre ce lien : il est formellement interdit à une Égide de donner une partie de son pouvoir à un mortel. Un Égide défaillant peut être banni ou emprisonné par le Grand Conseil — le sort qui frappa Maeve, ancienne Égide d'Aelion, après sa transgression avec Yvain.",
+    "Toutes les Égides ne sont pas connues : l'ancienne Égide de Vaereth, contemporaine de Maeve, reste par exemple une figure sans nom, dont l'identité et le sort restent des questions ouvertes du lore."
+  ],
+  "liens": [
+    "grand-conseil",
+    "maeve",
+    "egide-de-vaereth",
+    "aelion",
+    "vaereth"
+  ]
+}

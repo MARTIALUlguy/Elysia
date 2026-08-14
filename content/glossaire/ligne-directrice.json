@@ -1,0 +1,20 @@
+{
+  "slug": "ligne-directrice",
+  "categorie": "glossaire",
+  "nom": "La ligne directrice",
+  "resume": "Le principe général et enseignable d'un sort — ce que chaque province apprend à ses élèves, mais qui ne se lance jamais telle quelle.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Nature": "Principe général et théorique d'une action magique",
+    "Où l'apprend-on": "Dans les provinces et les académies d'Aetheria"
+  },
+  "paragraphes": [
+    "La ligne directrice est ce qu'enseignent les provinces et les académies : le principe général d'une action magique — ce qu'un sort de guérison doit accomplir, la logique qui permet à un bouclier de tenir, la structure théorique d'une immobilisation. Une ligne directrice se transmet, se documente, s'écrit dans un manuel. Elle décrit un but et une théorie, jamais un geste précis.",
+    "Aucune ligne directrice ne se lance telle quelle : chaque mage doit la traduire en une dérivation personnelle, propre à la texture de son âme, avant de pouvoir réellement l'exécuter."
+  ],
+  "liens": [
+    "derivation",
+    "etoffe",
+    "academie-aethergard"
+  ]
+}

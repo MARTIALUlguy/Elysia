@@ -1,0 +1,47 @@
+import type { Metadata } from "next";
+import { Cinzel, Cormorant_Garamond } from "next/font/google";
+import "./globals.css";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+
+const cinzel = Cinzel({
+  subsets: ["latin"],
+  weight: ["400", "600", "700"],
+  variable: "--font-cinzel",
+  display: "swap",
+});
+
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-cormorant",
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  title: {
+    default: "Aetheria & Élysia — Wiki",
+    template: "%s — Aetheria & Élysia",
+  },
+  description:
+    "Le wiki de l'univers d'Aetheria et Élysia : personnages, lieux, panthéon, institutions, glossaire du pouvoir et chronologie.",
+};
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html lang="fr" className={`${cinzel.variable} ${cormorant.variable}`}>
+      <body className="font-body text-lg antialiased">
+        <div className="flex min-h-screen flex-col">
+          <Header />
+          <main className="flex-1">{children}</main>
+          <Footer />
+        </div>
+      </body>
+    </html>
+  );
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "sideria",
+  "categorie": "lieux",
+  "nom": "Sideria",
+  "resume": "Province des forges, des artefacts et des soldats, qui protège l'empire d'Aetheria — et province d'origine de Damian.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Type": "Province d'Aetheria",
+    "Spécialité": "Forges, artefacts, soldats",
+    "Archimage": "Non nommé dans les documents sources",
+    "Rôle": "Protège l'empire"
+  },
+  "paragraphes": [
+    "Sideria est la province d'Aetheria consacrée aux forges, aux artefacts et à la formation des soldats, chargée de la protection de l'empire. C'est la province d'origine de Damian, adversaire de Kaelen et Magnolia lors du duel d'exhibition."
+  ],
+  "notesManquantes": "Le nom de l'Archimage de Sideria n'est pas précisé dans les documents sources (indiqué par un « ? » dans le tableau des provinces).",
+  "liens": [
+    "aetheria",
+    "archimage-de-sideria",
+    "damian",
+    "grand-conseil"
+  ]
+}

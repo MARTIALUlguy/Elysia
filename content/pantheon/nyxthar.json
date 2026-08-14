@@ -1,0 +1,23 @@
+{
+  "slug": "nyxthar",
+  "categorie": "pantheon",
+  "nom": "Nyxthar",
+  "resume": "Le dieu qui crée le temps et la mort, permettant à toute âme de retourner un jour à la Trame — le cycle qui fait de la mort naturelle un retour, non une fin.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Domaine": "Le temps et la mort",
+    "Contribution": "Crée le temps et la mort, permettant aux âmes de retourner à la Trame",
+    "Héritage": "Évolution, finitude, renaissance"
+  },
+  "paragraphes": [
+    "Nyxthar est l'un des quatre dieux fondateurs. Sa contribution à la création du monde matériel fut de créer le temps et la mort, permettant aux âmes de retourner à la Trame une fois leur vie achevée — léguant au monde l'évolution, la finitude et la renaissance.",
+    "C'est grâce à lui que la mort n'est pas, dans cet univers, une fin en soi mais un retour : le cycle que suit toute âme repliée sur Aetheria, se dissolvant progressivement jusqu'à rejoindre la Trame globale."
+  ],
+  "liens": [
+    "la-trame",
+    "repli",
+    "aelion",
+    "ithariel",
+    "vaereth"
+  ]
+}

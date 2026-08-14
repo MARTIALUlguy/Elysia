@@ -1,0 +1,23 @@
+{
+  "slug": "le-voile",
+  "categorie": "pantheon",
+  "nom": "Le Voile",
+  "resume": "L'antithèse absolue de la Trame : une vacuité semi-consciente et assoiffée de destruction, qui se nourrit de l'énergie dépensée contre elle — et la prison de Maeve depuis 221 ans.",
+  "affinite": "elysia",
+  "fiche": {
+    "Nature": "Vacuité totale, animée par une semi-conscience bestiale",
+    "Représente": "Le chaos pur, l'entropie absolue",
+    "Particularité": "Se nourrit de l'énergie dépensée contre lui"
+  },
+  "paragraphes": [
+    "Le Voile est l'antithèse absolue de la Trame : une vacuité totale, animée par une semi-conscience bestiale assoiffée de destruction. Là où la Trame crée, unit et préserve, le Voile consume, efface et dévore. Il représente le chaos pur, l'entropie absolue, la force qui menace d'anéantir toute existence pour ne laisser que le néant.",
+    "Il s'avéra une force aussi primitive et indestructible que la Trame elle-même : chaque attaque des dieux contre lui le renforçait, puisqu'il se nourrissait de l'énergie dépensée à son encontre. Pour l'isoler, les dieux inventèrent l'espace, fracturèrent une partie de la Trame en une infinité de dimensions, et enfermèrent le Voile dans l'une d'elles — au prix de la conscience de la majorité d'entre eux.",
+    "C'est dans cette dimension que Maeve, ancienne Égide d'Aelion, fut bannie il y a 221 ans après sa transgression avec Yvain. Elle y survit en canalisant un fragment de son pouvoir divin, luttant sans relâche contre une force qui tente sans cesse de l'absorber — le Voile restant, aujourd'hui encore, hostile et semi-conscient, cherchant à consumer toute énergie divine qui s'y trouve."
+  ],
+  "liens": [
+    "la-trame",
+    "maeve",
+    "fracturation-de-la-trame",
+    "aelion"
+  ]
+}

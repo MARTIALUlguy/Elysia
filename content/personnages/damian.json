@@ -1,0 +1,26 @@
+{
+  "slug": "damian",
+  "categorie": "personnages",
+  "nom": "Damian",
+  "resume": "Étudiant de la province de Sideria, adversaire de Kaelen et Magnolia lors du duel d'exhibition qui révéla la Matière Stellaire et les Prémisses au grand jour de l'Académie.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Statut": "Étudiant, province de Sideria",
+    "Origine": "Aetheria",
+    "Affiliation": "Sideria",
+    "Pouvoir": "Pièges dérivés — Vinculum (immobilisation), Laceum (désorientation)",
+    "Familier": "Kael, un dragon de foudre"
+  },
+  "paragraphes": [
+    "Damian est un étudiant de la province de Sideria, spécialisée dans les forges, les artefacts et les soldats. Kaelen le choisit comme adversaire pour un duel d'exhibition, avec Magnolia à ses côtés, dans l'espoir d'obtenir davantage de liberté et l'accès aux archives dimensionnelles de l'Académie.",
+    "Pendant le combat, Damian active des pièges de Vinculum, qui immobilisent, et de Laceum, qui désoriente, tandis que son familier Kael, un dragon de foudre, décharge de l'électricité pour briser les défenses adverses.",
+    "Il perd finalement le duel face à Kaelen et Magnolia, qui exploitent pour la première fois les Prémisses en conditions réelles pour retourner la situation."
+  ],
+  "liens": [
+    "sideria",
+    "kael-dragon",
+    "kaelen",
+    "magnolia-bloodraven",
+    "duel-dexhibition"
+  ]
+}

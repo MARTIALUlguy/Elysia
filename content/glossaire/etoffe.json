@@ -1,0 +1,25 @@
+{
+  "slug": "etoffe",
+  "categorie": "glossaire",
+  "nom": "L'Étoffe",
+  "resume": "La matière de l'âme, propre à chaque individu, forgée par Ithariel — ce que travaille un mage d'Aetheria quand il lance un sort, sans rien demander à personne d'autre que lui-même.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Nature": "Matière d'âme, propre à chaque individu",
+    "Origine": "Forgée par Ithariel",
+    "Point d'ancrage typique": "Les mains — parfois les yeux ou la voix"
+  },
+  "paragraphes": [
+    "L'Étoffe est le nom donné à la matière d'âme, une fois qu'on cesse de la considérer comme une abstraction et qu'on commence à la traiter comme quelque chose qu'on peut plier, tirer, tailler.",
+    "C'est une matière vivante, propre à chaque individu, capable de prendre une forme active hors du corps par un point d'ancrage — le plus souvent les mains, parfois les yeux ou la voix selon la personne. Un mage qui la façonne ne demande rien à personne : il travaille directement ce dont il est fait.",
+    "Puisque chaque âme est unique dès sa forge par Ithariel, l'Étoffe de chaque mage a sa propre texture — c'est cette texture qui rend nécessaire la dérivation personnelle de toute ligne directrice, et qui, accumulée au fil du temps, finit par former la Coupe. C'est aussi cette texture qui, chez Magnolia, porte une impureté rare : un fragment du mana de Maeve, cousu dans sa propre Étoffe."
+  ],
+  "liens": [
+    "ithariel",
+    "fiole",
+    "coupe",
+    "derivation",
+    "ligne-directrice",
+    "magnolia-bloodraven"
+  ]
+}

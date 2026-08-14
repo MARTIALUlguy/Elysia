@@ -1,0 +1,15 @@
+{
+  "slug": "amour-de-maeve-et-yvain",
+  "categorie": "chronologie",
+  "nom": "L'amour de Maeve et Yvain",
+  "ordre": 7,
+  "epoque": "Transgression",
+  "resume": "Maeve, Égide d'Aelion, tombe amoureuse du mortel Yvain — et trouve, grâce à l'ancienne Égide de Vaereth, un espace hors du regard des dieux pour vivre ce lien interdit.",
+  "affinite": "entre-deux",
+  "paragraphes": [
+    "Maeve était l'Égide d'Aelion, le dieu de la matière. Elle tomba amoureuse d'Yvain, un mortel — une relation à haut risque pour une Égide sous la surveillance constante du Grand Conseil et des dieux eux-mêmes.",
+    "L'ancienne Égide de Vaereth, qui connaissait Maeve et s'entendait bien avec elle, l'aida — grâce à son affinité avec le domaine des connexions et des liens — à trouver, ou peut-être à tisser elle-même, un espace situé entre les dimensions, un lieu où le regard des dieux ne portait pas. Cet espace deviendra plus tard connu sous le nom des Prémisses.",
+    "C'est là que Maeve et Yvain purent vivre leur relation loin de toute surveillance, pendant un temps suffisamment long pour que les choses aillent jusqu'à la transgression."
+  ],
+  "liens": ["maeve", "yvain", "egide-de-vaereth", "premisses", "aelion", "vaereth"]
+}

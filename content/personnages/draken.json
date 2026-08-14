@@ -1,0 +1,21 @@
+{
+  "slug": "draken",
+  "categorie": "personnages",
+  "nom": "Draken",
+  "resume": "Maître d'armes de l'Académie Aethergard, l'un des rares à traiter Kaelen avec respect dès son arrivée.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Statut": "Maître d'armes",
+    "Origine": "Aetheria",
+    "Affiliation": "Académie Aethergard"
+  },
+  "paragraphes": [
+    "Draken est le maître d'armes de l'Académie Aethergard. Il fait partie des personnages clés associés à l'Académie aux côtés de Valerius et Magnolia, et se montre respectueux envers Kaelen malgré la méfiance générale qui entoure son arrivée."
+  ],
+  "notesManquantes": "Les documents sources ne détaillent pas davantage son rôle, sa spécialité de combat ou son passé au-delà de cette mention.",
+  "liens": [
+    "academie-aethergard",
+    "kaelen",
+    "valerius"
+  ]
+}

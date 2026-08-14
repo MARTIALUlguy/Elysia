@@ -1,0 +1,14 @@
+{
+  "slug": "chute-de-kallista",
+  "categorie": "chronologie",
+  "nom": "Chute de Kallista",
+  "ordre": 14,
+  "epoque": "Il y a 4 ans",
+  "resume": "Kaelen tue l'Impératrice Kallista, mettant fin à son règne — quatre ans avant le début du récit.",
+  "affinite": "elysia",
+  "paragraphes": [
+    "Quatre ans avant le début du récit, Kaelen tue Kallista, mettant fin à son règne impérial sur Élysia. Les documents sources ne précisent pas les circonstances exactes de cet affrontement.",
+    "Depuis, Élysia n'a plus de gouvernement central : le monde retombe dans l'anarchie des groupes armés, des factions d'Astralins et des solitaires."
+  ],
+  "liens": ["kallista", "kaelen", "regne-de-kallista", "factions-delysia"]
+}

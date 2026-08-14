@@ -1,0 +1,16 @@
+{
+  "slug": "duel-dexhibition",
+  "categorie": "chronologie",
+  "nom": "Le duel d'exhibition contre Damian",
+  "ordre": 18,
+  "epoque": "Adaptation",
+  "resume": "Kaelen et Magnolia affrontent Damian et son dragon Kael — première activation réelle des Prémisses, et record de puissance pour une déflagration d'Étoffe.",
+  "affinite": "entre-deux",
+  "paragraphes": [
+    "Kaelen propose un duel d'exhibition contre Damian, étudiant de Sideria, avec Magnolia à ses côtés — l'enjeu étant de gagner en liberté et en accès aux archives dimensionnelles. Damian active des pièges de Vinculum (immobilisation) et de Laceum (désorientation), tandis que Kael, son dragon de foudre, décharge de l'électricité pour briser leurs défenses.",
+    "Kaelen active les Prémisses pour la première fois en conditions réelles : il y ancre son épée, y transporte Magnolia, et dissimule leurs mouvements dans un nuage de poussière pour aveugler Valerius, qui observe le combat.",
+    "Magnolia libère alors une déflagration de mana violacé d'une puissance supérieure aux standards académiques, stabilisée par sa synchronisation avec les pulsations de Kaelen — un record de puissance pour une déflagration étudiante. Kaelen et Magnolia remportent le duel.",
+    "Les conséquences sont immédiates : Kaelen est soigné par Valerius d'un sort dérivé de la ligne directrice Cura, Magnolia est hospitalisée pour des brûlures internes. Valerius lève le confinement de Kaelen et lui offre un uniforme adapté."
+  ],
+  "liens": ["kaelen", "magnolia-bloodraven", "damian", "kael-dragon", "premisses", "valerius", "ligne-directrice"]
+}

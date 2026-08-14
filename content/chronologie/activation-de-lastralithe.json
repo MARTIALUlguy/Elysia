@@ -1,0 +1,13 @@
+{
+  "slug": "activation-de-lastralithe",
+  "categorie": "chronologie",
+  "nom": "Activation de l'Astralithe",
+  "ordre": 11,
+  "epoque": "Naissance de l'Astralithe",
+  "resume": "Des siècles plus tard, des scientifiques d'Élysia activent l'Astralithe par des tests — déclenchant une cascade de conséquences qui transformera tout le monde.",
+  "affinite": "elysia",
+  "paragraphes": [
+    "Des siècles après sa création par Yvain, des scientifiques d'Élysia activèrent l'Astralithe par des tests. Les conséquences furent en cascade : naissance des Astralins, humains transformés par le minéral, chasse aux Astralins considérés comme une menace, puis avènement de l'Impératrice Kallista, qui exploita l'Astralithe pour dominer Élysia."
+  ],
+  "liens": ["astralithe", "astralins", "kallista", "elysia"]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "aelion",
+  "categorie": "pantheon",
+  "nom": "Aelion",
+  "resume": "Le dieu qui matérialise la matière à partir de la Trame — corps physiques, roches, montagnes, océans — et dont le trône est vacant depuis le bannissement de son Égide, Maeve.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Domaine": "La matière",
+    "Contribution": "Matérialise la matière à partir de la Trame",
+    "Héritage": "Corps physique, roches, montagnes, océans",
+    "État du trône": "Vacant depuis le bannissement de Maeve, son ancienne Égide"
+  },
+  "paragraphes": [
+    "Aelion est l'un des quatre dieux fondateurs qui se réveillèrent après l'isolement du Voile, dans une dimension vide et silencieuse. Face à ce monde désert, il apporta sa pièce essentielle à la création du monde matériel : matérialiser la matière à partir de la Trame, donnant naissance aux corps physiques, aux roches, aux montagnes et aux océans.",
+    "Maeve fut son Égide, choisie pour incarner une part de son pouvoir divin sur le plan matériel — jusqu'à ce qu'elle tombe amoureuse du mortel Yvain et lui cède une partie de ce pouvoir, une transgression qui lui valut le bannissement dans le Voile.",
+    "Le trône d'Aelion reste vacant depuis lors. Selon l'hypothèse de Valerius, cette vacance serait directement liée à l'anomalie dimensionnelle que représente Kaelen, et sa résolution — par la libération de Maeve ou la désignation d'un nouvel Égide — pourrait être nécessaire pour stabiliser les frontières entre les mondes."
+  ],
+  "liens": [
+    "la-trame",
+    "maeve",
+    "systeme-des-egides",
+    "ithariel",
+    "vaereth",
+    "nyxthar",
+    "kaelen"
+  ]
+}

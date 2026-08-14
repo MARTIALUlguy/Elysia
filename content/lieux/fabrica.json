@@ -1,0 +1,22 @@
+{
+  "slug": "fabrica",
+  "categorie": "lieux",
+  "nom": "Fabrica",
+  "resume": "Province des inventions et des automates, où l'on crée les systèmes magiques utilisés à travers Aetheria.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Type": "Province d'Aetheria",
+    "Spécialité": "Inventions, automates",
+    "Archimage": "Osian",
+    "Rôle": "Crée des systèmes magiques"
+  },
+  "paragraphes": [
+    "Fabrica est la province d'Aetheria vouée aux inventions et aux automates, sous l'autorité de l'Archimage Osian. Elle est le foyer de création des systèmes magiques employés à travers l'empire."
+  ],
+  "notesManquantes": "Les documents sources ne détaillent pas davantage la géographie ou la culture de Fabrica au-delà de ce rôle.",
+  "liens": [
+    "aetheria",
+    "osian",
+    "grand-conseil"
+  ]
+}

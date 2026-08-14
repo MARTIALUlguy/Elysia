@@ -1,0 +1,15 @@
+{
+  "slug": "creation-du-monde-materiel",
+  "categorie": "chronologie",
+  "nom": "Création du monde matériel",
+  "ordre": 5,
+  "epoque": "Réveil des quatre dieux",
+  "resume": "Chacun des quatre dieux apporte une pièce essentielle — matière, âmes, liens, temps et mort — et donne naissance à un monde équilibré : Aetheria.",
+  "affinite": "aetheria",
+  "paragraphes": [
+    "Chacun des quatre dieux apporta une pièce essentielle à la création du monde : Aelion matérialisa la matière à partir de la Trame ; Ithariel forgea les âmes et insuffla la vie ; Vaereth tissa les liens entre toutes choses ; Nyxthar créa le temps et la mort, permettant aux âmes de retourner à la Trame.",
+    "Le résultat fut un monde équilibré, où chaque élément dépend des autres, et où la mort n'est pas une fin mais un retour à la Trame — le cycle que Nyxthar rend possible pour toute âme qui s'éteint naturellement.",
+    "La contribution d'Ithariel dépasse la simple répartition des tâches divines : chaque âme qu'il forge est unique et n'appartient qu'à la personne qui la porte, sans lien permanent avec le domaine d'aucun des quatre dieux — d'où l'absence, à Aetheria, de « types » de mages qui correspondraient à un dieu en particulier."
+  ],
+  "liens": ["aelion", "ithariel", "vaereth", "nyxthar", "la-trame", "aetheria"]
+}

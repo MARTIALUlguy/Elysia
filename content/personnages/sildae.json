@@ -1,0 +1,22 @@
+{
+  "slug": "sildae",
+  "categorie": "personnages",
+  "nom": "Sildae",
+  "resume": "Archimage de Veridian, la province-jungle aux cristaux vivants qui, dit-on, écoute la Trame elle-même.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Statut": "Archimage",
+    "Origine": "Aetheria",
+    "Affiliation": "Grand Conseil, province de Veridian",
+    "Spécialité": "Jungle, cristaux vivants — écoute la Trame"
+  },
+  "paragraphes": [
+    "Sildae est l'Archimage de Veridian, province de jungle et de cristaux vivants. Sa fonction, unique parmi les sept Archimages, est décrite comme celle qui « écoute la Trame » — un rôle qui la rapproche plus directement que les autres provinces de la source primordiale de toute magie sur Aetheria."
+  ],
+  "notesManquantes": "Les documents sources ne détaillent pas davantage ce que signifie concrètement « écouter la Trame » ni le parcours personnel de Sildae.",
+  "liens": [
+    "veridian",
+    "grand-conseil",
+    "la-trame"
+  ]
+}

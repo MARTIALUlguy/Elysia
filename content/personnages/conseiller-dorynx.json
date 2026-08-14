@@ -1,0 +1,23 @@
+{
+  "slug": "conseiller-dorynx",
+  "categorie": "personnages",
+  "nom": "Le conseiller d'Orynx",
+  "resume": "Une Coupe taillée dans la perception d'autrui, capable d'entendre les vibrations des âmes voisines pour s'y synchroniser — ou les perturber.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Statut": "Conseiller à la cour d'Orynx",
+    "Origine": "Aetheria",
+    "Affiliation": "Orynx",
+    "Pouvoir": "Coupe taillée dans la perception d'autrui — entend les vibrations des autres âmes"
+  },
+  "paragraphes": [
+    "Cité dans le système de pouvoir comme exemple de Coupe personnelle, le conseiller d'Orynx a développé, à travers ses dérivations, la capacité d'entendre les vibrations des autres âmes — pour s'y synchroniser ou, au contraire, les perturber."
+  ],
+  "notesManquantes": "Le document source ne précise pas explicitement s'il s'agit d'une seule et même personne que Caeris, l'Archimage d'Orynx dont le domaine — l'art et l'émotion — est proche, ou d'une figure distincte à la cour d'Orynx. Les deux fiches sont maintenues séparées jusqu'à clarification.",
+  "liens": [
+    "orynx",
+    "caeris",
+    "etoffe",
+    "coupe"
+  ]
+}

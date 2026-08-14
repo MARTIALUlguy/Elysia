@@ -1,0 +1,14 @@
+{
+  "slug": "creation-de-lastralithe",
+  "categorie": "chronologie",
+  "nom": "Création de l'Astralithe",
+  "ordre": 10,
+  "epoque": "Naissance de l'Astralithe",
+  "resume": "À la fin de sa vie en exil, Yvain infuse toute sa magie et son âme dans un minéral capable de restructurer les humains : l'Astralithe.",
+  "affinite": "elysia",
+  "paragraphes": [
+    "Dans la dimension de son bannissement, Yvain passa le restant de sa vie à essayer de retrouver Maeve et de changer de dimension, conservant tout au long de son exil une certaine familiarité avec les Prémisses — sans jamais parvenir à s'en servir pour rejoindre Maeve, prisonnière d'une dimension bien plus hostile.",
+    "À la fin de sa vie, il créa l'Astralithe : il y infusa toute sa magie et son âme. L'Astralithe devint un minéral capable de restructurer les humains et de leur donner des pouvoirs."
+  ],
+  "liens": ["yvain", "astralithe", "premisses", "maeve"]
+}

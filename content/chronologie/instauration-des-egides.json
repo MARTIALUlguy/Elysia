@@ -1,0 +1,14 @@
+{
+  "slug": "instauration-des-egides",
+  "categorie": "chronologie",
+  "nom": "Instauration du système des Égides",
+  "ordre": 6,
+  "epoque": "Intervention divine",
+  "resume": "Ne pouvant agir directement sur le monde matériel, les dieux créent les Égides — des mortels choisis pour incarner une part de leur pouvoir.",
+  "affinite": "aetheria",
+  "paragraphes": [
+    "Les dieux ne pouvant agir directement sur le monde matériel, ils créèrent le système des Égides : des mortels choisis pour incarner une partie de leur pouvoir divin et accomplir leur volonté, en échange d'une longévité accrue et de capacités surpassant les limites humaines.",
+    "Une règle stricte encadre ce lien dès l'origine : il est formellement interdit à une Égide de donner une partie de son pouvoir à un mortel, sous peine de bannissement ou d'emprisonnement par le Grand Conseil."
+  ],
+  "liens": ["systeme-des-egides", "grand-conseil"]
+}

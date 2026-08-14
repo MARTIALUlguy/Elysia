@@ -1,0 +1,14 @@
+{
+  "slug": "transgression-de-maeve",
+  "categorie": "chronologie",
+  "nom": "La transgression de Maeve",
+  "ordre": 8,
+  "epoque": "Transgression",
+  "resume": "Maeve donne à Yvain une partie de son pouvoir divin, par amour — l'acte interdit qui scelle le destin des deux amants.",
+  "affinite": "entre-deux",
+  "paragraphes": [
+    "À l'abri dans l'espace devenu plus tard les Prémisses, Maeve donna à Yvain une partie de son pouvoir divin, par amour — l'acte que le système des Égides interdit formellement à toute Égide.",
+    "Cette transgression, commise loin du regard des dieux, ne resta pas sans conséquences : elle fut découverte, et le châtiment qui s'ensuivit allait rediviser à jamais Maeve et Yvain, chacun exilé dans une dimension différente."
+  ],
+  "liens": ["maeve", "yvain", "systeme-des-egides", "premisses"]
+}

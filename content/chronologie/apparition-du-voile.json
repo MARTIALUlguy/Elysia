@@ -1,0 +1,14 @@
+{
+  "slug": "apparition-du-voile",
+  "categorie": "chronologie",
+  "nom": "Apparition du Voile",
+  "ordre": 2,
+  "epoque": "Ère primordiale",
+  "resume": "L'antithèse absolue de la Trame surgit : une vacuité semi-consciente, assoiffée de destruction, qui menace d'anéantir toute existence.",
+  "affinite": "elysia",
+  "paragraphes": [
+    "Le Voile est l'antithèse absolue de la Trame : une vacuité totale, animée par une semi-conscience bestiale assoiffée de destruction. Là où la Trame crée, unit et préserve, le Voile consume, efface et dévore.",
+    "Il s'avéra une force aussi primitive et indestructible que la Trame elle-même. Les dieux tentèrent de le combattre, mais chaque attaque le renforçait : il se nourrissait de l'énergie dépensée contre lui."
+  ],
+  "liens": ["le-voile", "la-trame"]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "piece-entiere",
+  "categorie": "glossaire",
+  "nom": "La Pièce Entière",
+  "resume": "L'état de perfection individuelle, réservé à une poignée de mages par génération : le moment où faire et être deviennent la même chose, sans aucune perte.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Rareté": "Une poignée de mages par génération",
+    "Déclencheur": "Différent pour chaque personne — aucun protocole reproductible",
+    "Risque": "Consomme la fiole à grande vitesse, jusqu'au Repli"
+  },
+  "paragraphes": [
+    "La Pièce Entière survient au moment où ce qu'un mage fait et ce qu'un mage est deviennent la même chose, sans intervalle, sans effort de traduction entre les deux. Pendant sa durée — toujours brève — la Coupe s'exprime sans aucune perte : chaque geste produit exactement l'effet que l'intention visait.",
+    "Elle ne suit aucun protocole reproductible. Le déclencheur est différent pour chaque personne, parfois différent à chaque fois pour la même personne — la rage pour l'un, un calme total pour un autre, une seule fois dans toute une vie pour un troisième, sans jamais se reproduire. C'est cette absence de méthode qui rend l'état impossible à enseigner, et donc impossible à banaliser.",
+    "Elle consomme la fiole d'Étoffe à une vitesse largement supérieure à l'usage normal, puisqu'elle exprime la Coupe à son maximum, sans retenue. Un mage qui la déclenche joue donc chaque fois avec la possibilité très réelle de vider sa fiole jusqu'au Repli."
+  ],
+  "liens": [
+    "coupe",
+    "fiole",
+    "repli",
+    "entretissage"
+  ]
+}

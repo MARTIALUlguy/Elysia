@@ -1,0 +1,25 @@
+{
+  "slug": "ithariel",
+  "categorie": "pantheon",
+  "nom": "Ithariel",
+  "resume": "Le dieu qui forge chaque âme individuellement — sans jamais la rattacher à un domaine divin, ce qui explique qu'il n'existe pas de « types » de mages sur Aetheria.",
+  "affinite": "aetheria",
+  "fiche": {
+    "Domaine": "Les âmes",
+    "Contribution": "Forge les âmes et insuffle la vie dans la matière",
+    "Héritage": "Esprit, émotions, pensée — l'origine de chaque âme individuelle"
+  },
+  "paragraphes": [
+    "Ithariel est l'un des quatre dieux fondateurs. Sa contribution à la création du monde matériel fut de forger les âmes et d'insuffler la vie dans la matière façonnée par Aelion, léguant à toute chose vivante l'esprit, les émotions et la pensée.",
+    "Sa contribution dépasse la simple répartition des tâches divines : chaque âme qu'il forge est unique et n'appartient qu'à la personne qui la porte, sans lien permanent avec le domaine d'aucun des quatre dieux fondateurs. Ithariel lui donne vie, mais ne la façonne pas selon son propre domaine ; il se contente de l'ouvrir à l'existence, unique dès le premier instant.",
+    "C'est pour cette raison qu'il n'existe pas, à Aetheria, de « types » de mages qui correspondraient à un dieu en particulier — seulement des âmes, aussi nombreuses et différentes que les gens qui les portent. C'est cette même unicité qui rend possible, plus tard, l'existence de l'Étoffe, de la dérivation personnelle et de la Coupe."
+  ],
+  "liens": [
+    "la-trame",
+    "etoffe",
+    "aelion",
+    "vaereth",
+    "nyxthar",
+    "derivation"
+  ]
+}
