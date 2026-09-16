@@ -1,0 +1,22 @@
+{
+  "slug": "rylas",
+  "nom": "Rylas",
+  "categorie": "personnages",
+  "resume": "Assistant strict de Lior Maëlor, gérant les tâches administratives et logistiques.",
+  "affinite": "elysia",
+  "fiche": {
+    "Espèce": "Élysien",
+    "Âge": "25-30 ans",
+    "Localisation": "Élysia",
+    "Rôle": "Assistant personnel",
+    "Spécialité": "Organisation, logistique",
+    "Particularités": "Toujours exaspéré par Lior, mais fidèle"
+  },
+  "paragraphes": [
+    "Rylas est l'assistant dévoué de Lior Maëlor. Il gère toutes les tâches administratives et logistiques pour permettre à Lior de se concentrer sur ses mélodies et ses conseils.",
+    "Sans lui, Lior serait probablement perdu dans le chaos d'Élysia. Il compense le manque de sérieux de son maître par une rigueur extrême."
+  ],
+  "liens": [
+    "lior-maelor"
+  ]
+}

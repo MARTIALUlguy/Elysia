@@ -1,0 +1,22 @@
+{
+  "slug": "lior-maelor",
+  "nom": "Lior Maëlor",
+  "categorie": "personnages",
+  "resume": "Conseiller de la fête à Élysia, capable d'entendre les âmes et le destin à travers des mélodies.",
+  "affinite": "elysia",
+  "fiche": {
+    "Espèce": "Élysien",
+    "Âge": "30-40 ans",
+    "Localisation": "Élysia",
+    "Pouvoirs": "Écoute des âmes, destin en symphonie (concentration extrême)",
+    "Faiblesses": "Trop optimiste, dépendant de son assistant Rylas",
+    "Accessoires": "Casque en métal d'Élysia, oreillettes pour couper les sons"
+  },
+  "paragraphes": [
+    "Lior Maëlor est un Élysien enjoué, toujours souriant et prêt à apaiser les tensions avec ses mélodies.",
+    "Il porte un casque en métal d'Élysia pour filtrer les sons quand il veut se reposer, et son assistant Rylas gère sa vie administrative. Son pouvoir de 'destin en symphonie' nécessite une concentration extrême mais n'a pas de contrecoup physique."
+  ],
+  "liens": [
+    "rylas"
+  ]
+}

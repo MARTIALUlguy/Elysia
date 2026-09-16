@@ -1,0 +1,22 @@
+{
+  "slug": "eldrin-veythas",
+  "nom": "Eldrin Veythas",
+  "categorie": "personnages",
+  "resume": "Astralin aveugle traumatisé par une vision dimensionnelle, voyageant avec Nyx Dravik.",
+  "affinite": "elysia",
+  "fiche": {
+    "Espèce": "Astralin",
+    "Âge": "Inconnu (adulte)",
+    "Localisation": "Élysia",
+    "Pouvoirs": "Résistance mentale (passif)",
+    "Faiblesses": "Crises de panique, dépendance à Nyx",
+    "Particularités": "Voyage avec un bâton en bois de Voile, compte les dimensions perçues"
+  },
+  "paragraphes": [
+    "Eldrin Veythas était autrefois un Astralin capable de percevoir les dimensions supérieures. Après avoir vu quelque chose au-delà du Voile, il s'est crevé les yeux pour ne plus jamais revivre cette horreur.",
+    "Il voyage maintenant avec Nyx Dravik, qu'il considère comme son petit-fils, et relativise ses crises en comptant les dimensions qu'il a perçues. Il évite soigneusement tout sujet lié à sa vision traumatique."
+  ],
+  "liens": [
+    "nyx-dravik"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "nyx-dravik",
+  "nom": "Nyx Dravik",
+  "categorie": "personnages",
+  "resume": "Jeune Astralin insouciant, compagnon d'Eldrin Veythas, capable de se transformer en poussière noire.",
+  "affinite": "elysia",
+  "fiche": {
+    "Espèce": "Astralin",
+    "Âge": "20-25 ans",
+    "Localisation": "Élysia",
+    "Pouvoirs": "Corps poussière noire, manipulation corporelle",
+    "Faiblesses": "Trop confiant, dépendance à Eldrin",
+    "Particularités": "Porte une bourse de poudre noire, pose des questions sur les dimensions"
+  },
+  "paragraphes": [
+    "Nyx Dravik est un jeune Astralin laxiste, toujours prêt à aider son compagnon Eldrin Veythas, qu'il considère comme son grand-père.",
+    "Il utilise son pouvoir de transformation en poussière noire pour explorer ou échapper aux dangers, mais sous-estime souvent les risques. Son âme reste intacte tant qu'il ne se disperse pas trop."
+  ],
+  "liens": [
+    "eldrin-veythas"
+  ]
+}

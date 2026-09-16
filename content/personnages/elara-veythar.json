@@ -1,0 +1,23 @@
+{
+  "slug": "elara-veythar",
+  "nom": "Elara Veythar",
+  "categorie": "personnages",
+  "resume": "Ingénieure élysienne dirigeante d'une communauté de survivants, avec une perception du temps ralentie.",
+  "affinite": "elysia",
+  "fiche": {
+    "Espèce": "Élysienne",
+    "Âge": "35-45 ans",
+    "Localisation": "Élysia",
+    "Pouvoirs": "Perception ralentie (œil droit, 10x plus lent), précision absolue",
+    "Faiblesses": "Froide, dépendance au fragment d'Astralithe",
+    "Accessoires": "Cache-œil stylisé, canon à énergie (avant-bras droit)",
+    "Rôle": "Dirigeante d'une communauté de survivants"
+  },
+  "paragraphes": [
+    "Elara Veythar dirige une communauté de survivants dans un manoir caché en forêt dense d'Élysia.",
+    "Avec son œil droit modifié, elle voit le monde 10 fois plus lentement, ce qui lui donne une précision parfaite avec son canon à énergie. Son manoir est protégé par des pièges de sa confection et a accueilli la famille de Kaelen."
+  ],
+  "liens": [
+    "kaelen"
+  ]
+}
