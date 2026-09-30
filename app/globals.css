@@ -176,3 +176,35 @@ body {
     );
   }
 }
+
+/* ========== STYLES POUR LES LIENS DANS LE TEXTE (comme Wikipedia) ========== */
+
+/* Soulignement au survol pour tous les liens */
+a:hover {
+  text-decoration: underline !important;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 2px;
+}
+
+/* Couleurs des liens selon l'affinité (optionnel) */
+a[data-affinite="aetheria"]:hover {
+  color: rgb(var(--accent) / 0.8) !important;
+}
+
+a[data-affinite="elysia"]:hover {
+  color: rgb(155 77 255 / 0.8) !important;
+}
+
+a[data-affinite="entre-deux"]:hover {
+  color: rgb(143 154 223 / 0.8) !important;
+}
+
+/* Style pour les liens dans les paragraphes (éviter le soulignement par défaut) */
+.prose-fiche a:not(:hover) {
+  text-decoration: none;
+}
+
+/* Animation de transition pour les liens */
+a {
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+}

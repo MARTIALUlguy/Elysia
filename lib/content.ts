@@ -71,3 +71,42 @@ export function buildSearchIndex(): SearchItem[] {
 export function getAllStaticParams(): { categorie: Categorie; slug: string }[] {
   return getAllEntries().map((e) => ({ categorie: e.categorie, slug: e.slug }));
 }
+
+/**
+ * Crée une map { nom: { slug, categorie } } pour tous les termes à lier
+ * Inclut les variantes (sans accents, sans apostrophes) pour une meilleure détection.
+ */
+export function buildNameToSlugMap(): Record<string, { slug: string; categorie: Categorie }> {
+  const allEntries = getAllEntries();
+  const map: Record<string, { slug: string; categorie: Categorie }> = {};
+
+  for (const entry of allEntries) {
+    const { nom, slug, categorie } = entry;
+
+    // Ajoute le nom exact
+    map[nom] = { slug, categorie };
+
+    // Ajoute les variantes pour améliorer la détection :
+    // 1. Sans accents (ex: "Étoffe" → "Etoffe")
+    const normalized = nom
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase();
+
+    // 2. Sans apostrophes/espaces (ex: "L'Astralithe" → "LAstralithe")
+    const noApostrophe = normalized.replace(/['’\s]/g, "");
+
+    // 3. Version avec tirets (ex: "L'Astralithe" → "l-astralithe")
+    const slugified = normalized
+      .replace(/['’\s]/g, "-")
+      .replace(/--+/g, "-");
+
+    // Stocke toutes les variantes
+    map[normalized] = { slug, categorie };
+    map[noApostrophe] = { slug, categorie };
+    map[slugified] = { slug, categorie };
+    map[nom.toLowerCase()] = { slug, categorie };
+  }
+
+  return map;
+}

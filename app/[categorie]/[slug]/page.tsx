@@ -5,6 +5,7 @@ import { CATEGORIES } from "@/lib/types";
 import { getAllStaticParams, getEntry, resolveLiens } from "@/lib/content";
 import FicheBox from "@/components/FicheBox";
 import LiensList from "@/components/LiensList";
+import LinkedText from "@/components/LinkedText";
 import { CATEGORY_ICONS } from "@/components/icons";
 
 type Params = Promise<{ categorie: string; slug: string }>;
@@ -57,7 +58,9 @@ export default async function FichePage({ params }: { params: Params }) {
             {entry.epoque}
           </p>
         )}
-        <p className="mt-4 max-w-2xl text-xl italic text-ink-muted">{entry.resume}</p>
+        <p className="mt-4 max-w-2xl text-xl italic text-ink-muted">
+          <LinkedText text={entry.resume} />
+        </p>
 
         {entry.fiche && (
           <div className="mt-8">
@@ -68,7 +71,7 @@ export default async function FichePage({ params }: { params: Params }) {
         <div className="prose-fiche mt-10 space-y-5">
           {entry.paragraphes.map((p, i) => (
             <p key={i} className="leading-relaxed text-ink">
-              {p}
+              <LinkedText text={p} />
             </p>
           ))}
         </div>
@@ -78,7 +81,7 @@ export default async function FichePage({ params }: { params: Params }) {
             <p className="mb-1 font-display text-xs uppercase tracking-[0.14em] text-accent">
               Ce que la source ne dit pas
             </p>
-            <p className="text-ink-muted">{entry.notesManquantes}</p>
+            <p className="text-ink-muted"><LinkedText text={entry.notesManquantes} /></p>
           </div>
         )}
 
