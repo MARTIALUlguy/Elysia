@@ -46,5 +46,13 @@
       "maitrise": 50,
       "categorie": "utilisable-plusieurs-fois"
     }
-  ]
+  ],
+  "stats": {
+    "force": 5,
+    "vitesse": 5,
+    "endurance": 5,
+    "precision": 5,
+    "volonte": 5,
+    "controle": 5
+  }
 }
