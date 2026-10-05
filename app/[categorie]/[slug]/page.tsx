@@ -1,17 +1,19 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { CATEGORIES } from "@/lib/types";
+import { Suspense } from "react";
+import { CATEGORIES, type Entry } from "@/lib/types";
 import { getAllStaticParams, getEntry, resolveLiens } from "@/lib/content";
 import FicheBox from "@/components/FicheBox";
 import LiensList from "@/components/LiensList";
 import LinkedText from "@/components/LinkedText";
 import { CATEGORY_ICONS } from "@/components/icons";
-import SectionTabs from "@/components/SectionTabs";
-import StatsSection from "@/components/StatsSection";
-import PouvoirsSection from "@/components/PouvoirsSection";
+import PersonnageTabsContainer from "@/components/PersonnageTabsContainer";
 
 type Params = Promise<{ categorie: string; slug: string }>;
+
+// Cache pour éviter de recharger les entrées
+const entryCache = new Map<string, Entry>();
 
 export function generateStaticParams() {
   return getAllStaticParams();
@@ -33,13 +35,72 @@ export default async function FichePage({ params }: { params: Params }) {
   const cat = CATEGORIES.find((c) => c.slug === categorie);
   if (!cat) notFound();
 
-  const entry = getEntry(cat.slug, slug);
-  if (!entry) notFound();
+  const cacheKey = `${cat.slug}:${slug}`;
+  let entry = entryCache.get(cacheKey);
+  
+  if (!entry) {
+    entry = getEntry(cat.slug, slug);
+    if (!entry) notFound();
+    entryCache.set(cacheKey, entry);
+  }
 
-  const liens = resolveLiens(entry.liens);
-  const Icon = CATEGORY_ICONS[entry.categorie];
   const isElysia = entry.affinite === "elysia";
+  const Icon = CATEGORY_ICONS[entry.categorie];
+  const liens = resolveLiens(entry.liens);
 
+  // Pour les personnages : layout spécial avec onglets
+  if (entry.categorie === "personnages") {
+    return (
+      <div data-affinite={entry.affinite} className="bg-surface">
+        <article
+          className={`mx-auto max-w-6xl px-5 py-16 ${isElysia ? "" : "rule-ordered pb-20"}`}
+        >
+          {/* Header avec breadcrumb et badge d'affinité */}
+          <div className="mb-8">
+            <Link
+              href={`/${entry.categorie}`}
+              className="mb-4 inline-flex items-center gap-2 text-sm uppercase tracking-[0.14em] text-accent hover:opacity-80"
+            >
+              <Icon className="h-4 w-4" />
+              {cat.label}
+            </Link>
+
+            <div className="flex flex-wrap items-center gap-4">
+              <h1 className="font-display text-4xl leading-tight text-ink sm:text-5xl flex-1 min-w-0">
+                {entry.nom}
+              </h1>
+              {/* Badge d'affinité */}
+              <span
+                className={`px-3 py-1 rounded-full text-xs font-display uppercase tracking-[0.14em] border
+                  ${isElysia 
+                    ? "bg-purple-500/10 border-purple-500/30 text-purple-400" 
+                    : entry.affinite === "aetheria" 
+                      ? "bg-amber-500/10 border-amber-500/30 text-amber-400" 
+                      : "bg-slate-500/10 border-slate-500/30 text-slate-400"
+                  }`}
+              >
+                {entry.affinite}
+              </span>
+            </div>
+          </div>
+
+          {/* Fiche technique (toujours visible) */}
+          {entry.fiche && (
+            <div className="mb-8">
+              <FicheBox fiche={entry.fiche} />
+            </div>
+          )}
+
+          {/* Conteneur d'onglets pour les personnages */}
+          <Suspense fallback={null}>
+            <PersonnageTabsContainer entry={entry} liens={liens} />
+          </Suspense>
+        </article>
+      </div>
+    );
+  }
+
+  // Pour les autres catégories : layout classique
   return (
     <div data-affinite={entry.affinite} className="bg-surface">
       <article
@@ -61,6 +122,9 @@ export default async function FichePage({ params }: { params: Params }) {
             {entry.epoque}
           </p>
         )}
+        <p className="mt-4 max-w-2xl text-xl italic text-ink-muted">
+          <LinkedText text={entry.resume} />
+        </p>
 
         {entry.fiche && (
           <div className="mt-8">
@@ -68,56 +132,21 @@ export default async function FichePage({ params }: { params: Params }) {
           </div>
         )}
 
-        {/* Section avec onglets pour les personnages */}
-        {entry.categorie === "personnages" && (
-          <SectionTabs
-            hasStats={!!entry.statistiques && Object.keys(entry.statistiques).length > 0}
-            hasPouvoirs={!!entry.pouvoirs && entry.pouvoirs.length > 0}
-            resume={entry.resume}
-          >
-            {{
-              histoire: (
-                <div className="prose-fiche space-y-5">
-                  {entry.paragraphes.map((p, i) => (
-                    <p key={i} className="leading-relaxed text-ink">
-                      <LinkedText text={p} />
-                    </p>
-                  ))}
-                  {entry.notesManquantes && (
-                    <div className="mt-8 rounded-sm border border-accent/30 bg-surface-2 px-5 py-4">
-                      <p className="mb-1 font-display text-xs uppercase tracking-[0.14em] text-accent">
-                        Ce que la source ne dit pas
-                      </p>
-                      <p className="text-ink-muted"><LinkedText text={entry.notesManquantes} /></p>
-                    </div>
-                  )}
-                </div>
-              ),
-              statistiques: <StatsSection statistiques={entry.statistiques} />,
-              pouvoirs: <PouvoirsSection pouvoirs={entry.pouvoirs} />,
-            }}
-          </SectionTabs>
-        )}
+        <div className="prose-fiche mt-10 space-y-5">
+          {entry.paragraphes.map((p, i) => (
+            <p key={i} className="leading-relaxed text-ink">
+              <LinkedText text={p} />
+            </p>
+          ))}
+        </div>
 
-        {/* Contenu normal pour les autres catégories */}
-        {entry.categorie !== "personnages" && (
-          <>
-            <div className="prose-fiche mt-10 space-y-5">
-              {entry.paragraphes.map((p, i) => (
-                <p key={i} className="leading-relaxed text-ink">
-                  <LinkedText text={p} />
-                </p>
-              ))}
-            </div>
-            {entry.notesManquantes && (
-              <div className="mt-8 rounded-sm border border-accent/30 bg-surface-2 px-5 py-4">
-                <p className="mb-1 font-display text-xs uppercase tracking-[0.14em] text-accent">
-                  Ce que la source ne dit pas
-                </p>
-                <p className="text-ink-muted"><LinkedText text={entry.notesManquantes} /></p>
-              </div>
-            )}
-          </>
+        {entry.notesManquantes && (
+          <div className="mt-8 rounded-sm border border-accent/30 bg-surface-2 px-5 py-4">
+            <p className="mb-1 font-display text-xs uppercase tracking-[0.14em] text-accent">
+              Ce que la source ne dit pas
+            </p>
+            <p className="text-ink-muted"><LinkedText text={entry.notesManquantes} /></p>
+          </div>
         )}
 
         {liens.length > 0 && (

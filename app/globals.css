@@ -282,3 +282,56 @@ a {
 .pouvoir-mastery-glow:hover {
   filter: drop-shadow(0 0 16px rgb(var(--accent) / 0.7));
 }
+
+/* ========== UTILITAIRES POUR LA REFACTORISATION ========== */
+
+/* Lettrine décorative */
+.lettrine::first-letter {
+  float: left;
+  font-size: 4rem;
+  line-height: 1;
+  margin-right: 0.75rem;
+  font-family: var(--font-cinzel);
+  color: rgb(var(--ink-muted));
+  font-weight: 400;
+}
+
+/* Contraste renforcé pour les liens */
+.contrast-link {
+  color: rgb(var(--accent));
+  text-decoration: none;
+  transition: text-decoration 0.2s ease;
+}
+
+.contrast-link:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 2px;
+}
+
+/* Trait décoratif doré pour les titres de section */
+.section-divider::before {
+  content: "";
+  position: absolute;
+  left: -24px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 2px;
+  background: rgb(var(--accent));
+}
+
+/* Transition douce pour les onglets */
+.tab-transition {
+  transition: opacity 0.2s ease-out, transform 0.2s ease-out;
+}
+
+/* Sticky tabs - hauteur du header est de 64px (py-4 = 16px * 4) + border */
+:root {
+  --header-height: 68px;
+}
+
+/* Espacement généreux entre blocs */
+.space-sections > * + * {
+  margin-top: 2.5rem; /* 40px */
+}

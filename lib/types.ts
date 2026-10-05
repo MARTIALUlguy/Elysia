@@ -8,41 +8,22 @@ export type Categorie =
 
 export type Affinite = "aetheria" | "elysia" | "entre-deux";
 
-/** Catégories de pouvoirs */
-export type PouvoirCategorie = 
-  | "utilisable-plusieurs-fois"
-  | "botte-secrete"
-  | "capacite-unique"
-  | "passif"
-  | "actif";
+/** Statistiques de personnage (échelle 1-10) */
+export interface Stats {
+  force: number;
+  vitesse: number;
+  endurance: number;
+  precision: number;
+  volonte: number;
+  controle: number;
+}
 
-/** Un pouvoir de personnage */
+/** Pouvoir d'un personnage */
 export interface Pouvoir {
   nom: string;
   description: string;
-  portee: string;
-  maitrise: number; // 0-100
-  categorie: PouvoirCategorie;
-}
-
-/** Noms des statistiques possibles */
-export type StatName = 
-  | "force"
-  | "vitesse"
-  | "intelligence"
-  | "endurance"
-  | "resistance"
-  | "puissance"
-  | "combat"
-  | "agilite"
-  | "magie"
-  | "precision"
-  | "charisme"
-  | "perception";
-
-/** Statistiques d'un personnage (0-100) */
-export interface Statistiques {
-  [key: string]: number; // StatName -> 0-100
+  limites?: string;
+  cout?: string;
 }
 
 export interface Entry {
@@ -63,8 +44,8 @@ export interface Entry {
   ordre?: number;
   /** Réservé à la catégorie chronologie : étiquette d'époque. */
   epoque?: string;
-  /** Statistiques du personnage (0-100) - Réservé aux personnages */
-  statistiques?: Statistiques;
+  /** Statistiques du personnage (1-10) - Réservé aux personnages */
+  stats?: Stats;
   /** Pouvoirs du personnage - Réservé aux personnages */
   pouvoirs?: Pouvoir[];
 }
