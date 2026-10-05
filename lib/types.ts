@@ -12,9 +12,9 @@ export type Affinite = "aetheria" | "elysia" | "entre-deux";
 export interface Stats {
   force: number;
   vitesse: number;
+  intelligence: number;
   endurance: number;
-  precision: number;
-  volonte: number;
+  puissance: number;
   controle: number;
 }
 

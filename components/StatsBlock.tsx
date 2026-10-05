@@ -24,14 +24,14 @@ const STAT_COLORS = [
 const STAT_LABELS: Record<keyof Stats, string> = {
   force: "Force",
   vitesse: "Vitesse",
+  intelligence: "Intelligence",
   endurance: "Endurance",
-  precision: "Précision",
-  volonte: "Volonté",
+  puissance: "Puissance",
   controle: "Contrôle",
 };
 
 // Ordre d'affichage des donuts
-const STAT_ORDER: (keyof Stats)[] = ["force", "vitesse", "endurance", "precision", "volonte", "controle"];
+const STAT_ORDER: (keyof Stats)[] = ["force", "vitesse", "intelligence", "endurance", "puissance", "controle"];
 
 export default function StatsBlock({ stats }: StatsBlockProps) {
   if (!stats) {

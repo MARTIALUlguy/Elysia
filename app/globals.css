@@ -4,12 +4,12 @@
 
 :root {
   /* Entre-deux — chrome du site, accueil, panthéon, chronologie, institutions, glossaire */
-  --bg: 12 11 20;
-  --surface: 21 19 31;
-  --surface-2: 28 25 41;
+  --bg: 18 16 28;
+  --surface: 28 25 45;
+  --surface-2: 35 32 50;
   --ink: 233 230 242;
-  --ink-muted: 157 151 181;
-  --accent: 143 154 223;
+  --ink-muted: 170 165 195;
+  --accent: 150 160 230;
   --accent-soft: 195 204 245;
   --rule: 255 255 255;
 }
@@ -20,7 +20,7 @@
   --surface-2: 236 223 190;
   --ink: 41 32 15;
   --ink-muted: 107 90 53;
-  --accent: 173 122 27;
+  --accent: 212 165 60;
   --accent-soft: 217 169 74;
   --rule: 41 32 15;
 }
@@ -30,8 +30,8 @@
   --surface: 18 8 30;
   --surface-2: 27 15 44;
   --ink: 237 231 251;
-  --ink-muted: 172 153 202;
-  --accent: 155 77 255;
+  --ink-muted: 190 170 220;
+  --accent: 175 95 255;
   --accent-soft: 205 155 255;
   --rule: 255 255 255;
 }

@@ -14,9 +14,9 @@ const CHARACTERS_DIR = path.join(__dirname, '../content/personnages');
 const DEFAULT_STATS = {
   force: 5,
   vitesse: 5,
+  intelligence: 5,
   endurance: 5,
-  precision: 5,
-  volonte: 5,
+  puissance: 5,
   controle: 5,
 };
 
