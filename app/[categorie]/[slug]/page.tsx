@@ -7,6 +7,9 @@ import FicheBox from "@/components/FicheBox";
 import LiensList from "@/components/LiensList";
 import LinkedText from "@/components/LinkedText";
 import { CATEGORY_ICONS } from "@/components/icons";
+import SectionTabs from "@/components/SectionTabs";
+import StatsSection from "@/components/StatsSection";
+import PouvoirsSection from "@/components/PouvoirsSection";
 
 type Params = Promise<{ categorie: string; slug: string }>;
 
@@ -68,21 +71,57 @@ export default async function FichePage({ params }: { params: Params }) {
           </div>
         )}
 
-        <div className="prose-fiche mt-10 space-y-5">
-          {entry.paragraphes.map((p, i) => (
-            <p key={i} className="leading-relaxed text-ink">
-              <LinkedText text={p} />
-            </p>
-          ))}
-        </div>
+        {/* Section avec onglets pour les personnages */}
+        {entry.categorie === "personnages" && (
+          <SectionTabs
+            hasStats={!!entry.statistiques && Object.keys(entry.statistiques).length > 0}
+            hasPouvoirs={!!entry.pouvoirs && entry.pouvoirs.length > 0}
+          >
+            {{
+              narratif: (
+                <>
+                  <div className="prose-fiche space-y-5">
+                    {entry.paragraphes.map((p, i) => (
+                      <p key={i} className="leading-relaxed text-ink">
+                        <LinkedText text={p} />
+                      </p>
+                    ))}
+                  </div>
+                  {entry.notesManquantes && (
+                    <div className="mt-8 rounded-sm border border-accent/30 bg-surface-2 px-5 py-4">
+                      <p className="mb-1 font-display text-xs uppercase tracking-[0.14em] text-accent">
+                        Ce que la source ne dit pas
+                      </p>
+                      <p className="text-ink-muted"><LinkedText text={entry.notesManquantes} /></p>
+                    </div>
+                  )}
+                </>
+              ),
+              statistiques: <StatsSection statistiques={entry.statistiques} />,
+              pouvoirs: <PouvoirsSection pouvoirs={entry.pouvoirs} />,
+            }}
+          </SectionTabs>
+        )}
 
-        {entry.notesManquantes && (
-          <div className="mt-8 rounded-sm border border-accent/30 bg-surface-2 px-5 py-4">
-            <p className="mb-1 font-display text-xs uppercase tracking-[0.14em] text-accent">
-              Ce que la source ne dit pas
-            </p>
-            <p className="text-ink-muted"><LinkedText text={entry.notesManquantes} /></p>
-          </div>
+        {/* Contenu normal pour les autres catégories */}
+        {entry.categorie !== "personnages" && (
+          <>
+            <div className="prose-fiche mt-10 space-y-5">
+              {entry.paragraphes.map((p, i) => (
+                <p key={i} className="leading-relaxed text-ink">
+                  <LinkedText text={p} />
+                </p>
+              ))}
+            </div>
+            {entry.notesManquantes && (
+              <div className="mt-8 rounded-sm border border-accent/30 bg-surface-2 px-5 py-4">
+                <p className="mb-1 font-display text-xs uppercase tracking-[0.14em] text-accent">
+                  Ce que la source ne dit pas
+                </p>
+                <p className="text-ink-muted"><LinkedText text={entry.notesManquantes} /></p>
+              </div>
+            )}
+          </>
         )}
 
         {liens.length > 0 && (

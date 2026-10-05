@@ -18,5 +18,28 @@
   ],
   "liens": [
     "rylas"
+  ],
+  "statistiques": {
+    "force": 50,
+    "vitesse": 50,
+    "intelligence": 50,
+    "endurance": 50,
+    "resistance": 50,
+    "puissance": 50,
+    "combat": 50,
+    "agilite": 50,
+    "magie": 50,
+    "precision": 50,
+    "charisme": 50,
+    "perception": 50
+  },
+  "pouvoirs": [
+    {
+      "nom": "Capacité de base",
+      "description": "Description à compléter par l'autre chat de lore",
+      "portee": "À définir",
+      "maitrise": 50,
+      "categorie": "utilisable-plusieurs-fois"
+    }
   ]
 }
