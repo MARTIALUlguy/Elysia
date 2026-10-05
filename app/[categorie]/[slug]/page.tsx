@@ -61,9 +61,6 @@ export default async function FichePage({ params }: { params: Params }) {
             {entry.epoque}
           </p>
         )}
-        <p className="mt-4 max-w-2xl text-xl italic text-ink-muted">
-          <LinkedText text={entry.resume} />
-        </p>
 
         {entry.fiche && (
           <div className="mt-8">
@@ -76,17 +73,16 @@ export default async function FichePage({ params }: { params: Params }) {
           <SectionTabs
             hasStats={!!entry.statistiques && Object.keys(entry.statistiques).length > 0}
             hasPouvoirs={!!entry.pouvoirs && entry.pouvoirs.length > 0}
+            resume={entry.resume}
           >
             {{
-              narratif: (
-                <>
-                  <div className="prose-fiche space-y-5">
-                    {entry.paragraphes.map((p, i) => (
-                      <p key={i} className="leading-relaxed text-ink">
-                        <LinkedText text={p} />
-                      </p>
-                    ))}
-                  </div>
+              histoire: (
+                <div className="prose-fiche space-y-5">
+                  {entry.paragraphes.map((p, i) => (
+                    <p key={i} className="leading-relaxed text-ink">
+                      <LinkedText text={p} />
+                    </p>
+                  ))}
                   {entry.notesManquantes && (
                     <div className="mt-8 rounded-sm border border-accent/30 bg-surface-2 px-5 py-4">
                       <p className="mb-1 font-display text-xs uppercase tracking-[0.14em] text-accent">
@@ -95,7 +91,7 @@ export default async function FichePage({ params }: { params: Params }) {
                       <p className="text-ink-muted"><LinkedText text={entry.notesManquantes} /></p>
                     </div>
                   )}
-                </>
+                </div>
               ),
               statistiques: <StatsSection statistiques={entry.statistiques} />,
               pouvoirs: <PouvoirsSection pouvoirs={entry.pouvoirs} />,

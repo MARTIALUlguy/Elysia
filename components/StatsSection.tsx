@@ -49,7 +49,7 @@ export default function StatsSection({ statistiques }: { statistiques?: Statisti
             <div key={statKey} className="text-center">
               <div className="relative inline-block">
                 <svg
-                  className="w-20 h-20 transform -rotate-90"
+                  className="w-20 h-20"
                   viewBox="0 0 80 80"
                 >
                   <circle
@@ -66,6 +66,8 @@ export default function StatsSection({ statistiques }: { statistiques?: Statisti
                     style={{
                       strokeDasharray: `${circumference} ${circumference}`,
                       strokeDashoffset: offset,
+                      transform: "rotate(-90deg)",
+                      transformOrigin: "40px 40px",
                     }}
                     strokeWidth="8"
                     strokeLinecap="round"
@@ -81,6 +83,7 @@ export default function StatsSection({ statistiques }: { statistiques?: Statisti
                     className="font-display text-sm fill-ink"
                     textAnchor="middle"
                     dominantBaseline="middle"
+                    style={{ fontSize: "14px", fontWeight: "600" }}
                   >
                     {value}
                   </text>

@@ -47,7 +47,7 @@ export default function PouvoirsSection({ pouvoirs }: { pouvoirs?: Pouvoir[] }) 
               {/* Cercle de maîtrise */}
               <div className="flex-shrink-0">
                 <div className="relative w-20 h-20">
-                  <svg className="w-20 h-20 transform -rotate-90" viewBox="0 0 60 60">
+                  <svg className="w-20 h-20" viewBox="0 0 60 60">
                     <circle
                       className="text-rule/30"
                       strokeWidth="6"
@@ -62,6 +62,8 @@ export default function PouvoirsSection({ pouvoirs }: { pouvoirs?: Pouvoir[] }) 
                       style={{
                         strokeDasharray: `${circumference} ${circumference}`,
                         strokeDashoffset: offset,
+                        transform: "rotate(-90deg)",
+                        transformOrigin: "30px 30px",
                       }}
                       strokeWidth="6"
                       strokeLinecap="round"
@@ -77,6 +79,7 @@ export default function PouvoirsSection({ pouvoirs }: { pouvoirs?: Pouvoir[] }) 
                       className="font-display text-xs fill-ink"
                       textAnchor="middle"
                       dominantBaseline="middle"
+                      style={{ fontSize: "12px", fontWeight: "600" }}
                     >
                       {pouvoir.maitrise}%
                     </text>
