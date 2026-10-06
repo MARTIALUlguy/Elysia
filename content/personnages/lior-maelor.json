@@ -29,11 +29,11 @@
     }
   ],
   "stats": {
-    "force": 5,
-    "vitesse": 5,
-    "intelligence": 5,
-    "endurance": 5,
-    "puissance": 5,
-    "controle": 5
+    "force": 50,
+    "vitesse": 50,
+    "intelligence": 50,
+    "endurance": 50,
+    "puissance": 50,
+    "controle": 50
   }
 }

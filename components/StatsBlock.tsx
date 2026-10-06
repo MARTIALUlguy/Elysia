@@ -6,19 +6,12 @@ interface StatsBlockProps {
   stats: Stats | null;
 }
 
-// Couleurs des jauges : opacity croissante selon la valeur (1-10)
-const STAT_COLORS = [
-  "rgb(var(--accent) / 0.2)",
-  "rgb(var(--accent) / 0.3)",
-  "rgb(var(--accent) / 0.4)",
-  "rgb(var(--accent) / 0.5)",
-  "rgb(var(--accent) / 0.6)",
-  "rgb(var(--accent) / 0.7)",
-  "rgb(var(--accent) / 0.8)",
-  "rgb(var(--accent) / 0.9)",
-  "rgb(var(--accent))",
-  "rgb(var(--accent))",
-];
+// Génère la couleur de la jauge en fonction de la valeur (0-100)
+// Opacité de 0.2 à 1.0 selon la valeur
+const getStatColor = (value: number) => {
+  const opacity = 0.2 + (value / 100) * 0.8;
+  return `rgb(var(--accent) / ${opacity})`;
+};
 
 // Noms des stats pour affichage
 const STAT_LABELS: Record<keyof Stats, string> = {
@@ -42,9 +35,9 @@ export default function StatsBlock({ stats }: StatsBlockProps) {
     );
   }
 
-  // Normaliser les valeurs à 0-1 pour le SVG
+  // Normaliser les valeurs à 0-1 pour le SVG (échelle 0-100)
   const getStrokeOffset = (value: number) => {
-    const normalized = (value - 1) / 9; // Convertir 1-10 à 0-1
+    const normalized = value / 100; // Convertir 0-100 à 0-1
     const circumference = 2 * Math.PI * 40;
     return circumference - normalized * circumference;
   };
@@ -52,7 +45,7 @@ export default function StatsBlock({ stats }: StatsBlockProps) {
   // Coordonnées pour le radar chart (6 axes)
   const radarPoints = STAT_ORDER.map((statKey, index) => {
     const value = stats[statKey];
-    const normalized = (value - 1) / 9; // 0-1
+    const normalized = value / 100; // 0-1
     const angle = (index * Math.PI) / 3 - Math.PI / 2; // -90° offset pour commencer en haut
     const radius = 100 * normalized;
     return {
@@ -82,7 +75,7 @@ export default function StatsBlock({ stats }: StatsBlockProps) {
         {STAT_ORDER.map((statKey) => {
           const value = stats[statKey];
           const label = STAT_LABELS[statKey];
-          const color = STAT_COLORS[Math.max(0, Math.min(9, value - 1))];
+          const color = getStatColor(value);
           const circumference = 2 * Math.PI * 40;
           const offset = getStrokeOffset(value);
 

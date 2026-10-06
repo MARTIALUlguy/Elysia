@@ -8,7 +8,7 @@ export type Categorie =
 
 export type Affinite = "aetheria" | "elysia" | "entre-deux";
 
-/** Statistiques de personnage (échelle 1-10) */
+/** Statistiques de personnage (échelle 0-100) */
 export interface Stats {
   force: number;
   vitesse: number;
@@ -44,7 +44,7 @@ export interface Entry {
   ordre?: number;
   /** Réservé à la catégorie chronologie : étiquette d'époque. */
   epoque?: string;
-  /** Statistiques du personnage (1-10) - Réservé aux personnages */
+  /** Statistiques du personnage (0-100) - Réservé aux personnages */
   stats?: Stats;
   /** Pouvoirs du personnage - Réservé aux personnages */
   pouvoirs?: Pouvoir[];
