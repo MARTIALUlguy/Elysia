@@ -89,12 +89,12 @@ export default function StatsBlock({ stats }: StatsBlockProps) {
           return (
             <div key={statKey} className="text-center">
               <div className="relative w-20 h-20 mx-auto">
-                <svg className="w-20 h-20" viewBox="0 0 80 80">
+                <svg className="w-20 h-20" viewBox="0 0 88 88">
                   {/* Cercle de fond */}
                   <circle
                     className="text-rule/20"
-                    cx={40}
-                    cy={40}
+                    cx={44}
+                    cy={44}
                     r={40}
                     fill="none"
                     stroke="currentColor"
@@ -102,8 +102,8 @@ export default function StatsBlock({ stats }: StatsBlockProps) {
                   />
                   {/* Cercle de progression */}
                   <circle
-                    cx={40}
-                    cy={40}
+                    cx={44}
+                    cy={44}
                     r={40}
                     fill="none"
                     stroke={color}
@@ -111,13 +111,13 @@ export default function StatsBlock({ stats }: StatsBlockProps) {
                     strokeLinecap="round"
                     strokeDasharray={circumference}
                     strokeDashoffset={offset}
-                    transform="rotate(-90 40 40)"
+                    transform="rotate(-90 44 44)"
                     style={{ transition: "stroke-dashoffset 0.5s ease-out" }}
                   />
                   {/* Valeur au centre */}
                   <text
-                    x={40}
-                    y={40}
+                    x={44}
+                    y={44}
                     textAnchor="middle"
                     dominantBaseline="middle"
                     className="font-display text-sm fill-ink"
