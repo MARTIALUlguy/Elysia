@@ -2,24 +2,28 @@
   "slug": "ithariel",
   "categorie": "pantheon",
   "nom": "Ithariel",
-  "resume": "Le dieu qui forge chaque âme individuellement — sans jamais la rattacher à un domaine divin, ce qui explique qu'il n'existe pas de « types » de mages sur Aetheria.",
+  "resume": "Le dieu qui forge chaque âme individuellement, cherchant celle qui porterait la réponse ultime contre le Voile.",
   "affinite": "aetheria",
   "fiche": {
     "Domaine": "Les âmes",
-    "Contribution": "Forge les âmes et insuffle la vie dans la matière",
-    "Héritage": "Esprit, émotions, pensée — l'origine de chaque âme individuelle"
+    "Rôle": "Forge chaque âme, insufflant vie et conscience",
+    "Objectif": "Créer l'âme qui découvrira comment vaincre le Voile définitivement",
+    "Pouvoir divins": "Modification de la nature profonde des âmes et création de nouveaux êtres vivants lorsque en contrôle de son Égide"
   },
   "paragraphes": [
-    "Ithariel est l'un des quatre dieux fondateurs. Sa contribution à la création du monde matériel fut de forger les âmes et d'insuffler la vie dans la matière façonnée par Aelion, léguant à toute chose vivante l'esprit, les émotions et la pensée.",
-    "Sa contribution dépasse la simple répartition des tâches divines : chaque âme qu'il forge est unique et n'appartient qu'à la personne qui la porte, sans lien permanent avec le domaine d'aucun des quatre dieux fondateurs. Ithariel lui donne vie, mais ne la façonne pas selon son propre domaine ; il se contente de l'ouvrir à l'existence, unique dès le premier instant.",
-    "C'est pour cette raison qu'il n'existe pas, à Aetheria, de « types » de mages qui correspondraient à un dieu en particulier — seulement des âmes, aussi nombreuses et différentes que les gens qui les portent. C'est cette même unicité qui rend possible, plus tard, l'existence de l'Étoffe, de la dérivation personnelle et de la Coupe."
+    "Ithariel était là, dans la Trame, avant que le Voile ne vienne tout menacer. Il combattit, comme les autres, participant à l'effort collectif pour créer les dimensions et sceller la corruption loin de l'existence pure.",
+    "Mais son véritable génie réside ailleurs. Avec Aelion, il eut cette idée folle : et si la solution venait non pas des dieux eux-mêmes, mais d'êtres radicalement différents ? Des êtres mortels, éphémères, capables de pensées que l'immortalité divine ne pourrait jamais produire. Ainsi, tandis qu'Aelion façonnait le monde physique, Ithariel se chargea de peupler ce monde d'âmes.",
+    "Chaque âme qu'il forge est unique, conçue avec un soin méticuleux. Il tente, à chaque fois, de créer celle qui porterait en elle la réponse — celle qui découvrirait, un jour, comment vaincre le Voile définitivement. Cette quête l'absorbe entièrement. Il observe les humains avec une attention presque obsessionnelle, étudiant leur maîtrise de l'Étoffe, analysant chaque progression comme une donnée précieuse. Chaque nouvelle génération d'âmes est plus complexe, plus puissante, plus subtile que la précédente.",
+    "Il est également responsable de la création des âmes des futurs Égides — à l'exception de celles d'Aelion, que ce dernier préfère choisir lui-même. Pour les autres dieux, Ithariel incruste dans ces âmes spécialement conçues les pouvoirs divins de leurs futurs maîtres, leur permettant de servir de pont entre le monde matériel et la Trame.",
+    "Car Ithariel ne se contente pas de créer. Il expérimente, il affine, il pousse les limites de ce que peut être une âme. Il veut que chaque humain soit unique, non pas par hasard, mais par conception. Et lorsqu'il prend le contrôle de son Égide, il peut aller plus loin encore : modifier la nature profonde des âmes, en altérer l'essence même, ou même créer de nouveaux êtres vivants à partir de la Trame."
   ],
   "liens": [
     "la-trame",
-    "etoffe",
+    "le-voile",
     "aelion",
     "vaereth",
     "nyxthar",
-    "derivation"
+    "etoffe",
+    "systeme-des-egides"
   ]
 }

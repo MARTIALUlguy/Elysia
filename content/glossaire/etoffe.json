@@ -2,24 +2,23 @@
   "slug": "etoffe",
   "categorie": "glossaire",
   "nom": "L'Étoffe",
-  "resume": "La matière de l'âme, propre à chaque individu, forgée par Ithariel — ce que travaille un mage d'Aetheria quand il lance un sort, sans rien demander à personne d'autre que lui-même.",
+  "resume": "La substance qui contient une âme et sert à lancer des sorts. Elle vient de la Trame mais est modifiée par les âmes pour devenir unique, formant la force vitale de chaque être.",
   "affinite": "aetheria",
   "fiche": {
-    "Nature": "Matière d'âme, propre à chaque individu",
-    "Origine": "Forgée par Ithariel",
-    "Point d'ancrage typique": "Les mains — parfois les yeux ou la voix"
+    "Nature": "Substance contenant l'âme, force vitale",
+    "Origine": "Issue de la Trame, transformée par chaque âme",
+    "Manifestation": "Ne prend forme que par la volonté et les sorts"
   },
   "paragraphes": [
-    "L'Étoffe est le nom donné à la matière d'âme, une fois qu'on cesse de la considérer comme une abstraction et qu'on commence à la traiter comme quelque chose qu'on peut plier, tirer, tailler.",
-    "C'est une matière vivante, propre à chaque individu, capable de prendre une forme active hors du corps par un point d'ancrage — le plus souvent les mains, parfois les yeux ou la voix selon la personne. Un mage qui la façonne ne demande rien à personne : il travaille directement ce dont il est fait.",
-    "Puisque chaque âme est unique dès sa forge par Ithariel, l'Étoffe de chaque mage a sa propre texture — c'est cette texture qui rend nécessaire la dérivation personnelle de toute ligne directrice, et qui, accumulée au fil du temps, finit par former la Coupe. C'est aussi cette texture qui, chez Magnolia, porte une impureté rare : un fragment du mana de Maeve, cousu dans sa propre Étoffe."
+    "L'Étoffe est la substance vivante qui enveloppe et contient l'âme. Elle n'est pas une simple énergie, mais bien la matière même dont sont faites la pensée, la volonté et la magie. Elle vient originellement de la Trame, cette entité primordiale qui imprègne Aetheria, mais chaque âme la modifie, la façonne, jusqu'à en faire quelque chose d'unique et d'irremplaçable.",
+    "Elle ne peut prendre forme concrète que par deux moyens : la volonté de son porteur, et l'exécution de sorts. Contrairement à une simple réserve de pouvoir, l'Étoffe est indissociable de l'être qu'elle anime. Travailler l'Étoffe, c'est travailler ce que l'on est au plus profond.",
+    "Pour la quasi-totalité des humains, l'Étoffe se cycle naturellement. Elle s'échappe du corps sous forme d'une aura imperceptible, puis se recharge par le lien direct que chaque être entretient avec la Trame. Ce mouvement perpétuel, invisible mais constant, est ce qui permet aux mages de pratiquer leur art sans craindre l'épuisement — tant qu'ils restent sur Aetheria, là où la Trame est omniprésente."
   ],
   "liens": [
     "ithariel",
-    "fiole",
+    "la-trame",
     "coupe",
     "derivation",
-    "ligne-directrice",
-    "magnolia-bloodraven"
+    "aetheria"
   ]
 }

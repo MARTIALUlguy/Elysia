@@ -2,22 +2,31 @@
   "slug": "vaereth",
   "categorie": "pantheon",
   "nom": "Vaereth",
-  "resume": "Le dieu qui tisse les liens entre toutes choses — relations, causes à effets, équilibre cosmique — et dont l'ancienne Égide permit, en secret, la naissance des Prémisses.",
+  "resume": "Le dieu qui tisse les liens entre toutes choses, créant la toile du destin et veillant à ce que l'humanité ne devienne pas une nouvelle menace pour la Trame.",
   "affinite": "aetheria",
   "fiche": {
     "Domaine": "Les liens et le destin",
-    "Contribution": "Tisse les liens entre toutes choses — fils du destin, connexions cosmiques",
-    "Héritage": "Relations, causes à effets, équilibre cosmique"
+    "Rôle": "Relie toutes choses entre elles, créant la toile cosmique",
+    "Crainte": "Qu'une humanité sans limites ne crée un désastre égal au Voile",
+    "Pouvoir divins": "Modification des liens et des limites autour de lui lorsque en contrôle de son Égide (couper le lien corps/âme, créer un lien d'obéissance absolute)"
   },
   "paragraphes": [
-    "Vaereth est l'un des quatre dieux fondateurs. Sa contribution à la création du monde matériel fut de tisser les liens entre toutes choses — les fils du destin, les connexions cosmiques — léguant au monde les relations, les causes à effets et l'équilibre cosmique.",
-    "C'est parce que son domaine est celui des liens et des connexions qu'il n'est pas étonnant que son ancienne Égide ait été, de toutes les Égides, celle capable de tisser — ou simplement de trouver — un espace hors de la vue divine : ce qui deviendra plus tard les Prémisses, où Maeve et Yvain purent vivre leur relation interdite."
+    "Vaereth faisait partie des entités de la Trame qui combattirent le Voile. Lorsque vint le temps de sceller cette menace, il apporta sa contribution unique : le concept de lien. Non pas des chaînes, mais des fils invisibles, des connexions qui unissent toute chose dans un réseau infini.",
+    "Une fois le monde matériel créé par Aelion et peuplé d'âmes par Ithariel, Vaereth se mit à l'œuvre. Il relia les âmes à la Trame, leur permettant de puiser en elle pour se recharger. Il relia les humains entre eux, créant les fondements de la société, de l'amour, de la collaboration. Il relia chaque être à son destin, chaque action à ses conséquences. Peu à peu, ses liens formèrent une toile si complexe, si dense, qu'elle en devint la trame même du destin — dictant non pas ce qui *devait* arriver, mais ce qui *pouvait* arriver, les limites dans lesquelles chaque âme pouvait évoluer.",
+    "Car Vaereth était convaincu d'une chose : une humanité sans aucune limite serait aussi dangereuse que le Voile lui-même. Il veilla donc à tout sécuriser, à tout verrouiller, à ce que chaque liberté ait son contrepoids, chaque pouvoir sa contrainte. C'est pour cette raison qu'il fut si hostile envers Maeve. Ce qu'elle avait fait en cédant une partie de son pouvoir divin à Yvain, en créant une matière capable de bloquer les liens divins, était pour lui une brèche dans l'ordre cosmique, une faille qui pourrait tout faire s'effondrer.",
+    "Pourtant, ironiquement, c'est aussi grâce à son domaine que les Prémisses purent exister. Son ancienne Égide, qui connaissait les secrets des liens mieux que quiconque, fut celle qui aida Maeve et Yvain à trouver cet espace entre les dimensions, ce refuge hors de la vue divine. Un paradoxe qui ne laisse pas Vaereth indifférent.",
+    "Lorsque Vaereth prend le contrôle de son Égide, ses pouvoirs se manifestent par la modification des liens qui l'entourent. Il peut couper celui qui unit le corps à l'âme, libérant cette dernière dans la Trame. Il peut créer des liens d'obéissance absolue, forçant une volonté à se soumettre à une autre. Dans ses mains, le destin lui-même devient malléable."
   ],
   "liens": [
-    "egide-de-vaereth",
-    "premisses",
+    "la-trame",
+    "le-voile",
     "aelion",
     "ithariel",
-    "nyxthar"
+    "nyxthar",
+    "maeve",
+    "yvain",
+    "premisses",
+    "egide-de-vaereth",
+    "systeme-des-egides"
   ]
 }

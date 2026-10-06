@@ -2,22 +2,23 @@
   "slug": "piece-entiere",
   "categorie": "glossaire",
   "nom": "La Pièce Entière",
-  "resume": "L'état de perfection individuelle, réservé à une poignée de mages par génération : le moment où faire et être deviennent la même chose, sans aucune perte.",
+  "resume": "Le summum de la forme d'une Coupe, quand elle devient la forme de l'âme elle-même. Un état de puissance extrême, impossible à reproduire ou à atteindre consciemment.",
   "affinite": "aetheria",
   "fiche": {
-    "Rareté": "Une poignée de mages par génération",
-    "Déclencheur": "Différent pour chaque personne — aucun protocole reproductible",
-    "Risque": "Consomme la fiole à grande vitesse, jusqu'au Repli"
+    "Nature": "Forme ultime de la Coupe",
+    "Manifestation": "Quand faire et être ne font plus qu'un",
+    "Particularités": "Impossible à reproduire, impossible à atteindre consciemment"
   },
   "paragraphes": [
-    "La Pièce Entière survient au moment où ce qu'un mage fait et ce qu'un mage est deviennent la même chose, sans intervalle, sans effort de traduction entre les deux. Pendant sa durée — toujours brève — la Coupe s'exprime sans aucune perte : chaque geste produit exactement l'effet que l'intention visait.",
-    "Elle ne suit aucun protocole reproductible. Le déclencheur est différent pour chaque personne, parfois différent à chaque fois pour la même personne — la rage pour l'un, un calme total pour un autre, une seule fois dans toute une vie pour un troisième, sans jamais se reproduire. C'est cette absence de méthode qui rend l'état impossible à enseigner, et donc impossible à banaliser.",
-    "Elle consomme la fiole d'Étoffe à une vitesse largement supérieure à l'usage normal, puisqu'elle exprime la Coupe à son maximum, sans retenue. Un mage qui la déclenche joue donc chaque fois avec la possibilité très réelle de vider sa fiole jusqu'au Repli."
+    "La Pièce Entière est l'apogée de la Coupe, cet instant fugace où la magie et l'âme ne font plus qu'un. C'est le moment où ce que fait le mage et ce qu'il est deviennent indissociables, où l'intention se confond avec l'exécution, où la pensée se matérialise sans la moindre perte ni la moindre hésitation.",
+    "Atteindre la Pièce Entière, c'est toucher du doigt la perfection absolue de sa Coupe. Chaque geste, chaque mouvement d'Étoffe, produit exactement l'effet visé avec une précision chirurgicale. La puissance qui en découle est sans commune mesure avec ce dont un mage est normalement capable. Pourtant, cet état ne peut être maintenu que brièvement, comme si l'univers lui-même ne pouvait tolérer une telle concentration de pureté magique.",
+    "Personne ne sait comment l'atteindre. Aucun protocole, aucune méthode ne permet de la déclencher à volonté. Pour certains, ce sera un moment de rage aveugle ; pour d'autres, un calme absolu. Certains ne l'atteindront qu'une fois dans leur vie, sans jamais pouvoir la reproduire. Cette impossibilité de la maîtriser, de l'enseigner ou même de la prévoir est ce qui fait de la Pièce Entière l'un des phénomènes les plus mystérieux et les plus redoutés de la magie d'Aetheria.",
+    "Quand un mage l'atteint, il possède, pour un instant, un pouvoir extrême. Mais cet état reste un mystère même pour ceux qui l'ont connu — une grâce éphémère, un cadeau de l'âme à elle-même."
   ],
   "liens": [
     "coupe",
-    "fiole",
-    "repli",
-    "entretissage"
+    "etoffe",
+    "derivation",
+    "repli"
   ]
 }

@@ -2,20 +2,22 @@
   "slug": "derivation",
   "categorie": "glossaire",
   "nom": "La dérivation",
-  "resume": "La traduction personnelle et intransmissible d'une ligne directrice — ce que chaque mage doit construire lui-même pour pouvoir réellement lancer un sort.",
+  "resume": "Le processus qui permet de lancer un sort. Chaque Étoffe étant unique, chaque dérivation l'est aussi.",
   "affinite": "aetheria",
   "fiche": {
-    "Nature": "Traduction personnelle et intransmissible d'une ligne directrice",
-    "Enseignable": "Non — seul un guidage vers sa propre dérivation est possible"
+    "Nature": "Processus de lancement d'un sort",
+    "Principe": "Traduction de la volonté en action magique",
+    "Base": "Repose sur trois piliers : renforcement, émission et altération de l'Étoffe"
   },
   "paragraphes": [
-    "La dérivation est ce que chaque mage doit construire lui-même, à partir de la ligne directrice, pour pouvoir réellement lancer le sort. Personne ne peut l'enseigner directement, parce qu'elle dépend de la texture propre de l'Étoffe de celui qui l'exécute. Un professeur peut guider un élève vers sa propre dérivation, mais ne peut jamais la lui donner toute faite.",
-    "C'est vrai dès le premier exercice à l'académie : même un sortilège de base, pratiqué par des centaines d'étudiants chaque année, prend une forme légèrement différente dans les mains de chacun. Un élève débutant produit souvent une dérivation maladroite, proche de la ligne directrice qu'on lui a enseignée — ce qui donne l'impression, à tort, que la magie serait générique à ce stade. Elle ne l'est jamais vraiment : elle est simplement encore peu affirmée.",
-    "Avec de la pratique, les dérivations d'un même mage, à travers des dizaines de sorts différents, finissent par converger vers un style reconnaissable : la Coupe."
+    "La dérivation est l'art de transformer une intention en magie concrète. C'est le processus par lequel un mage donne forme à ses sorts, en modelant son Étoffe selon sa volonté. Mais comme chaque Étoffe est unique, comme chaque âme a sa propre nature, la manière de lancer un même sort diffère radicalement d'une personne à l'autre.",
+    "Ce processus repose sur trois principes fondamentaux. Le renforcement permet de concentrer l'Étoffe, de la rendre plus dense, plus puissante. L'émission est l'acte de projeter cette Étoffe façonnée vers l'extérieur. L'altération, enfin, est la modification de la structure même de l'Étoffe pour lui donner la forme souhaitée. Ces trois étapes, combinées différemment par chaque individu, constituent la base de toute dérivation.",
+    "La dérivation est, par nature, personnelle et intime. Elle ne peut s'enseigner directement, car elle découle de la compréhension profonde de sa propre Étoffe. Seuls de rares individus, capables de percevoir et de comprendre les âmes des autres, peuvent offrir un guidage limité. Pour la plupart des mages, l'apprentissage de leur dérivation est un voyage solitaire, une exploration sans fin de ce qu'ils sont et de ce qu'ils peuvent devenir.",
+    "Il existe cependant une exception notable : la ligne directrice. Il s'agit en réalité d'un sort de Coupe qui a été suffisamment analysé, décortiqué, pour être transmis sous une forme standardisée. Ainsi, même un mage qui n'a pas encore découvert sa Coupe peut lancer une ligne directrice, car celle-ci a été convertie en une formule accessible à tous, indépendamment de leur propre Coupe."
   ],
   "liens": [
-    "ligne-directrice",
     "etoffe",
-    "coupe"
+    "coupe",
+    "ligne-directrice"
   ]
 }

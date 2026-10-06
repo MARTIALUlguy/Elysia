@@ -18,40 +18,160 @@
 
 ---
 
-## Modifications en cours / À valider
+## Modifications appliquées - Phase 1 : Fondations
 
-*(Section pour les changements en cours de discussion ou non encore appliqués)*
-
-### [30/09/2026] - GLOSSAIRE - astralithe.json
-- **Type** : précision/réorganisation
+### [30/09/2026] - PANTHEON - la-trame.json
+- **Type** : réécriture complète
 - **Auteur** : Mistral Vibe
 - **Description** : 
-  - Corriger incohérence résumé vs paragraphes (résumé mentionne "animaux et végétaux" mais paragraphes parlent uniquement des humains)
-  - Clarifier la distinction Astralithe (minéral) vs Matière Stellaire (manifestation)
-  - Préciser le lien entre Yvain/Maeve et la nature de l'Astralithe
-- **Liens impactés** : yvain, maeve, matiere-stellaire, astralins
-- **Statut** : À discuter
+  - Précisé : entité sans conscience, contient toute l'existence
+  - Clarifié : rôle des dieux (veillent à son intégrité)
+  - Ajouté : fractionnement pour créer dimensions et sceller le Voile
+  - Précisé : sur Aetheria, la Trame = la dimension elle-même
+  - Ajouté : fragments de Trame = frontières entre dimensions
+- **Liens impactés** : le-voile, aetheria, aelion, ithariel, vaereth, nyxthar, etoffe, repli
+- **Statut** : ✅ Appliqué
+
+### [30/09/2026] - PANTHEON - aelion.json
+- **Type** : réécriture complète
+- **Auteur** : Mistral Vibe
+- **Description** :
+  - Réécrit : histoire pré-Voile, combat, création des dimensions
+  - Ajouté : idée avec Ithariel de créer un monde peuplé d'êtres mortels
+  - Précisé : monde physique = terrain de jeu pour trouver solution contre Voile
+  - Ajouté : sélection des Égides après naissance, grande liberté
+  - Corrigé : Maeve déjà amoureuse d'Yvain avant de devenir Égide
+  - Ajouté : matière bloquant liens divins (Maeve/Yvain)
+  - Ajouté : Hypothèse de Valerius sur Maeve vivante bloquant nouveaux Égides
+  - Ajouté : pouvoir divin (créer/désintégrer matière à proximité)
+- **Liens impactés** : la-trame, le-voile, ithariel, maeve, yvain, premisses, systeme-des-egides
+- **Statut** : ✅ Appliqué
+
+### [30/09/2026] - PANTHEON - ithariel.json
+- **Type** : réécriture complète
+- **Auteur** : Mistral Vibe
+- **Description** :
+  - Réécrit : histoire pré-Voile, combat, création dimensions
+  - Précisé : forge les âmes, cherche LA réponse contre Voile
+  - Ajouté : crée âmes des Égides (sauf Aelion) avec pouvoirs divins incrustés
+  - Ajouté : observe humains et maîtrise de l'Étoffe
+  - Précisé : veut rendre chaque humain unique par conception
+  - Ajouté : pouvoir divin (modifier nature profonde des âmes, créer nouveaux êtres)
+- **Liens impactés** : la-trame, le-voile, aelion, vaereth, nyxthar, etoffe, systeme-des-egides
+- **Statut** : ✅ Appliqué
+
+### [30/09/2026] - PANTHEON - vaereth.json
+- **Type** : réécriture complète
+- **Auteur** : Mistral Vibe
+- **Description** :
+  - Réécrit : histoire pré-Voile, combat, scellement du Voile
+  - Précisé : après création matière/âmes, a tout relié
+  - Ajouté : liens = toile du destin et limites des âmes
+  - Précisé : crainte qu'humanité sans limite = nouveau Voile
+  - Ajouté : hostilité envers Maeve
+  - Ajouté : pouvoir divin (modifier liens/limites, couper lien corps/âme, créer lien d'obéissance)
+- **Liens impactés** : la-trame, le-voile, aelion, ithariel, nyxthar, maeve, yvain, premisses, egide-de-vaereth, systeme-des-egides
+- **Statut** : ✅ Appliqué
+
+### [30/09/2026] - PANTHEON - nyxthar.json
+- **Type** : réécriture complète
+- **Auteur** : Mistral Vibe
+- **Description** :
+  - Réécrit : histoire pré-Voile, combat, scellement du Voile
+  - Ajouté : a vu que 3 autres dieux prenaient trop à la Trame
+  - Précisé : créa temps et mort pour équilibre
+  - Ajouté : comprend peur humaine de mourir, rend derniers instants moins pénibles
+  - Ajouté : pouvoir divin (anéantir âmes autour, renvoyer dans Trame, stopper perception du temps)
+- **Liens impactés** : la-trame, le-voile, aelion, ithariel, vaereth, repli, systeme-des-egides
+- **Statut** : ✅ Appliqué
+
+### [30/09/2026] - GLOSSAIRE - etoffe.json
+- **Type** : réécriture complète
+- **Auteur** : Mistral Vibe
+- **Description** :
+  - Réécrit : substance contenant âme, pas simple énergie
+  - Précisé : vient de Trame, modifiée par chaque âme = unique
+  - Précisé : force vitale, ne prend forme que par volonté et sorts
+  - Ajouté : cycle naturel (aura imperceptible → recharge via Trame)
+  - Corrigé : pas de "texture" mais une nature différente
+  - Supprimé : exemples sur Magnolia
+  - Supprimé : référence à fiole
+- **Liens impactés** : ithariel, la-trame, coupe, derivation, aetheria
+- **Statut** : ✅ Appliqué
+
+### [30/09/2026] - GLOSSAIRE - derivation.json
+- **Type** : réécriture complète
+- **Auteur** : Mistral Vibe
+- **Description** :
+  - Réécrit : processus de lancement de sort
+  - Ajouté : chaque Étoffe unique → chaque dérivation unique
+  - Ajouté : 3 principes (renforcement, émission, altération)
+  - Précisé : personnelle, apprentissage solitaire
+  - Ajouté : exception ligne directrice (sort de Coupe analysé, standardisé)
+- **Liens impactés** : etoffe, coupe, ligne-directrice
+- **Statut** : ✅ Appliqué
+
+### [30/09/2026] - GLOSSAIRE - coupe.json
+- **Type** : réécriture complète
+- **Auteur** : Mistral Vibe
+- **Description** :
+  - Réécrit : sort innée de l'âme
+  - Précisé : révélation progressive par pratique et chance
+  - Ajouté : Égides = Coupe fixe dès désignation
+  - Corrigé : âme normale = 1 Coupe seulement
+  - Ajouté : cas multiple Coupes = Coupe classique + Coupe divine
+- **Liens impactés** : derivation, etoffe, piece-entiere, systeme-des-egides, ithariel
+- **Statut** : ✅ Appliqué
+
+### [30/09/2026] - GLOSSAIRE - piece-entiere.json
+- **Type** : réécriture complète
+- **Auteur** : Mistral Vibe
+- **Description** :
+  - Réécrit : sommum de la Coupe
+  - Précisé : quand faire et être ne font plus qu'un
+  - Précisé : impossible à reproduire/atteindre consciemment
+  - Précisé : puissance extrême, état bref
+  - Supprimé : référence à fiole
+- **Liens impactés** : coupe, etoffe, derivation, repli
+- **Statut** : ✅ Appliqué
+
+### [30/09/2026] - INSTITUTIONS - systeme-des-egides.json
+- **Type** : création
+- **Auteur** : Mistral Vibe
+- **Description** :
+  - Créé : fiche complète du système
+  - Précisé : pont entre monde matériel et Trame
+  - Ajouté : sélection différente pour Aelion (choix après naissance)
+  - Ajouté : autres dieux = âmes spéciales dès naissance (Ithariel forge)
+  - Ajouté : vie à Luminia, cœur des célébrations
+  - Ajouté : devoirs de surveillance variés
+  - Ajouté : pouvoirs par dieu (Aelion: créer matières, Ithariel: créer âmes, Vaereth: lire/créer liens, Nyxthar: renvoyer âme/altérer temps)
+- **Liens impactés** : aelion, ithariel, vaereth, nyxthar, la-trame, luminia, maeve, egide-de-vaereth
+- **Statut** : ✅ Appliqué
+
+### [30/09/2026] - GLOSSAIRE - fiole.json
+- **Type** : suppression
+- **Auteur** : Mistral Vibe
+- **Description** : Fichier supprimé comme demandé (concept intégré à etoffe.json)
+- **Impact** : Toutes les références à "fiole" dans autres fiches à mettre à jour
+- **Statut** : ✅ Supprimé
 
 ---
 
-## Historique des modifications
+## Index des fiches à revoir (après Phase 1)
 
-*(Section vide - à remplir au fur et à mesure)*
-
----
-
-## Index des fiches à revoir
-
-### Priorité Haute (fondations)
-- [ ] pantheon/nyxthar.json *(manquant ?)*
-- [ ] pantheon/le-voile.json *(à vérifier : distinction Voile/Prémisses)*
-- [ ] pantheon/la-trame.json *(à vérifier : rôle exact)*
+### ⚠️ À CORRIGER (références à "fiole" à remplacer)
+- [ ] glossaire/astralithe.json (2 occurrences)
+- [ ] glossaire/entretissage.json (1 occurrence)
+- [ ] lieux/aetheria.json (1 occurrence)
+- [ ] chronologie/apprentissage-et-progres.json (2 occurrences + lien)
+- [ ] personnages/egide-de-vaereth.json (1 occurrence)
+- [ ] glossaire/repli.json (3 occurrences + lien)
+- [ ] personnages/magnolia-bloodraven.json (2 occurrences + lien)
 
 ### Priorité Moyenne (cohérence narrative)
-- [ ] glossaire/astralithe.json *(incohérence animaux/végétaux)*
-- [ ] glossaire/etoffe.json *(lien avec Magnolia à préciser)*
-- [ ] personnages/maeve.json *(durée d'exil : 221 ans ? à vérifier avec chronologie)*
-- [ ] lieux/elysia.json *(à harmoniser avec aetheria.json)*
+- [ ] personnages/maeve.json (durée d'exil : 221 ans ? à vérifier avec chronologie)
+- [ ] lieux/elysia.json (à harmoniser avec aetheria.json)
 
 ### Priorité Basse (détails)
 - [ ] Vérifier tous les liens internes (slugs référencés existants)
@@ -62,10 +182,7 @@
 
 ## Idées en attente
 
-*(Idées de modifications ou d'ajouts non encore planifiés)*
-
-- Ajouter une fiche "système des Égides" pour clarifier le rôle de Maeve
 - Créer une fiche "fragment de mana" pour expliquer l'impureté de Magnolia
-- Développer la fiche Nyxthar (domaine inconnu)
+- Développer la fiche le-voile.json (domaine, nature)
 - Clarifier la relation entre Trame, Voile, Prémisses
 - Ajouter une fiche "chute de Kallista" pour détailler l'affrontement avec Kaelen

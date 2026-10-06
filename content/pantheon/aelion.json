@@ -2,26 +2,28 @@
   "slug": "aelion",
   "categorie": "pantheon",
   "nom": "Aelion",
-  "resume": "Le dieu qui matérialise la matière à partir de la Trame — corps physiques, roches, montagnes, océans — et dont le trône est vacant depuis le bannissement de son Égide, Maeve.",
+  "resume": "Le dieu de la matière, qui a conçu le monde physique comme un terrain de jeu pour des êtres capables de trouver, un jour, le moyen de vaincre le Voile.",
   "affinite": "aetheria",
   "fiche": {
-    "Domaine": "La matière",
-    "Contribution": "Matérialise la matière à partir de la Trame",
-    "Héritage": "Corps physique, roches, montagnes, océans",
-    "État du trône": "Vacant depuis le bannissement de Maeve, son ancienne Égide"
+    "Domaine": "La matière physique",
+    "Rôle": "Créateur du monde matériel et de ses lois",
+    "Particularité": "Choisit ses Égides après leur naissance, leur accordant une liberté quasi totale",
+    "Pouvoir divins": "Création ou désintégration de toute matière à proximité lorsque en contrôle de son Égide"
   },
   "paragraphes": [
-    "Aelion est l'un des quatre dieux fondateurs qui se réveillèrent après l'isolement du Voile, dans une dimension vide et silencieuse. Face à ce monde désert, il apporta sa pièce essentielle à la création du monde matériel : matérialiser la matière à partir de la Trame, donnant naissance aux corps physiques, aux roches, aux montagnes et aux océans.",
-    "Maeve fut son Égide, choisie pour incarner une part de son pouvoir divin sur le plan matériel — jusqu'à ce qu'elle tombe amoureuse du mortel Yvain et lui cède une partie de ce pouvoir, une transgression qui lui valut le bannissement dans le Voile.",
-    "Le trône d'Aelion reste vacant depuis lors. Selon l'hypothèse de Valerius, cette vacance serait directement liée à l'anomalie dimensionnelle que représente Kaelen, et sa résolution — par la libération de Maeve ou la désignation d'un nouvel Égide — pourrait être nécessaire pour stabiliser les frontières entre les mondes."
+    "Aelion faisait partie des entités qui peuplaient la Trame avant que le Voile ne menace son existence. Il combattit aux côtés des autres, participant à l'élaboration du concept même de dimension — cette révolution qui permettrait d'isoler la corruption du Voile loin de la Trame principale.",
+    "Mais Aelion et Ithariel allèrent plus loin. Ensemble, ils eurent une idée audacieuse : créer un monde peuplé d'êtres différents d'eux, des êtres mortels, limités, mais capables de pensée originale. Ces créatures, en explorant des chemins que les dieux n'auraient jamais imaginés, pourraient peut-être découvrir le moyen de vaincre définitivement le Voile. Ainsi naquit le monde physique, non pas comme une prison, mais comme un terrain de jeu infini, un laboratoire à ciel ouvert où chaque existence serait une expérience unique.",
+    "Contrairement aux autres dieux, Aelion n'a jamais créé d'êtres dans le seul but d'en faire ses Égides. Il les choisit après leur naissance, parmi ceux dont la personnalité l'intrigue. Et une fois sélectionné, il leur accorde une liberté que les autres dieux jugent souvent excessive. Il observe, guide à peine, n'intervenant que dans les situations les plus désespérées. Lorsque Maeve, avec son tempérament aventureux et rebelle, attira son attention, il sut immédiatement qu'elle serait différente. Il la laissa faire, confiant que son instinct la mènerait vers des découvertes intéressantes.",
+    "Cette confiance fut récompensée au-delà de ses espérances. Maeve et Yvain — déjà unis par l'amour bien avant que Maeve ne devienne Égide — parvinrent à créer une matière capable de bloquer les liens divins, empêchant la Trame d'y pénétrer directement. Lorsque Aelion révéla cette découverte aux autres dieux, les réactions furent mitigées. D'un côté, ils perdraient une partie de leur contrôle sur l'humanité ; de l'autre, cette matière offrait une piste prometteuse contre le Voile. Après débat, ils décidèrent de ne pas intervenir, laissant l'expérience suivre son cours.",
+    "Mais cette liberté eut un prix. Lors d'une cérémonie dédiée à Aelion, Maeve dut révéler l'existence de son lien avec Yvain — un lien qui, par sa nature même, divisait le contrôle qu'Aelion pouvait exercer sur elle. L'affrontement qui s'ensuivit entre le couple et les conseillers et Égides de l'époque fut inévitable. Depuis, le lien d'Aelion avec son Égide reste présent, mais incomplet. Tant que Maeve n'a pas été tuée, tant qu'elle existe encore quelque part dans la Trame, le dieu ne peut désigner de nouvel Égide. Valérius, dans ses recherches, a d'ailleurs émis l'hypothèse que c'est précisément cette survie de Maeve qui bloque la nomination d'un successeur."
   ],
   "liens": [
     "la-trame",
-    "maeve",
-    "systeme-des-egides",
+    "le-voile",
     "ithariel",
-    "vaereth",
-    "nyxthar",
-    "kaelen"
+    "maeve",
+    "yvain",
+    "premisses",
+    "systeme-des-egides"
   ]
 }

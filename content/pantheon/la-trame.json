@@ -2,18 +2,18 @@
   "slug": "la-trame",
   "categorie": "pantheon",
   "nom": "La Trame",
-  "resume": "L'entité primordiale, infinie et unifiée, d'où tout émane et où tout retourne — l'ordre absolu, source de la magie d'Aetheria et destination finale de toute âme.",
+  "resume": "L'entité primordiale sans conscience, contenant toute l'existence. Les dieux veillent à son intégrité, car sans elle, rien n'existerait.",
   "affinite": "aetheria",
   "fiche": {
-    "Nature": "Entité primordiale, infinie et unifiée",
-    "Représente": "L'ordre absolu, l'harmonie parfaite, l'équilibre originel",
-    "Présence": "Imprègne l'ensemble du plan dimensionnel d'Aetheria — non localisable, non tangible"
+    "Nature": "Entité primordiale sans conscience",
+    "Rôle": "Contient toute l'existence, toute matière, toute énergie",
+    "Importance": "Sans elle, rien n'existerait — les dieux protègent son intégrité"
   },
   "paragraphes": [
-    "Au commencement, il n'y avait que la Trame : une entité primitive, infinie et unifiée, contenant toute existence, toute conscience, toute matière et toute énergie. Elle est à la fois tout et rien — un tissu divin d'où tout émane et où tout retourne.",
-    "Au fil d'un temps immémorial, des fragments de la Trame développèrent une volonté propre : ce fut la naissance des dieux, qui vécurent en harmonie en son sein jusqu'à l'apparition du Voile. Pour isoler cette menace, une partie de la Trame fut fracturée par les dieux, donnant naissance au concept même d'espace et à une infinité de dimensions — la majorité des dieux perdant leur conscience dans l'opération pour retourner s'y fondre et la stabiliser.",
-    "Sur Aetheria, la Trame n'est pas un endroit qu'on visite ni une réserve qu'on va puiser au loin : elle est présente sur l'ensemble du plan dimensionnel, de la même manière qu'une couleur de fond imprègne toute une toile sans être elle-même un objet posé sur cette toile. C'est ce qui permet à la fiole d'Étoffe de tout mage de se remplir avec le temps, et c'est vers elle que se dissout, lentement, toute âme entrée en Repli sur ce monde.",
-    "Certaines des dimensions nées de la fracturation originelle ont conservé un infime fragment de la Trame en leur sein ; d'autres n'en ont hérité aucun — une différence invisible à l'œil, mais qui détermine le sort d'une âme repliée loin d'Aetheria."
+    "La Trame n'est ni un dieu, ni une force, ni même une conscience. C'est l'entité primitive qui précède tout, qui contient tout, et sans laquelle rien ne pourrait exister. Elle n'a ni volonté, ni but, ni désir — elle est, simplement, l'être absolu dont dépend toute existence.",
+    "Lorsque le Voile apparut, menaçant de corrompre son essence même, les entités qui la peuplaient — celles qui deviendront plus tard les dieux — se mobilisèrent. Ensemble, elles conçurent l'impossible : fractionner la Trame. En la divisant, elles créèrent une infinité de dimensions, chacune isolée comme une bulle dans l'océan de l'existence. Le Voile fut scellé dans l'une d'entre elles, loin de la Trame principale.",
+    "Sur Aetheria, la Trame n'est pas un lieu à atteindre ou une réserve à puiser. Elle est la dimension elle-même, omniprésente et pourtant intouchable, comme l'air qu'on ne voit pas mais dont on ne peut se passer. Elle imprègne chaque particule, chaque être, chaque pensée, formant le tissu invisible sur lequel repose le monde matériel.",
+    "Les fragments de Trame, eux, constituent les frontières entre les dimensions — ces limites infranchissables qui séparent les mondes les uns des autres. Sans cette séparation, le Voile pourrait à nouveau menacer l'équilibre de toute chose."
   ],
   "liens": [
     "le-voile",
@@ -22,8 +22,7 @@
     "ithariel",
     "vaereth",
     "nyxthar",
-    "fiole",
-    "repli",
-    "etoffe"
+    "etoffe",
+    "repli"
   ]
 }

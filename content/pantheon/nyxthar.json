@@ -2,22 +2,28 @@
   "slug": "nyxthar",
   "categorie": "pantheon",
   "nom": "Nyxthar",
-  "resume": "Le dieu qui crée le temps et la mort, permettant à toute âme de retourner un jour à la Trame — le cycle qui fait de la mort naturelle un retour, non une fin.",
+  "resume": "Le dieu du temps et de la mort, qui veilla à l'équilibre de la Trame en limitant la durée de vie des humains.",
   "affinite": "aetheria",
   "fiche": {
     "Domaine": "Le temps et la mort",
-    "Contribution": "Crée le temps et la mort, permettant aux âmes de retourner à la Trame",
-    "Héritage": "Évolution, finitude, renaissance"
+    "Rôle": "Créateur du temps et de la finitude, garant de l'équilibre",
+    "Philosophie": "Rend les derniers instants des humains les moins pénibles possible",
+    "Pouvoir divins": "Anéantissement des âmes autour de lui et renvoi dans la Trame, arrêt de la perception du temps lorsque en contrôle de son Égide"
   },
   "paragraphes": [
-    "Nyxthar est l'un des quatre dieux fondateurs. Sa contribution à la création du monde matériel fut de créer le temps et la mort, permettant aux âmes de retourner à la Trame une fois leur vie achevée — léguant au monde l'évolution, la finitude et la renaissance.",
-    "C'est grâce à lui que la mort n'est pas, dans cet univers, une fin en soi mais un retour : le cycle que suit toute âme repliée sur Aetheria, se dissolvant progressivement jusqu'à rejoindre la Trame globale."
+    "Nyxthar était là, dans la Trame, avant que le Voile ne vienne tout perturber. Il combattit aux côtés des autres entités pour sceller cette menace, participant à la création des dimensions qui isoleraient la corruption.",
+    "Mais lorsque Aelion, Ithariel et Vaereth se mirent à créer l'humanité, Nyxthar remarqua quelque chose d'alarmeant. Chaque âme nouvelle, chaque être pensant, puisait dans la Trame pour exister, pour grandir, pour évoluer. Et cette consommation, bien que minime à l'échelle individuelle, était appelée à s'amplifier, à se multiplier, jusqu'à peut-être menacer l'équilibre même de la Trame. Alors il prit une décision qui allait changer la nature de l'existence : il créa le temps. Et avec le temps, la mort.",
+    "Ce fut un choc pour les autres dieux. Le concept de finitude était étranger à des êtres immortels. Mais Nyxthar leur expliqua : sans limite, sans fin, les humains ne reconnaîtraient jamais la valeur de ce qu'ils possédaient. Le temps leur donnerait une urgence, une raison d'agir. La mort leur rappellerait la précarité de leur existence, les poussant à chercher, à innover, à se dépasser avant que tout ne s'achève. Et surtout, elle garantirait que la Trame ne serait jamais épuisée par une croissance infinie.",
+    "Nyxthar comprend la peur des humains face à la mort. Il la perçoit, cette terreur primitive qui les habite. Et cela le rend triste. Alors il fait de son mieux pour adoucir leurs derniers instants, pour que le passage vers la Trame soit, non pas une fin douloureuse, mais une transition paisible. Car il sait une chose que les mortels ignorent : la mort n'est pas une disparition, mais un retour. Un retour à la source, à la Trame, où chaque âme peut, un jour, renaître.",
+    "Lorsque Nyxthar prend le contrôle de son Égide, il peut exercer ses pouvoirs les plus redoutables. D'un geste, il peut anéantir les âmes autour de lui, les renvoyant brutalement dans la Trame. D'un autre, il peut arrêter la perception du temps pour ceux qui l'entourent, les plongeant dans un état où les secondes deviennent des éternités, ou où des heures ne sont plus que des instants."
   ],
   "liens": [
     "la-trame",
-    "repli",
+    "le-voile",
     "aelion",
     "ithariel",
-    "vaereth"
+    "vaereth",
+    "repli",
+    "systeme-des-egides"
   ]
 }
