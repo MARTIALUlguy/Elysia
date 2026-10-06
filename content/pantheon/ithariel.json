@@ -2,13 +2,19 @@
   "slug": "ithariel",
   "categorie": "pantheon",
   "nom": "Ithariel",
-  "resume": "Il forge les âmes, une par une, dans l’espoir que l’une d’elles trouvera un jour comment vaincre le Voile.",
+  "resume": "Il forge les âmes, une par une.",
   "affinite": "aetheria",
+  "fiche": {
+    "Domaine": "Les âmes",
+    "Rôle": "Forge chaque âme, insufflant vie et conscience",
+    "Pouvoirs divins": "Modification de la nature profonde des âmes et création de nouveaux êtres vivants lorsqu'en contrôle de son Égide"
+  },
   "paragraphes": [
-    "Ithariel était présent dans la Trame avant que le Voile ne vienne tout menacer. Comme les autres entités, il a combattu pour créer les dimensions et sceller cette corruption loin de la source de toute existence. Mais son rôle ne s’est pas arrêté là.",
-    "Avec Aelion, il a eu une intuition : et si la solution ne venait pas des dieux eux-mêmes, mais d’êtres complètement différents ? Des êtres mortels, éphémères, capables de raisonnements et d’idées que l’éternité divine ne permettrait jamais. Alors qu’Aelion façonnait la matière du monde, Ithariel s’est attelé à forger les âmes qui l’habiteraient.",
-    "Chaque âme qu’il crée est unique. Il les façonne une par une, en essayant chaque fois une approche différente, comme un artisan perfectionnant son art. Il espère, secrètement, que l’une d’elles parviendra un jour à découvrir comment vaincre le Voile. Cette quête le pousse à observer les humains avec une attention particulière, analysant leur manière de manipuler l’Étoffe, notant leurs progrès comme leurs échecs.",
-    "Il est également responsable de la création des âmes destinées à devenir Égides — sauf pour Aelion, qui préfère choisir les siennes lui-même. Pour les autres dieux, il y incruste une partie de leur pouvoir divin, afin que ces futurs Égides puissent servir de pont entre la Trame et le monde matériel."
+    "Ithariel était présent dans la Trame avant que le Voile ne vienne tout menacer. Comme les autres entités, il a combattu pour créer les dimensions et sceller cette corruption.",
+    "Avec Aelion, il a eu une idée : un monde peuplé d’êtres différents des dieux. Des êtres mortels, capables de raisonnements que l’immortalité divine ne permettrait jamais. Alors qu’Aelion façonnait la matière du monde, Ithariel s’est mis à forger les âmes qui l’habiteraient.",
+    "Chaque âme qu’il crée est unique. Il les façonne une par une, essayant chaque fois quelque chose de nouveau. Il espère que l’une d’elles parviendra un jour à découvrir comment vaincre le Voile.",
+    "Il observe les humains, leur façon de manipuler l’Étoffe. Il note leurs progrès, leurs échecs. Parfois, il modifie sa méthode pour la prochaine âme.",
+    "Il forge aussi les âmes des Égides des autres dieux, sauf celles d’Aelion que ce dernier préfère choisir lui-même. Pour les autres dieux, il y incruste une partie de leur pouvoir divin, afin que ces futurs Égides puissent servir de pont entre la Trame et le monde matériel."
   ],
   "liens": [
     "la-trame",

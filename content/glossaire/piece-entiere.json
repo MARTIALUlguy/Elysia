@@ -4,11 +4,15 @@
   "nom": "La Pièce Entière",
   "resume": "Le moment fugace où la Coupe atteint sa perfection absolue, où l’intention et l’exécution ne font plus qu’un.",
   "affinite": "aetheria",
+  "fiche": {
+    "Nature": "Forme ultime de la Coupe",
+    "Manifestation": "Quand faire et être ne font plus qu'un"
+  },
   "paragraphes": [
     "La Pièce Entière représente l’apogée de la Coupe, cet instant exceptionnel où la magie et l’âme du mage ne forment plus qu’une seule entité. C’est le moment où ce que fait le mage et ce qu’il est deviennent indissociables, où l’intention se confond avec l’exécution, où la pensée se matérialise sans la moindre perte ni la moindre hésitation.",
     "Atteindre la Pièce Entière, c’est toucher à la perfection absolue de sa Coupe. Chaque geste, chaque mouvement d’Étoffe, produit exactement l’effet visé avec une précision chirurgicale. La puissance qui en découle dépasse alors largement ce dont un mage est normalement capable. Pourtant, cet état ne peut être maintenu que très brièvement, comme si l’univers lui-même ne pouvait tolérer une telle concentration de pureté magique.",
-    "Personne ne sait vraiment comment l’atteindre. Aucun protocole, aucune méthode ne permet de la déclencher à volonté. Pour certains, cela arrive dans un moment de rage aveugle. Pour d’autres, dans un calme absolu. Certains ne l’atteignent qu’une seule fois dans leur vie, sans jamais pouvoir reproduire cet exploit. Cette impossibilité de la maîtriser, de l’enseigner ou même de la prévoir est ce qui fait de la Pièce Entière l’un des phénomènes les plus mystérieux de la magie d’Aetheria.",
-    "Quand un mage l’atteint, il possède, pour un instant éphémère, un pouvoir extrême. Mais cet état reste un mystère même pour ceux qui l’ont connu. Une grâce passagère, un cadeau que l’âme s’offre à elle-même, sans explication ni garantie de retour."
+    "Personne ne sait vraiment comment l’atteindre. Aucun protocole, aucune méthode ne permet de la déclencher à volonté. Pour certains, cela arrive dans un moment de rage aveugle. Pour d’autres, dans un calme absolu. Certains ne l’atteignent qu’une seule fois dans leur vie, sans jamais pouvoir reproduire cet exploit.",
+    "Quand un mage l’atteint, il possède, pour un instant éphémère, un pouvoir extrême. Mais cet état reste un mystère même pour ceux qui l’ont connu."
   ],
   "liens": [
     "coupe",

@@ -2,14 +2,18 @@
   "slug": "coupe",
   "categorie": "glossaire",
   "nom": "La Coupe",
-  "resume": "Le sort innée de l’âme, qui se révèle progressivement avec la pratique et la chance.",
+  "resume": "Le sort innée de l’âme, qui se révèle progressivement avec la pratique.",
   "affinite": "aetheria",
+  "fiche": {
+    "Nature": "Sort innée, propre à chaque âme",
+    "Déclenchement": "Révélation progressive par la pratique magique"
+  },
   "paragraphes": [
     "La Coupe n’est ni un style de magie, ni une compétence que l’on acquiert par l’entraînement. C’est le sort qui émerge naturellement de l’âme elle-même, cette capacité unique et profonde qui y est ancrée dès sa création par Ithariel. Elle ne s’obtient pas par un effort conscient, ne se débloque pas à un moment précis après une révélation soudaine.",
-    "Elle se révèle lentement, au fil de la pratique de la magie. Parfois, un déclic survient après des années d’efforts. Parfois, elle reste cachée toute une vie, et son porteur meurt sans jamais avoir conscience de l’avoir possédée. Il n’y a pas de méthode infaillible pour la découvrir, seulement la persévérance et, dans certains cas, la chance.",
-    "Pour les Égides, la situation est différente. Leur Coupe leur est attribuée dès leur désignation par leur dieu, comme une marque divine qui s’ajoute à leur âme. Elle est fixe, immuable, et leur confère des capacités spécifiques. Les anciens Égides d’Aelion, par exemple, possédaient ainsi leur Coupe naturelle, à laquelle s’ajoutait une Coupe divine octroyée par le dieu lui-même.",
-    "Une âme normale, dans sa forme la plus pure, ne peut porter qu’une seule Coupe. La possibilité d’en posséder plusieurs n’existe que dans un cas très précis : lorsque une Coupe classique, forgée par Ithariel, coexiste avec une Coupe divine, accordée par un dieu à son Égide. C’est l’une des marques les plus tangibles de la faveur divine.",
-    "La Coupe reste un phénomène relativement rare. Beaucoup de mages pratiquent la magie toute leur vie sans jamais en découvrir la leur. Mais quand elle apparaît, elle devient la signature du mage, aussi reconnaissable qu’une écriture ou une voix, et souvent plus puissante que n’importe quel sort appris."
+    "Elle se révèle lentement, au fil de la pratique de la magie. Parfois, un déclic survient après des années d’efforts. Parfois, elle reste cachée toute une vie, et son porteur meurt sans jamais avoir conscience de l’avoir possédée.",
+    "Pour les Égides, la situation est différente. Leur Coupe leur est attribuée dès leur désignation par leur dieu, comme une marque divine qui s’ajoute à leur âme. Elle est fixe, immuable, et leur confère des capacités spécifiques.",
+    "Une âme normale, dans sa forme la plus pure, ne peut porter qu’une seule Coupe. La possibilité d’en posséder plusieurs n’existe que dans un cas : lorsque une Coupe classique, forgée par Ithariel, coexiste avec une Coupe divine, accordée par un dieu à son Égide.",
+    "La Coupe reste un phénomène relativement rare. Beaucoup de mages pratiquent la magie toute leur vie sans jamais en découvrir la leur. Mais quand elle apparaît, elle devient la signature du mage, aussi reconnaissable qu’une écriture ou une voix."
   ],
   "liens": [
     "derivation",

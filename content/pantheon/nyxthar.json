@@ -2,14 +2,19 @@
   "slug": "nyxthar",
   "categorie": "pantheon",
   "nom": "Nyxthar",
-  "resume": "Il a créé le temps et la mort, par nécessité plutôt que par choix.",
+  "resume": "Il a créé le temps et la mort.",
   "affinite": "aetheria",
+  "fiche": {
+    "Domaine": "Le temps et la mort",
+    "Rôle": "Créateur du temps et de la finitude",
+    "Pouvoirs divins": "Anéantissement des âmes autour de lui et renvoi dans la Trame, arrêt de la perception du temps lorsqu'en contrôle de son Égide"
+  },
   "paragraphes": [
-    "Nyxthar se trouvait dans la Trame avant que le Voile ne vienne tout perturber. Il a combattu avec les autres pour créer les dimensions nécessaires à son isolement. Jusqu’ici, rien ne le distinguait particulièrement des autres entités.",
-    "Mais lorsque Aelion, Ithariel et Vaereth ont commencé à créer l’humanité, il a remarqué quelque chose d’alarmeant. Chaque nouvelle âme, chaque être pensant, puisait dans la Trame pour exister, grandir, évoluer. Individuellement, ce prélèvement était infime. Mais cumulé, il risquait de menacer l’équilibre même de la Trame. Alors il a pris une décision qui a changé la nature de l’existence : il a créé le temps. Et avec le temps, inévitablement, la mort.",
-    "Les autres dieux ont d’abord eu du mal à comprendre. L’idée de finitude leur était complètement étrangère. Nyxthar leur a expliqué que sans limites, les humains ne sauraient pas apprécier ce qu’ils possédaient. Le temps leur donnerait une urgence, une raison d’agir. La mort leur rappellerait la précarité de leur existence, les poussant à innover plutôt qu’à stagner. Surtout, cela garantirait que la Trame ne serait jamais épuisée par une croissance sans fin.",
-    "Il comprend la peur que les humains éprouvent face à la mort. Il la perçoit comme une réalité profonde de leur condition. Plutôt que de la juger, il essaie de rendre leurs derniers instants moins difficiles. Il sait aussi, même si les mortels l’ignorent, que la mort n’est pas une fin en soi. C’est un retour — un retour à la Trame, où chaque âme peut, un jour, renaître.",
-    "Quand il prend le contrôle de son Égide, il peut exercer des pouvoirs liés à son domaine. D’un geste, il peut anéantir les âmes autour de lui, les renvoyant dans la Trame. Ou il peut arrêter le temps pour ceux qui l’entourent, les plongeant dans un état où les secondes s’étirent ou où les heures se contractent."
+    "Nyxthar se trouvait dans la Trame avant que le Voile ne vienne tout perturber. Il a combattu avec les autres pour créer les dimensions nécessaires à son isolement.",
+    "Lorsque Aelion, Ithariel et Vaereth ont commencé à créer l’humanité, il a remarqué quelque chose : chaque nouvelle âme puisait dans la Trame. Individuellement, ce prélèvement était infime, mais cumulé, il risquait de menacer l’équilibre. Alors il a pris une décision : il a créé le temps. Et avec le temps, la mort.",
+    "Les autres dieux ont d’abord eu du mal à comprendre. L’idée de finitude leur était étrangère. Nyxthar leur a expliqué que sans limites, les humains ne sauraient pas apprécier ce qu’ils possédaient. Le temps leur donnerait une urgence. La mort leur rappellerait qu’ils devaient agir.",
+    "Il comprend la peur que les humains éprouvent face à la mort. Il sait que la mort n’est pas une fin, mais un retour à la Trame, où chaque âme peut renaître.",
+    "Quand il prend le contrôle de son Égide, il peut anéantir les âmes autour de lui ou arrêter le temps pour ceux qui l’entourent."
   ],
   "liens": [
     "la-trame",
