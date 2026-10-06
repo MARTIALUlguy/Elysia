@@ -2,12 +2,12 @@
   "slug": "etoffe",
   "categorie": "glossaire",
   "nom": "L'Étoffe",
-  "resume": "La substance de l'âme.",
+  "resume": "La substance qui enveloppe l’âme et permet la magie. Elle puise son essence dans la Trame, mais chaque âme la transforme à son image.",
   "affinite": "aetheria",
   "paragraphes": [
-    "L'Étoffe enveloppe l'âme. Ce n'est pas de l'énergie. C'est la matière de la pensée, de la volonté, de la magie. Elle vient de la Trame, mais chaque âme la transforme.",
-    "Elle ne prend forme que par la volonté ou par les sorts. On ne peut pas la toucher, mais on peut la sentir.",
-    "Pour la plupart des gens, elle se cycle naturellement. Elle s'échappe du corps, puis se recharge via la Trame. C'est pour ça que les mages ne s'épuisent pas."
+    "L’Étoffe est la matière même de l’âme. Ce n’est pas une simple énergie, mais bien la substance qui compose la pensée, la volonté, et par extension la magie. Elle trouve son origine dans la Trame, cette entité primordiale qui imprègne Aetheria, mais chaque âme la modifie profondément à son contact, la rendant aussi unique que son porteur.",
+    "Elle ne se manifeste concrètement que de deux manières : par la volonté directe de celui qui la possède, ou par l’exécution d’un sort. On ne peut pas la toucher comme on toucherait un objet matériel, mais les mages expérimentés peuvent la sentir, surtout lorsqu’ils la travaillent activement.",
+    "Pour la grande majorité des humains, l’Étoffe suit un cycle naturel. Elle s’échappe constamment du corps sous forme d’une aura invisible, puis se recharge grâce au lien permanent que chaque être entretient avec la Trame. C’est ce mouvement perpétuel qui permet aux mages de pratiquer leur art sans craindre l’épuisement total — tant qu’ils restent sur Aetheria, là où la Trame est omniprésente."
   ],
   "liens": [
     "ithariel",

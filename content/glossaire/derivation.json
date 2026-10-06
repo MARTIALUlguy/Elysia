@@ -2,13 +2,13 @@
   "slug": "derivation",
   "categorie": "glossaire",
   "nom": "La dérivation",
-  "resume": "La manière de lancer un sort.",
+  "resume": "La manière personnelle dont un mage transforme sa volonté en magie. Chaque Étoffe étant unique, chaque dérivation l’est aussi.",
   "affinite": "aetheria",
   "paragraphes": [
-    "La dérivation, c'est comment un mage transforme sa volonté en magie. Comme chaque Étoffe est différente, chaque dérivation l'est aussi.",
-    "Elle repose sur le renforcement de l'Étoffe, son émission, son altération. Mais chaque mage combine ces principes à sa manière.",
-    "On ne peut pas l'enseigner. Elle s'apprend seule. Seuls quelques-uns peuvent guider un peu.",
-    "La plupart des sorts viennent de l'analyse de Coupes. Presque tous, en fait. Sans ça, chaque mage ne pourrait lancer que ses propres sorts."
+    "La dérivation est le processus par lequel un mage donne forme à sa magie. Elle représente la traduction concrète de sa volonté en action, la manière dont il modeler son Étoffe pour produire un effet précis. Comme chaque âme est différente, et donc chaque Étoffe l’est aussi, chaque dérivation devient nécessairement unique à son utilisateur.",
+    "Ce processus repose sur trois principes fondamentaux, même si leur application varie énormément d’un mage à l’autre. Le renforcement permet de concentrer l’Étoffe, de la densifier pour lui donner plus de puissance. L’émission consiste à projeter cette Étoffe façonnée vers l’extérieur, vers sa cible. Enfin, l’altération modifie la structure même de l’Étoffe pour lui conférer la forme et les propriétés souhaitées.",
+    "On ne peut pas enseigner directement sa dérivation à quelqu’un d’autre. Elle s’apprend par la pratique, l’expérience, et une compréhension profonde de sa propre Étoffe. Seuls de rares individus, dotés d’une capacité exceptionnelle à percevoir et comprendre les âmes des autres, peuvent offrir un guidage limité.",
+    "La plupart des sorts enseignés à l’Académie sont en réalité des Coupes qui ont été analysées en détail, décortiquées jusqu’à pouvoir être transmises sous une forme standardisée. C’est pour cette raison que presque tous les sorts accessibles aux mages proviennent, à l’origine, de l’étude approfondie d’une Coupe particulière. Sans cette pratique, chaque mage ne pourrait utiliser que les sorts qu’il aurait découverts lui-même."
   ],
   "liens": [
     "etoffe",
