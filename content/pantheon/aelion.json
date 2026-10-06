@@ -2,20 +2,16 @@
   "slug": "aelion",
   "categorie": "pantheon",
   "nom": "Aelion",
-  "resume": "Le dieu de la matière, qui a conçu le monde physique comme un terrain de jeu pour des êtres capables de trouver, un jour, le moyen de vaincre le Voile.",
+  "resume": "Il a façonné la matière.",
   "affinite": "aetheria",
-  "fiche": {
-    "Domaine": "La matière physique",
-    "Rôle": "Créateur du monde matériel et de ses lois",
-    "Particularité": "Choisit ses Égides après leur naissance, leur accordant une liberté quasi totale",
-    "Pouvoir divins": "Création ou désintégration de toute matière à proximité lorsque en contrôle de son Égide"
-  },
   "paragraphes": [
-    "Aelion faisait partie des entités qui peuplaient la Trame avant que le Voile ne menace son existence. Il combattit aux côtés des autres, participant à l'élaboration du concept même de dimension — cette révolution qui permettrait d'isoler la corruption du Voile loin de la Trame principale.",
-    "Mais Aelion et Ithariel allèrent plus loin. Ensemble, ils eurent une idée audacieuse : créer un monde peuplé d'êtres différents d'eux, des êtres mortels, limités, mais capables de pensée originale. Ces créatures, en explorant des chemins que les dieux n'auraient jamais imaginés, pourraient peut-être découvrir le moyen de vaincre définitivement le Voile. Ainsi naquit le monde physique, non pas comme une prison, mais comme un terrain de jeu infini, un laboratoire à ciel ouvert où chaque existence serait une expérience unique.",
-    "Contrairement aux autres dieux, Aelion n'a jamais créé d'êtres dans le seul but d'en faire ses Égides. Il les choisit après leur naissance, parmi ceux dont la personnalité l'intrigue. Et une fois sélectionné, il leur accorde une liberté que les autres dieux jugent souvent excessive. Il observe, guide à peine, n'intervenant que dans les situations les plus désespérées. Lorsque Maeve, avec son tempérament aventureux et rebelle, attira son attention, il sut immédiatement qu'elle serait différente. Il la laissa faire, confiant que son instinct la mènerait vers des découvertes intéressantes.",
-    "Cette confiance fut récompensée au-delà de ses espérances. Maeve et Yvain — déjà unis par l'amour bien avant que Maeve ne devienne Égide — parvinrent à créer une matière capable de bloquer les liens divins, empêchant la Trame d'y pénétrer directement. Lorsque Aelion révéla cette découverte aux autres dieux, les réactions furent mitigées. D'un côté, ils perdraient une partie de leur contrôle sur l'humanité ; de l'autre, cette matière offrait une piste prometteuse contre le Voile. Après débat, ils décidèrent de ne pas intervenir, laissant l'expérience suivre son cours.",
-    "Mais cette liberté eut un prix. Lors d'une cérémonie dédiée à Aelion, Maeve dut révéler l'existence de son lien avec Yvain — un lien qui, par sa nature même, divisait le contrôle qu'Aelion pouvait exercer sur elle. L'affrontement qui s'ensuivit entre le couple et les conseillers et Égides de l'époque fut inévitable. Depuis, le lien d'Aelion avec son Égide reste présent, mais incomplet. Tant que Maeve n'a pas été tuée, tant qu'elle existe encore quelque part dans la Trame, le dieu ne peut désigner de nouvel Égide. Valérius, dans ses recherches, a d'ailleurs émis l'hypothèse que c'est précisément cette survie de Maeve qui bloque la nomination d'un successeur."
+    "Aelion était dans la Trame avant le Voile. Il a combattu avec les autres pour créer les dimensions et isoler la menace.",
+    "Avec Ithariel, il a eu une idée : créer un monde. Pas pour les dieux, mais pour des êtres mortels. Des êtres qui penseraient autrement, qui pourraient trouver une solution contre le Voile.",
+    "Il a façonné la matière : les roches, les montagnes, les océans. Tout ce qui a un poids. Puis il a laissé ce monde évoluer.",
+    "Il ne crée pas ses Égides. Il les choisit après leur naissance, quand une personnalité l'intéresse. Maeve en faisait partie. Il l'a laissée libre, presque sans surveillance. Elle est tombée amoureuse d'Yvain. Ça ne l'a pas surpris.",
+    "Ce qui l'a surpris, c'est ce qu'ils ont créé ensemble : une matière bloquant les liens divins. La Trame ne pouvait plus y entrer. Les autres dieux ont hésité. Certains voyaient là une menace, d'autres une opportunité. Ils ont décidé de ne pas intervenir.",
+    "Puis est venue la cérémonie en son honneur. Maeve a révélé son lien avec Yvain. Ce lien réduisait son contrôle sur elle. L'affrontement a été violent.",
+    "Depuis, quelque chose ne va pas. Son lien avec Maeve est toujours là, mais incomplet. Tant qu'elle vit quelque part dans la Trame, il ne peut pas en désigner une autre. Valérius pense que c'est pour ça."
   ],
   "liens": [
     "la-trame",

@@ -2,18 +2,14 @@
   "slug": "coupe",
   "categorie": "glossaire",
   "nom": "La Coupe",
-  "resume": "Le sort innée de l'âme de quelqu'un, qui se révèle progressivement par la pratique et la chance — sauf pour les Égides, dont la Coupe est fixe dès leur désignation.",
+  "resume": "Le sort innée de l'âme.",
   "affinite": "aetheria",
-  "fiche": {
-    "Nature": "Sort innée, propre à chaque âme",
-    "Déclenchement": "Révélation progressive par la pratique magique et la chance",
-    "Particularité": "Chaque âme normale n'en possède qu'une seule"
-  },
   "paragraphes": [
-    "La Coupe n'est pas un style, ni une compétence acquise. C'est le sort innée de l'âme, cette capacité unique et profonde qui réside en chaque être. Elle ne s'obtient pas par un effort conscient, ne se débloque pas à un moment précis. Elle se révèle, lentement, par la pratique assidue de la magie et, parfois, par la chance d'une révélation soudaine.",
-    "Pour les Égides, la règle est différente. Leur Coupe leur est attribuée dès leur désignation par leur dieu, une marque divine qui s'ajoute à leur âme. Elle est fixe, immuable, un don qui les distingue des autres mages. Les anciens Égides d'Aelion, par exemple, possédaient ainsi une Coupe divine en plus de leur Coupe naturelle, leur conférant des capacités hors du commun.",
-    "Car une âme normale, dans sa forme la plus pure, ne peut porter qu'une seule Coupe. La possibilité d'en posséder plusieurs n'existe que dans un cas précis : lorsque une Coupe classique, forgée par Ithariel, coexiste avec une Coupe divine, octroyée par un dieu à son Égide. C'est là l'une des marques les plus visibles de la grâce divine.",
-    "La Coupe est rare. Nombreux sont ceux qui pratiquent la magie toute leur vie sans jamais en découvrir la leur. Elle est la signature ultime de l'âme, cette touche personnelle qui fait qu'un sort lancé par un mage expérimenté est aussi reconnaissable qu'une écriture ou une voix."
+    "La Coupe n'est pas un style. C'est le sort qui vient de l'âme elle-même.",
+    "Elle ne s'obtient pas par un effort. Elle se révèle avec la pratique. Parfois un déclic arrive. Parfois elle reste cachée.",
+    "Pour les Égides, c'est différent. Leur Coupe leur est donnée par leur dieu. Les anciens Égides d'Aelion avaient leur Coupe naturelle, plus une divine.",
+    "Une âme normale n'a qu'une seule Coupe. En avoir plusieurs n'est possible que si une Coupe divine s'ajoute à une Coupe classique.",
+    "Beaucoup de mages ne trouvent jamais la leur. Mais quand elle apparaît, elle devient leur signature."
   ],
   "liens": [
     "derivation",

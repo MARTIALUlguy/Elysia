@@ -2,20 +2,15 @@
   "slug": "vaereth",
   "categorie": "pantheon",
   "nom": "Vaereth",
-  "resume": "Le dieu qui tisse les liens entre toutes choses, créant la toile du destin et veillant à ce que l'humanité ne devienne pas une nouvelle menace pour la Trame.",
+  "resume": "Il a tout relié.",
   "affinite": "aetheria",
-  "fiche": {
-    "Domaine": "Les liens et le destin",
-    "Rôle": "Relie toutes choses entre elles, créant la toile cosmique",
-    "Crainte": "Qu'une humanité sans limites ne crée un désastre égal au Voile",
-    "Pouvoir divins": "Modification des liens et des limites autour de lui lorsque en contrôle de son Égide (couper le lien corps/âme, créer un lien d'obéissance absolute)"
-  },
   "paragraphes": [
-    "Vaereth faisait partie des entités de la Trame qui combattirent le Voile. Lorsque vint le temps de sceller cette menace, il apporta sa contribution unique : le concept de lien. Non pas des chaînes, mais des fils invisibles, des connexions qui unissent toute chose dans un réseau infini.",
-    "Une fois le monde matériel créé par Aelion et peuplé d'âmes par Ithariel, Vaereth se mit à l'œuvre. Il relia les âmes à la Trame, leur permettant de puiser en elle pour se recharger. Il relia les humains entre eux, créant les fondements de la société, de l'amour, de la collaboration. Il relia chaque être à son destin, chaque action à ses conséquences. Peu à peu, ses liens formèrent une toile si complexe, si dense, qu'elle en devint la trame même du destin — dictant non pas ce qui *devait* arriver, mais ce qui *pouvait* arriver, les limites dans lesquelles chaque âme pouvait évoluer.",
-    "Car Vaereth était convaincu d'une chose : une humanité sans aucune limite serait aussi dangereuse que le Voile lui-même. Il veilla donc à tout sécuriser, à tout verrouiller, à ce que chaque liberté ait son contrepoids, chaque pouvoir sa contrainte. C'est pour cette raison qu'il fut si hostile envers Maeve. Ce qu'elle avait fait en cédant une partie de son pouvoir divin à Yvain, en créant une matière capable de bloquer les liens divins, était pour lui une brèche dans l'ordre cosmique, une faille qui pourrait tout faire s'effondrer.",
-    "Pourtant, ironiquement, c'est aussi grâce à son domaine que les Prémisses purent exister. Son ancienne Égide, qui connaissait les secrets des liens mieux que quiconque, fut celle qui aida Maeve et Yvain à trouver cet espace entre les dimensions, ce refuge hors de la vue divine. Un paradoxe qui ne laisse pas Vaereth indifférent.",
-    "Lorsque Vaereth prend le contrôle de son Égide, ses pouvoirs se manifestent par la modification des liens qui l'entourent. Il peut couper celui qui unit le corps à l'âme, libérant cette dernière dans la Trame. Il peut créer des liens d'obéissance absolue, forçant une volonté à se soumettre à une autre. Dans ses mains, le destin lui-même devient malléable."
+    "Vaereth était dans la Trame quand le Voile est apparu. Il a combattu. Quand il a fallu créer les dimensions, il a apporté les liens.",
+    "Quand Aelion a façonné la matière et qu'Ithariel a forgé les âmes, Vaereth s'est mis à tout relier. Les âmes à la Trame. Les humains entre eux. Chaque être à son destin. Peu à peu, ses liens ont formé une toile définissant ce qui était possible.",
+    "Il avait peur d'une chose : que l'humanité sans limites ne devienne aussi dangereuse que le Voile. Alors il a tout sécurisé. Chaque liberté avait son contrepoids.",
+    "Quand Maeve a cédé une partie de son pouvoir à Yvain, créant une matière bloquant les liens divins, il a vu là une faille.",
+    "Maeve a réussi à amener son ancienne Égide dans les Prémisses pour s'y marier avec Yvain en secret. Vaereth n'y était pour rien, mais ça l'a mis mal à l'aise.",
+    "Quand il prend le contrôle de son Égide, il peut modifier les liens autour de lui. Couper celui entre un corps et son âme. Ou en créer de nouveaux."
   ],
   "liens": [
     "la-trame",

@@ -2,18 +2,13 @@
   "slug": "piece-entiere",
   "categorie": "glossaire",
   "nom": "La Pièce Entière",
-  "resume": "Le summum de la forme d'une Coupe, quand elle devient la forme de l'âme elle-même. Un état de puissance extrême, impossible à reproduire ou à atteindre consciemment.",
+  "resume": "Quand la Coupe et l'âme ne font plus qu'un.",
   "affinite": "aetheria",
-  "fiche": {
-    "Nature": "Forme ultime de la Coupe",
-    "Manifestation": "Quand faire et être ne font plus qu'un",
-    "Particularités": "Impossible à reproduire, impossible à atteindre consciemment"
-  },
   "paragraphes": [
-    "La Pièce Entière est l'apogée de la Coupe, cet instant fugace où la magie et l'âme ne font plus qu'un. C'est le moment où ce que fait le mage et ce qu'il est deviennent indissociables, où l'intention se confond avec l'exécution, où la pensée se matérialise sans la moindre perte ni la moindre hésitation.",
-    "Atteindre la Pièce Entière, c'est toucher du doigt la perfection absolue de sa Coupe. Chaque geste, chaque mouvement d'Étoffe, produit exactement l'effet visé avec une précision chirurgicale. La puissance qui en découle est sans commune mesure avec ce dont un mage est normalement capable. Pourtant, cet état ne peut être maintenu que brièvement, comme si l'univers lui-même ne pouvait tolérer une telle concentration de pureté magique.",
-    "Personne ne sait comment l'atteindre. Aucun protocole, aucune méthode ne permet de la déclencher à volonté. Pour certains, ce sera un moment de rage aveugle ; pour d'autres, un calme absolu. Certains ne l'atteindront qu'une fois dans leur vie, sans jamais pouvoir la reproduire. Cette impossibilité de la maîtriser, de l'enseigner ou même de la prévoir est ce qui fait de la Pièce Entière l'un des phénomènes les plus mystérieux et les plus redoutés de la magie d'Aetheria.",
-    "Quand un mage l'atteint, il possède, pour un instant, un pouvoir extrême. Mais cet état reste un mystère même pour ceux qui l'ont connu — une grâce éphémère, un cadeau de l'âme à elle-même."
+    "La Pièce Entière, c'est quand la Coupe atteint son apogée. Quand l'intention et l'exécution ne font plus qu'un.",
+    "À ce moment-là, chaque geste produit exactement l'effet visé. La puissance est immense. Mais ça ne dure pas.",
+    "Personne ne sait comment l'atteindre. Pas de méthode. Pour certains, ça vient dans la rage. Pour d'autres, dans le calme. Certains ne l'atteignent qu'une fois.",
+    "C'est un mystère. Même ceux qui l'ont connue ne savent pas l'expliquer."
   ],
   "liens": [
     "coupe",

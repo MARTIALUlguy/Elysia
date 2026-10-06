@@ -2,20 +2,14 @@
   "slug": "systeme-des-egides",
   "categorie": "institutions",
   "nom": "Le Système des Égides",
-  "resume": "Les Égides sont des humains d'Aetheria servant de pont entre le monde matériel et la Trame. Ils sont les représentations vivantes des dieux, sauf pour Aelion qui choisit les siens après leur naissance.",
+  "resume": "Des humains qui servent de lien entre les dieux et le monde.",
   "affinite": "aetheria",
-  "fiche": {
-    "Rôle": "Pont entre le monde matériel et la Trame",
-    "Sélection": "Âmes spéciales dès la naissance (sauf pour Aelion)",
-    "Lieu de vie": "Luminia, la contrée sans conseillers",
-    "Autonomie": "Volonté propre, mais les dieux peuvent leur parler ou prendre le contrôle en cas d'extrême nécessité"
-  },
   "paragraphes": [
-    "Les Égides sont bien plus que de simples représentants. Ils sont les ponts vivants entre le monde matériel d'Aetheria et la Trame, où résident les dieux. Leur existence même permet aux divinités d'agir dans le monde physique, de communiquer avec les humains, et de maintenir l'équilibre cosmique.",
-    "Contrairement à une idée reçue, les Égides ne sont pas des marionnettes divines. Ils possèdent une volonté propre, des émotions, des désirs, comme tout être humain. Cependant, les dieux peuvent leur parler directement dans leur esprit, leur transmettant des ordres, des conseils, ou des avertissements. Dans les cas les plus extrêmes, un dieu peut même prendre possession du corps de son Égide, utilisant ses mains, sa voix, pour agir directement dans le monde matériel.",
-    "La sélection des Égides diffère selon les dieux. Pour Aelion, le dieu de la matière, c'est une question de choix. Il observe les humains, étudie leurs personnalités, leurs talents, et lorsque l'un d'eux l'intrigue suffisamment, il en fait son Égide. Cette liberté de choix explique pourquoi Maeve, avec son tempérament aventureux et rebelle, fut sélectionnée malgré son jeune âge. Pour les autres dieux — Ithariel, Vaereth et Nyxthar — les Égides sont désignés avant même leur naissance. Ithariel forge leurs âmes spécialement, y incrustant les pouvoirs divins de leur futur maître, créant ainsi des êtres prêts à servir de lien entre les dimensions.",
-    "Tous les Égides vivent à Luminia, la contrée sans conseillers, un lieu sacré où leur statut leur confère une place centrale. Ils sont au cœur des célébrations, des rituels, et de la vie spirituelle d'Aetheria. Leurs devoirs de surveillance sont multiples et variés selon leur dieu. L'Égide de Vaereth, par exemple, veille sur les unions importantes, car les liens du mariage sont sous sa juridiction divine. Chacun a ses propres responsabilités, ses propres domaines d'influences.",
-    "Mais leur rôle le plus important reste peut-être leur pouvoir. Chaque Égide possède des capacités uniques, liées à son dieu. L'Égide d'Aelion peut créer des structures complexes et inventer de nouvelles matières, bien que cela lui demande un effort considerable. L'Égide d'Ithariel a le pouvoir de créer des âmes, une responsabilité immense. L'Égide de Vaereth peut lire les liens — ces fils invisibles du destin — et en créer de nouveaux, liant des objets, des personnes, ou même des concepts entre eux, que ces liens soient physiques ou métaphysiques. Enfin, l'Égide de Nyxthar possède les pouvoirs les plus redoutés : il peut renvoyer une âme à la Trame, mettant fin à son existence actuelle, ou altérer la perception du temps d'un corps, l'accélérant ou le ralentissant à volonté."
+    "Les Égides sont des humains. Pas des dieux. Juste des humains qui servent de lien entre la Trame et le monde matériel.",
+    "Ils ont leur propre volonté. Mais les dieux peuvent leur parler dans leur tête. Dans les cas extrêmes, un dieu peut prendre le contrôle.",
+    "Aelion choisit les siens après leur naissance, quand il trouve quelqu'un qui l'intéresse. Maeve en faisait partie. Les autres dieux préfèrent des âmes conçues pour ça. Ithariel les forge lui-même, y glissant une partie du pouvoir de leur futur maître.",
+    "Ils vivent tous à Luminia. C'est là qu'ils sont au cœur des célébrations. Leurs devoirs varient. Celui de Vaereth veille sur les mariages importants.",
+    "Chaque Égide a des pouvoirs liés à son dieu. Celui d'Aelion peut créer des structures complexes, inventer des matières. Celui d'Ithariel peut créer des âmes. Celui de Vaereth peut lire les liens du destin, en créer. Celui de Nyxthar peut renvoyer une âme à la Trame, ou altérer la perception du temps."
   ],
   "liens": [
     "aelion",
