@@ -2,19 +2,18 @@
   "slug": "aetheria",
   "categorie": "lieux",
   "nom": "Aetheria",
-  "resume": "Le monde où la Trame est omniprésente, ce qui a façonné la société autour de la magie. Dirigé par un Grand Conseil de sept Archimages, assistés des Égides pour les affaires importantes.",
+  "resume": "Le monde où la Trame imprègne tout, façonnant une société centrée sur la magie.",
   "affinite": "aetheria",
   "fiche": {
     "Type": "Monde, plan dimensionnel",
     "Force dominante": "La Trame",
-    "Gouvernance": "Le Grand Conseil (sept Archimages) et le système des Égides",
-    "Provinces": "Aethergard, Gaya, Sideria, Veridian, Orynx, Fabrica, Hydros"
+    "Gouvernance": "Le Grand Conseil (sept Archimages) et le système des Égides"
   },
   "paragraphes": [
-    "Aetheria est le monde où la Trame est omniprésente. Cette présence a façonné la société pour placer la magie au centre de beaucoup de choses. La Trame n’a pas de forme physique — on ne peut ni la toucher ni la voir — mais elle imprègne l’ensemble du plan dimensionnel. C’est ce qui permet à toute âme présente sur Aetheria de rester en contact avec elle, même sans magie active, et c’est aussi ce qui permet à l’Étoffe des mages de se régénérer naturellement avec le temps.",
-    "Sept provinces se partagent le territoire, chacune dirigée par un Archimage siégeant au Grand Conseil : Aethergard (théorie magique pure et phénomènes dimensionnels), Gaya (magie organique et croissance), Sideria (forges, artefacts et soldats), Veridian (jungle et cristaux vivants), Orynx (art et émotion), Fabrica (inventions et automates), et Hydros (routes maritimes et commerce).",
-    "Chaque province enseigne ses propres lignes directrices, mais aucune ne se lance telle quelle : chaque mage doit la traduire en une dérivation personnelle, propre à sa nature d’âme. C’est cette nécessité qui rend la magie d’Aetheria beaucoup moins uniforme qu’elle ne le paraît de loin — même deux étudiants formés par le même Archimage ne lancent jamais un sort de façon strictement identique.",
-    "La société d’Aetheria repose sur une hiérarchie claire : le Grand Conseil des Archimages, et le système des Égides, des mortels choisis par les dieux pour incarner une part de leur pouvoir. Cependant, bien que la magie soit omniprésente dans le quotidien, tout le monde n’est pas capable ou formé à l’utiliser. La plupart des humains se limitent à utiliser des objets imprégnés de magie, encore que cela dépend de la culture de chaque province, certaines étant plus proches de la nature, d’autres de la technologie."
+    "Aetheria est le monde où la Trame est partout. On ne peut pas la toucher, ni la voir, mais elle baigne chaque recoin de cette dimension. Cette présence constante a modelé la société : la magie n’est pas seulement une pratique, elle est au cœur de la vie quotidienne, de la politique et de la culture.",
+    "Le territoire est divisé en sept provinces, chacune dirigée par un Archimage. Ensemble, ils forment le Grand Conseil. Aethergard se consacre à la théorie magique pure, Gaya à la magie organique, Sideria aux forges et aux artefacts, Veridian aux jungles et cristaux vivants, Orynx à l’art et à l’émotion, Fabrica aux inventions, et Hydros aux routes maritimes.",
+    "Chaque province transmet ses propres lignes directrices, mais la magie reste individuelle. Chaque mage doit adapter ces enseignements à sa propre âme, à sa propre Étoffe. Résultat : même deux élèves du même maître ne lanceront jamais un sort de la même manière.",
+    "Pour les affaires les plus importantes, les Égides — ces humains choisis par les dieux — supervisent les décisions du Grand Conseil. Pourtant, malgré cette omniprésence de la magie, tout le monde ne la maîtrise pas. Beaucoup se contentent d’utiliser des objets déjà imprégnés, selon les traditions de leur province, certaines privilégiant la nature, d’autres la technologie."
   ],
   "liens": [
     "la-trame",
@@ -23,14 +22,6 @@
     "etoffe",
     "ligne-directrice",
     "derivation",
-    "aethergard",
-    "gaya",
-    "sideria",
-    "veridian",
-    "orynx",
-    "fabrica",
-    "hydros",
-    "elysia",
     "aelion"
   ]
 }

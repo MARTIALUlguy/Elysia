@@ -2,21 +2,20 @@
   "slug": "premisses",
   "categorie": "lieux",
   "nom": "Les Prémisses",
-  "resume": "Un espace situé entre les dimensions, créé par Maeve avec l’aide d’Yvain.",
+  "resume": "Un espace entre les dimensions, créé par Maeve pour échapper aux contraintes d’Aetheria.",
   "affinite": "entre-deux",
   "fiche": {
-    "Type": "Espace entre les dimensions",
-    "Origine": "Créé par Maeve avec ses pouvoirs d'Aelion et les conseils d'Yvain",
-    "Accès actuel": "Kaelen seul, par contact physique direct"
+    "Type": "Espace interdimensionnel",
+    "Origine": "Créé par Maeve avec ses pouvoirs d’Égide d’Aelion et les conseils d’Yvain",
+    "Accès": "Kaelen seul, par contact physique direct"
   },
   "paragraphes": [
-    "Les Prémisses sont un espace situé entre les dimensions. Il a été créé par Maeve avec ses pouvoirs d’Égide d’Aelion et avec les conseils d’Yvain.",
-    "C’est un espace en dehors des dimensions constituées, baigné par une pleine lune basse et brillante. Le sol y est parfaitement lisse et s’étend à l’infini. Le tout est enveloppé dans la matière stellaire que Maeve avait créée.",
-    "C’est dans cet espace que l’ancienne Égide de Vaereth a marié Yvain et Maeve. Cet événement a divisé le lien qu’Aelion entretenait avec eux deux.",
-    "À la mort d’Yvain, son âme a été ramenée dans les Prémisses où elle a erré sans but, jusqu’au jour où Kaelen et Kallista y sont apparus. À l’issue de leur combat, l’âme de Kallista y est restée.",
-    "À l’heure actuelle, seul Kaelen est capable d’aller et de sortir des Prémisses, même s’il n’en connaît pas l’histoire.",
-    "Les Prémisses ont un pouvoir particulier : ils déclenchent une deuxième mutation pour les Astralins qui s’y trouvent. Cette mutation est surprenante pour tout Astralin qui y est soumis pour la première fois et ne subsiste que si l’Astralin est dans les Prémisses. Sans quoi, la mutation revient en arrière.",
-    "Yvain est encore dans les Prémisses, dans le secret le plus total, et réfléchit à un moyen de retrouver Maeve."
+    "Les Prémisses ne font partie d’aucune dimension connue. Cet espace a été façonné par Maeve, alors Égide d’Aelion, en utilisant ses pouvoirs et les conseils d’Yvain.",
+    "On y trouve une pleine lune basse et brillante, un sol parfaitement lisse qui semble s’étendre sans fin, le tout baigné dans la matière stellaire créée par Maeve.",
+    "C’est là que l’ancienne Égide de Vaereth a uni Yvain et Maeve. Ce mariage a eu une conséquence immédiate : il a divisé le lien qu’Aelion entretenait avec eux deux.",
+    "À la mort de son corps sur Élysia, Yvain a transféré son âme dans les Prémisses. Grâce à la puissance de son Étoffe et à son isolement du fragment de Trame local, il y a conservé sa conscience et y a développé de nouveaux pouvoirs. Plus tard, Kaelen et Kallista y ont fait leur apparition. À l’issue de leur affrontement, l’âme de Kallista y est restée, bien que seul Yvain en ait connaissance.",
+    "Aujourd’hui, seul Kaelen peut accéder aux Prémisses et en ressortir, par simple contact physique. Il ignore cependant l’histoire de ce lieu.",
+    "Les Prémisses possèdent une propriété unique : tout Astralin qui y pénètre subit une deuxième mutation. Cette mutation se manifeste différemment selon les individus, mais elle disparaît dès que l’Astralin quitte les Prémisses."
   ],
   "liens": [
     "maeve",
@@ -25,8 +24,8 @@
     "vaereth",
     "kaelen",
     "kallista",
+    "aelion",
     "astralins",
-    "matiere-stellaire",
-    "aelion"
+    "matiere-stellaire"
   ]
 }
