@@ -2,19 +2,21 @@
   "slug": "premisses",
   "categorie": "lieux",
   "nom": "Les Prémisses",
-  "resume": "Un espace situé entre les dimensions, né de l'amour interdit de Maeve et Yvain, qui améliore les capacités de tout Astralin qui y pénètre — et où Kaelen seul, aujourd'hui, peut se rendre.",
+  "resume": "Un espace situé entre les dimensions, créé par Maeve avec l’aide d’Yvain.",
   "affinite": "entre-deux",
   "fiche": {
-    "Type": "Espace liminal, entre les dimensions",
-    "Origine": "L'amour de Maeve et Yvain, rendu possible par l'ancienne Égide de Vaereth",
-    "Accès actuel": "Kaelen seul, par contact physique direct",
-    "Effet": "Améliore les capacités de tout Astralin qui y entre"
+    "Type": "Espace entre les dimensions",
+    "Origine": "Créé par Maeve avec ses pouvoirs d'Aelion et les conseils d'Yvain",
+    "Accès actuel": "Kaelen seul, par contact physique direct"
   },
   "paragraphes": [
-    "Les Prémisses ne sont pas nées avec Kaelen. C'est un espace situé entre les dimensions, que Yvain et Maeve utilisaient déjà, du temps où Maeve était encore l'Égide d'Aelion, pour se soustraire au regard des dieux et vivre leur lien loin du Grand Conseil. Ils y sont parvenus grâce à l'ancienne Égide de Vaereth, qui connaissait Maeve et s'entendait bien avec elle — le domaine de Vaereth étant justement celui des liens et des connexions entre toutes choses.",
-    "C'est cet espace qui explique comment une Égide aussi surveillée que Maeve put entretenir une relation avec un mortel assez longtemps pour que les choses aillent jusqu'à la transgression : les Prémisses leur offraient un lieu où personne, pas même les dieux, ne pouvait les voir.",
-    "Sur le plan de leurs effets, les Prémisses modifient les capacités de tout Astralin qui y entre, en les améliorant. Ceux qui y pénètrent pour la première fois sont surpris deux fois : par l'espace lui-même, qui ne ressemble à rien de connu, et par les changements qu'ils sentent se produire dans leur propre corps pendant qu'ils y séjournent. L'espace peut aussi stocker des objets ou des personnes pendant une courte période, sans que celui qui l'active contrôle où elles seront ensuite renvoyées.",
-    "Pour le moment, seul Kaelen peut accéder aux Prémisses et y emmener d'autres personnes, et seulement par contact physique direct — un accès qui semble lui venir de Yvain, dont l'âme réside en lui : Yvain connaissait intimement cet espace de son vivant, et cette familiarité semble avoir traversé l'exil, la mort, et l'Astralithe, jusqu'à Kaelen. Une question reste ouverte : Magnolia, transportée dans les Prémisses lors du duel contre Damian, n'étant pas elle-même une Astralin, en a-t-elle ressenti un effet quelconque, ou l'espace lui a-t-il simplement servi d'abri sans l'affecter physiquement ?"
+    "Les Prémisses sont un espace situé entre les dimensions. Il a été créé par Maeve avec ses pouvoirs d’Égide d’Aelion et avec les conseils d’Yvain.",
+    "C’est un espace en dehors des dimensions constituées, baigné par une pleine lune basse et brillante. Le sol y est parfaitement lisse et s’étend à l’infini. Le tout est enveloppé dans la matière stellaire que Maeve avait créée.",
+    "C’est dans cet espace que l’ancienne Égide de Vaereth a marié Yvain et Maeve. Cet événement a divisé le lien qu’Aelion entretenait avec eux deux.",
+    "À la mort d’Yvain, son âme a été ramenée dans les Prémisses où elle a erré sans but, jusqu’au jour où Kaelen et Kallista y sont apparus. À l’issue de leur combat, l’âme de Kallista y est restée.",
+    "À l’heure actuelle, seul Kaelen est capable d’aller et de sortir des Prémisses, même s’il n’en connaît pas l’histoire.",
+    "Les Prémisses ont un pouvoir particulier : ils déclenchent une deuxième mutation pour les Astralins qui s’y trouvent. Cette mutation est surprenante pour tout Astralin qui y est soumis pour la première fois et ne subsiste que si l’Astralin est dans les Prémisses. Sans quoi, la mutation revient en arrière.",
+    "Yvain est encore dans les Prémisses, dans le secret le plus total, et réfléchit à un moyen de retrouver Maeve."
   ],
   "liens": [
     "maeve",
@@ -22,8 +24,9 @@
     "egide-de-vaereth",
     "vaereth",
     "kaelen",
+    "kallista",
     "astralins",
-    "duel-dexhibition",
-    "magnolia-bloodraven"
+    "matiere-stellaire",
+    "aelion"
   ]
 }

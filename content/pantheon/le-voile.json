@@ -2,22 +2,23 @@
   "slug": "le-voile",
   "categorie": "pantheon",
   "nom": "Le Voile",
-  "resume": "L'antithèse absolue de la Trame : une vacuité semi-consciente et assoiffée de destruction, qui se nourrit de l'énergie dépensée contre elle — et la prison de Maeve depuis 221 ans.",
+  "resume": "Une entité de vide absolu et de non-existence, animée par l’instinct de tout anéantir pour retrouver le silence parfait.",
   "affinite": "elysia",
   "fiche": {
-    "Nature": "Vacuité totale, animée par une semi-conscience bestiale",
-    "Représente": "Le chaos pur, l'entropie absolue",
-    "Particularité": "Se nourrit de l'énergie dépensée contre lui"
+    "Nature": "Entité de vide absolu et de non-existence",
+    "Conscience": "Aucune pensée réelle, seulement un instinct de destruction"
   },
   "paragraphes": [
-    "Le Voile est l'antithèse absolue de la Trame : une vacuité totale, animée par une semi-conscience bestiale assoiffée de destruction. Là où la Trame crée, unit et préserve, le Voile consume, efface et dévore. Il représente le chaos pur, l'entropie absolue, la force qui menace d'anéantir toute existence pour ne laisser que le néant.",
-    "Il s'avéra une force aussi primitive et indestructible que la Trame elle-même : chaque attaque des dieux contre lui le renforçait, puisqu'il se nourrissait de l'énergie dépensée à son encontre. Pour l'isoler, les dieux inventèrent l'espace, fracturèrent une partie de la Trame en une infinité de dimensions, et enfermèrent le Voile dans l'une d'elles — au prix de la conscience de la majorité d'entre eux.",
-    "C'est dans cette dimension que Maeve, ancienne Égide d'Aelion, fut bannie il y a 221 ans après sa transgression avec Yvain. Elle y survit en canalisant un fragment de son pouvoir divin, luttant sans relâche contre une force qui tente sans cesse de l'absorber — le Voile restant, aujourd'hui encore, hostile et semi-conscient, cherchant à consumer toute énergie divine qui s'y trouve."
+    "Le Voile est une entité de vide absolu. Il n’a pas vraiment de conscience, seulement un instinct : vouloir un vide absolu et parfait, un néant sans imperfection.",
+    "Quand il a senti l’existence de la Trame, il a cherché d’instinct à la faire disparaître pour retrouver ce silence. Quand les dieux de la Trame l’ont affronté, le Voile les aspirait et les corrompait pour les retourner contre la Trame elle-même.",
+    "Le Voile a été stoppé par la création des dimensions. Il a été scellé dans l’une d’entre elles. Depuis, il continue d’essayer de détruire les parois de sa prison pour retrouver son état de vide recherché.",
+    "Quand Maeve a été exilée dans la dimension du Voile, il a tenté instinctivement de la faire disparaître. Mais sa nature à la fois humaine et divine, couplée à la matière anti-dieux qu’elle avait créée, lui a permis de s’enfermer dans une barrière. Cette barrière empêche le Voile de la détruire, mais ne peut pas empêcher le Voile de la corrompre petit à petit."
   ],
   "liens": [
     "la-trame",
     "maeve",
     "fracturation-de-la-trame",
-    "aelion"
+    "aelion",
+    "yvain"
   ]
 }

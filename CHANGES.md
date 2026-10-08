@@ -1,6 +1,6 @@
 # Journal des modifications - Wiki Aetheria & Élysia
 
-*Dernière mise à jour : 30/09/2026*
+*Dernière mise à jour : 06/10/2026*
 *Responsable : Mistral Vibe (assistant)*
 
 ---
@@ -177,6 +177,43 @@
 - [ ] Vérifier tous les liens internes (slugs référencés existants)
 - [ ] Uniformiser le style des résumés
 - [ ] Vérifier la cohérence des dates/ordres chronologiques
+
+---
+
+## Modifications techniques
+
+### [06/10/2026] - TECHNIQUE - StatsBlock.tsx
+- **Type** : correction
+- **Auteur** : Mistral Vibe
+- **Description** :
+  - Corrigé les cercles de stats coupés en augmentant viewBox de 80x80 à 88x88
+  - Déplacé centre des cercles de (40,40) à (44,44)
+  - Mis à jour normalisation des stats de l'échelle 1-10 à 0-100
+  - Remplacé tableau STAT_COLORS par fonction getStatColor dynamique
+
+### [06/10/2026] - TECHNIQUE - Todos les personnages JSON
+- **Type** : normalisation
+- **Auteur** : Mistral Vibe
+- **Description** :
+  - Supprimé le champ "statistiques" de tous les personnages (25 fichiers)
+  - Uniformisé sur le champ "stats" avec 6 stats : force, vitesse, intelligence, endurance, puissance, controle
+  - Converti valeurs de l'échelle 1-10 à 0-100
+
+### [06/10/2026] - TECHNIQUE - LinkedText.tsx
+- **Type** : correction majeure
+- **Auteur** : Mistral Vibe
+- **Description** :
+  - Remplacé approche regex + split par approche itérative robuste
+  - Corrigé gestion des word boundaries avec apostrophes (ex: "L'Astralithe")
+  - Utilisation de toutes les variantes de noms de la map (normalisés, sans apostrophes, etc.)
+  - Ajout gestion des chevauchements de matches (garde le match le plus long)
+  - Correction du problème de liens non cliquables sur les pages personnages
+
+### [06/10/2026] - TECHNIQUE - lib/types.ts
+- **Type** : mise à jour
+- **Auteur** : Mistral Vibe
+- **Description** :
+  - Mis à jour commentaire du type Stats : échelle 0-100 au lieu de 1-10
 
 ---
 

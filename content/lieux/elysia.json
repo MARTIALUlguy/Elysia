@@ -2,27 +2,29 @@
   "slug": "elysia",
   "categorie": "lieux",
   "nom": "Élysia",
-  "resume": "Le monde du chaos : un ancien monde technologique moderne, aujourd'hui en ruines, gouverné par l'Astralithe plus que par aucune institution.",
+  "resume": "Le monde où Yvain a été banni. Ancien monde technologique devenu post-apocalyptique après l’activation de l’Astralithe.",
   "affinite": "elysia",
   "fiche": {
     "Type": "Monde, plan dimensionnel",
     "Force dominante": "L'Astralithe",
     "Gouvernance": "Aucune, depuis la chute de Kallista",
-    "État": "Post-apocalyptique — ciel chargé de cendres et de particules d'Astralithe"
+    "État": "Post-apocalyptique — ruines technologiques et particules d'Astralithe"
   },
   "paragraphes": [
-    "Élysia fut, avant sa chute, un monde centré sur une technologie moderne. Cette civilisation fut détruite par l'activation de l'Astralithe, le minéral né du deuil de Yvain, mortel exilé là après sa relation interdite avec Maeve, Égide d'Aelion. Le ciel d'Élysia reste aujourd'hui chargé de cendres et de particules d'Astralithe ; sa faune et sa flore en portent les stigmates, corrompues par cette même énergie.",
-    "La société d'Élysia n'a plus de gouvernement central depuis la mort de l'Impératrice Kallista, tuée par Kaelen quatre ans avant le début du récit. Le monde vit désormais au rythme de groupes armés, de factions d'Astralins et de solitaires, sur les vestiges recyclés d'une technologie autrefois moderne.",
-    "L'énergie dominante d'Élysia, l'Astralithe, est omniprésente et constitue un pilier de pouvoir fondamentalement différent de celui d'Aetheria : elle ne façonne pas une âme déjà façonnée par Ithariel, elle réécrit le corps de quiconque y est exposé — donnant naissance aux Astralins, aussi différents les uns des autres que les corps qui ont réagi à cette matière."
+    "Élysia est le monde où Yvain a été banni. C’était un monde technologique, proche de notre Terre, juste après l’invention de l’électricité qui commençait à se répandre, mais avant l’invention des armes semi-automatiques.",
+    "Le monde a changé quand des scientifiques ont activé l’Astralithe. Cela a profondément altéré le monde et la biologie. Chaque rare fragment d’Astralithe créait des mutations qui se répandaient sur les êtres biologiques, végétaux ou animaux.",
+    "S’en est suivie la traque des Astralins. Une grande partie de la population rejetait la faute sur eux, les considérant comme responsables des mutations et du chaos. Les Astralins ont été pourchassés, ce qui a créé une période de terreur et de violence.",
+    "Au bout d’un temps, les différents groupes d’Astralins se sont regroupés autour de l’Égide Kallista, créant une guerre entre les humains et les Astralins. Cette guerre a laissé le monde sans réelle gouvernance à la mort de Kallista. Maintenant, il existe des factions avec chacune leurs propres objectifs.",
+    "Dans un futur proche, un nouveau ou une nouvelle Égide va venir reprendre le flambeau de Kallista, en apparence."
   ],
   "liens": [
+    "yvain",
     "astralithe",
     "kallista",
+    "astralins",
     "regne-de-kallista",
     "factions-delysia",
     "kaelen",
-    "yvain",
-    "aetheria",
-    "astralins"
+    "aetheria"
   ]
 }
