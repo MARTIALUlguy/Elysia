@@ -208,6 +208,7 @@
   - Utilisation de toutes les variantes de noms de la map (normalisés, sans apostrophes, etc.)
   - Ajout gestion des chevauchements de matches (garde le match le plus long)
   - Correction du problème de liens non cliquables sur les pages personnages
+  - Fix TypeScript : remplacé JSX.Element par ReactNode pour compatibilité
 
 ### [06/10/2026] - TECHNIQUE - lib/types.ts
 - **Type** : mise à jour

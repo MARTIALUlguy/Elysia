@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { buildNameToSlugMap } from "@/lib/content";
+import type { ReactNode } from "react";
 
 // Cache pour éviter de recalculer la map à chaque rendu
 let nameToSlugCache: ReturnType<typeof buildNameToSlugMap> | null = null;
@@ -98,7 +99,7 @@ export default function LinkedText({ text }: { text: string }) {
   }
 
   // Construire le résultat en insérant les liens aux bonnes positions
-  const result: (string | JSX.Element)[] = [];
+  const result: ReactNode[] = [];
   let currentPos = 0;
 
   for (const m of filteredMatches) {
