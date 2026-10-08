@@ -209,6 +209,7 @@
   - Ajout gestion des chevauchements de matches (garde le match le plus long)
   - Correction du problème de liens non cliquables sur les pages personnages
   - Fix TypeScript : remplacé JSX.Element par ReactNode pour compatibilité
+- **Note** : Le déploiement du commit 1f92ffc a échoué (erreur JSX), commit 26111f3 corrige le problème
 
 ### [06/10/2026] - TECHNIQUE - lib/types.ts
 - **Type** : mise à jour
