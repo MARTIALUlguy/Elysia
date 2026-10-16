@@ -1,0 +1,40 @@
+{
+  "projectName": "Aetheria & Elysia Wiki",
+  "projectType": "documentation",
+  "contentDirectory": "content",
+  "categories": [
+    "pantheon",
+    "chronologie",
+    "personnages",
+    "lieux",
+    "institutions",
+    "glossaire"
+  ],
+  "categoryNames": {
+    "pantheon": "🏛️ Panthéon",
+    "chronologie": "📅 Chronologie",
+    "personnages": "👥 Personnages",
+    "lieux": "🌍 Lieux",
+    "institutions": "🏛️ Institutions",
+    "glossaire": "📖 Glossaire"
+  },
+  "entryStructure": {
+    "requiredFields": ["slug", "nom", "resume", "affinite"],
+    "optionalFields": ["fiche", "paragraphes", "liens", "notesManquantes", "epoque", "ordre"],
+    "categorySpecific": {
+      "chronologie": ["epoque", "ordre"],
+      "pantheon": ["domaine", "symbole", "attributs"]
+    }
+  },
+  "workflow": {
+    "default": ["scope", "design", "plan", "tasks", "analyze", "implement", "converge", "review"],
+    "bug": ["scope", "clarify", "tasks", "implement", "converge", "review"],
+    "feature": ["scope", "design", "plan", "tasks", "analyze", "implement", "converge", "review"],
+    "initiative": ["scope", "design", "plan", "tasks", "analyze", "implement", "converge", "review"]
+  },
+  "integration": {
+    "vibeCode": true,
+    "githubCopilot": false,
+    "exportScript": "scripts/export-full-wiki.js"
+  }
+}

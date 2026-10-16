@@ -1,0 +1,29 @@
+{
+  "slug": "reveil-des-quatre-dieux",
+  "categorie": "chronologie",
+  "nom": "Le Réveil des Quatre Dieux",
+  "resume": "Les quatre entités survivantes se réveillent, façonnent le monde matériel et instaurent le système des Égides.",
+  "affinite": "aetheria",
+  "epoque": "Ère des Dieux",
+  "ordre": 2,
+  "fiche": {
+    "Date": "Indéterminée — après l'Ère Primordiale"
+  },
+  "paragraphes": [
+    "Après une longue période d'endormissement, quatre entités de la Trame se réveillèrent l'une après l'autre : Aelion, Ithariel, Vaereth et Nyxthar. Elles façonnèrent le monde que les mortels connaissent aujourd'hui.",
+    "Aelion donna forme à la matière ; Ithariel forgea les âmes et insuffla la vie ; Vaereth tissa les liens entre les êtres et les choses ; Nyxthar créa le temps et la mort, qui permet aux âmes de retourner à la Trame. Chaque âme forgée par Ithariel est unique et n'appartient à aucun des quatre dieux.",
+    "Après des millions d'années, les quatre dieux créèrent le système des Égides humaines afin d'influencer directement le monde matériel tout en conservant leur statut dans la Trame. Ils choisissent des mortels pour porter une part de leur pouvoir, leur conférant longévité et capacités supérieures aux limites humaines.",
+    "Le transfert du pouvoir d'une Égide à un mortel est interdit ; cette transgression peut entraîner le bannissement ou l'emprisonnement par le Grand Conseil. C'est avec la création de ce système que les quatre entités furent appelées les dieux fondateurs."
+  ],
+  "liens": [
+    "ere-primordiale",
+    "aelion",
+    "ithariel",
+    "vaereth",
+    "nyxthar",
+    "aetheria",
+    "grand-conseil",
+    "systeme-des-egides",
+    "transgression-de-maeve"
+  ]
+}

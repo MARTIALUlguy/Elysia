@@ -1,7 +1,21 @@
 # Journal des modifications - Wiki Aetheria & Élysia
 
-*Dernière mise à jour : 06/10/2026*
-*Responsable : Mistral Vibe (assistant)*
+*Dernière mise à jour : 16/10/2026*
+*Responsable : ulguy / Copilot*
+
+---
+
+## Réorganisation de la chronologie
+
+### [16/10/2026] - CHRONOLOGIE - arcs narratifs
+- **Type** : réorganisation
+- **Auteur** : Copilot
+- **Description** :
+  - Fusionné les événements primordiaux, le réveil des dieux, la transgression de Maeve, l'histoire de l'Astralithe et la chute de Kallista en cinq fiches d'arc.
+  - Conservé l'invocation de Kaelen comme fiche distincte de l'Ère présente.
+  - Ajouté les dates disponibles : activation de l'Astralithe en −23, avènement de Kallista en −16, défaite en −4 et présent en 0.
+- **Liens impactés** : ere-primordiale, reveil-des-quatre-dieux, transgression-de-maeve, creation-de-lastralithe, chute-de-kallista, invocation-de-kaelen
+- **Notes** : Les fiches détaillées fusionnées ont été retirées après intégration de leur contenu utile. Les événements futurs restent à définir.
 
 ---
 

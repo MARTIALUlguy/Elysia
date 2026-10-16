@@ -9,6 +9,9 @@ export default function Timeline({ entries }: { entries: Entry[] }) {
           <span className="absolute -left-[7px] mt-1.5 h-3.5 w-3.5 rounded-full border-2 border-accent bg-bg" />
           <p className="mb-1 font-display text-xs uppercase tracking-[0.16em] text-accent">
             {entry.epoque}
+            {entry.fiche?.Date ? (
+              <span className="text-ink-muted"> — {entry.fiche.Date}</span>
+            ) : null}
           </p>
           <Link
             href={`/${entry.categorie}/${entry.slug}`}

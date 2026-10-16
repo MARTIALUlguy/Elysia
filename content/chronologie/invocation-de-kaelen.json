@@ -2,13 +2,24 @@
   "slug": "invocation-de-kaelen",
   "categorie": "chronologie",
   "nom": "L'invocation accidentelle de Kaelen",
-  "ordre": 15,
-  "epoque": "J+0 — début du récit",
+  "ordre": 6,
+  "epoque": "Ère présente",
   "resume": "En plein combat dans les ruines d'Élysia, Kaelen est arraché à son monde par une invocation accidentelle de Magnolia. Le récit commence.",
   "affinite": "elysia",
+  "fiche": {
+    "Date": "0 — début du récit"
+  },
   "paragraphes": [
     "Kaelen, 18 ans, combat dans les ruines d'Élysia lorsque Magnolia l'invoque accidentellement depuis l'Académie Aethergard. Désespéré, il tente de se suicider dans les Prémisses pour briser le lien inconnu qui vient de se former — sans succès, le lien étant indestructible.",
     "Il rencontre ensuite Valerius, devant qui il démontre sa Matière Stellaire, une énergie cristalline noire et violette. Valerius déclare son retour impossible pour l'instant, mais entreprend d'étudier son origine."
   ],
-  "liens": ["kaelen", "magnolia-bloodraven", "premisses", "valerius", "matiere-stellaire", "elysia"]
+  "liens": [
+    "chute-de-kallista",
+    "kaelen",
+    "magnolia-bloodraven",
+    "premisses",
+    "valerius",
+    "matiere-stellaire",
+    "elysia"
+  ]
 }

@@ -1,14 +1,31 @@
 {
   "slug": "creation-de-lastralithe",
   "categorie": "chronologie",
-  "nom": "Création de l'Astralithe",
-  "ordre": 10,
-  "epoque": "Naissance de l'Astralithe",
-  "resume": "À la fin de sa vie en exil, Yvain infuse toute sa magie et son âme dans un minéral capable de restructurer les humains : l'Astralithe.",
+  "nom": "La Création de l’Astralithe",
+  "resume": "Exilé sur Élysia, Yvain crée l’Astralithe avant sa mort. Son activation, en −23, transforme le monde et donne naissance aux Astralins.",
   "affinite": "elysia",
+  "epoque": "Ère du Chaos",
+  "ordre": 4,
+  "fiche": {
+    "Date": "Activation : −23 ; création plus de 300 ans avant l’activation",
+    "Création": "Plus de 300 ans avant l’activation — date précise inconnue",
+    "Activation": "−23"
+  },
   "paragraphes": [
-    "Dans la dimension de son bannissement, Yvain passa le restant de sa vie à essayer de retrouver Maeve et de changer de dimension, conservant tout au long de son exil une certaine familiarité avec les Prémisses — sans jamais parvenir à s'en servir pour rejoindre Maeve, prisonnière d'une dimension bien plus hostile.",
-    "À la fin de sa vie, il créa l'Astralithe : il y infusa toute sa magie et son âme. L'Astralithe devint un minéral capable de restructurer les humains et de leur donner des pouvoirs."
+    "Après son exil, Yvain parcourut Élysia à la recherche d’un moyen de retrouver Maeve. Il passa le reste de sa vie à expérimenter et à apprendre auprès des Élysiens. Peu avant sa mort, il créa un minéral dérivé de la matière stellaire : l’Astralithe, qu’il plaça dans le monde.",
+    "Refusant que sa mort soit une fin, Yvain envoya son âme dans les Prémisses, où aucune Trame ne pouvait l’accueillir.",
+    "Plus de 300 ans après sa création, en −23, des scientifiques d’Élysia finirent par activer l’Astralithe au cours de leurs tests. Celle-ci peut réécrire la biologie et la matière. Les zones où l’on trouvait ses fragments devinrent des lieux de tension, puis des zones dangereuses à mesure que les mutations se propageaient.",
+    "Ces transformations donnèrent naissance aux Astralins. La population les accusa des bouleversements et les pourchassa durant plusieurs années, dans une traque sanglante."
   ],
-  "liens": ["yvain", "astralithe", "premisses", "maeve"]
+  "liens": [
+    "transgression-de-maeve",
+    "yvain",
+    "maeve",
+    "premisses",
+    "matiere-stellaire",
+    "astralithe",
+    "elysia",
+    "astralins",
+    "chute-de-kallista"
+  ]
 }

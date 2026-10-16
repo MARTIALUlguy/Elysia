@@ -1,14 +1,30 @@
 {
   "slug": "chute-de-kallista",
   "categorie": "chronologie",
-  "nom": "Chute de Kallista",
-  "ordre": 14,
-  "epoque": "Il y a 4 ans",
-  "resume": "Kaelen tue l'Impératrice Kallista, mettant fin à son règne — quatre ans avant le début du récit.",
+  "nom": "La Chute de Kallista",
+  "resume": "Libérée en −16, Kallista rassemble les Astralins et mène leur royaume dans une guerre contre les humains, avant de mourir face à Kaelen en −4.",
   "affinite": "elysia",
+  "epoque": "Ère du Chaos",
+  "ordre": 5,
+  "fiche": {
+    "Date": "Avènement : −16 ; défaite : −4",
+    "Avènement de Kallista": "−16",
+    "Défaite de Kallista": "−4",
+    "Durée de la guerre": "Près de 10 ans — dates exactes inconnues"
+  },
   "paragraphes": [
-    "Quatre ans avant le début du récit, Kaelen tue Kallista, mettant fin à son règne impérial sur Élysia. Les documents sources ne précisent pas les circonstances exactes de cet affrontement.",
-    "Depuis, Élysia n'a plus de gouvernement central : le monde retombe dans l'anarchie des groupes armés, des factions d'Astralins et des solitaires."
+    "En −16, Kallista, une Astralin, fut libérée d’une prison que les humains avaient transformée en laboratoire. Elle prit la tête d’un groupe d’Astralins qui grandit jusqu’à former un royaume. Les Astralins et les humains entrèrent ensuite en guerre.",
+    "Le conflit dura près de dix ans. En −4, Kallista mourut au combat contre Kaelen. La guerre prit fin avec elle.",
+    "Depuis, les Astralins n’ont plus de nation unifiée et les humains ont repris le dessus sur Élysia. Aucun humain n’ose toutefois approcher de l’ancienne capitale des Astralins, où Kallista est enterrée, par peur de raviver le conflit."
   ],
-  "liens": ["kallista", "kaelen", "regne-de-kallista", "factions-delysia"]
+  "liens": [
+    "creation-de-lastralithe",
+    "kallista",
+    "kaelen",
+    "elysia",
+    "astralins",
+    "regne-de-kallista",
+    "factions-delysia",
+    "invocation-de-kaelen"
+  ]
 }

@@ -1,0 +1,28 @@
+{
+  "slug": "ere-primordiale",
+  "categorie": "chronologie",
+  "nom": "L'Ère Primordiale",
+  "resume": "La Trame donne naissance aux premières consciences, puis la guerre contre le Voile conduit à la création des dimensions et à l'endormissement de la plupart des entités.",
+  "affinite": "entre-deux",
+  "epoque": "Ère Primordiale",
+  "ordre": 1,
+  "fiche": {
+    "Date": "Indéterminée — bien avant l'an 0"
+  },
+  "paragraphes": [
+    "Pendant des temps immémoriaux, la Trame existait seule : elle contenait toute l'existence, la matière et l'énergie. Au fil d'un temps infini, des consciences se formèrent en elle. Ces entités, que l'on nommerait plus tard les dieux, vécurent longtemps en paix dans la Trame.",
+    "Le Voile apparut ensuite, entité de vide absolu qui cherchait à anéantir la Trame. Les entités la défendirent, mais le contact avec le Voile en corrompit certaines, qui se retournèrent contre la Trame.",
+    "Pour emprisonner temporairement le Voile, les entités créèrent l'espace, fracturèrent une partie de la Trame en une infinité de dimensions, puis enfermèrent le Voile dans l'une d'elles tandis que la Trame demeurait dans une autre. L'effort coûta presque toutes les consciences : la plupart retournèrent à la Trame pour la stabiliser, tandis que les autres s'endormirent. Seules quatre entités finirent par se réveiller.",
+    "Certaines dimensions gardèrent un fragment de la Trame originelle ; d'autres n'en reçurent aucun. Cette différence a des conséquences sur le sort d'une âme en Repli."
+  ],
+  "liens": [
+    "la-trame",
+    "le-voile",
+    "repli",
+    "aelion",
+    "ithariel",
+    "vaereth",
+    "nyxthar",
+    "reveil-des-quatre-dieux"
+  ]
+}
