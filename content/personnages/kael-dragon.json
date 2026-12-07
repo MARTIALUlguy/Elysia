@@ -7,7 +7,7 @@
   "fiche": {
     "Statut": "Familier",
     "Nature": "Dragon de foudre",
-    "Affiliation": "Lié à Damian, étudiant de Sideria"
+    "Affiliation": "Lié à Damian, étudiant de Talos"
   },
   "paragraphes": [
     "Kael est le familier de Damian, un dragon de foudre qui l'accompagne lors du duel d'exhibition contre Karn et Magnolia. Pendant l'affrontement, il décharge de l'électricité pour tenter de briser les défenses de ses adversaires, en complément des pièges de Vinculum et de Laceum posés par Damian."
@@ -15,7 +15,7 @@
   "notesManquantes": "Les documents sources ne donnent aucune autre information sur l'origine ou la nature de ce familier au-delà de son rôle pendant le duel.",
   "liens": [
     "damian",
-    "sideria"
+    "talos"
   ],
   "pouvoirs": [
     {

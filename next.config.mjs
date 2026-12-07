@@ -18,6 +18,10 @@ const nextConfig = {
       { source: "/personnages/valerius", destination: "/personnages/solon-tirel", permanent: true },
       { source: "/chronologie/invocation-de-kaelen", destination: "/chronologie/invocation-de-karn", permanent: true },
       { source: "/glossaire/matiere-stellaire", destination: "/glossaire/anankrithe", permanent: true },
+      { source: "/lieux/sideria", destination: "/lieux/talos", permanent: true },
+      { source: "/personnages/archimage-de-sideria", destination: "/lieux/talos", permanent: true },
+      { source: "/personnages/valerius-sylvar", destination: "/personnages/solon-tirel", permanent: true },
+      { source: "/personnages/conseiller-dorynx", destination: "/personnages/caeris", permanent: true },
     ];
   },
 };

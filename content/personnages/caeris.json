@@ -2,22 +2,23 @@
   "slug": "caeris",
   "categorie": "personnages",
   "nom": "Caeris",
-  "resume": "Conseiller de Nishiki, la province de l'art et de l'émotion, dont le domaine touche de près à celui du mystérieux conseiller d'Nishiki.",
+  "resume": "Conseiller de Nishiki, la province de l'art et de l'émotion, la Coupe qui entend les âmes.",
   "affinite": "eukosmia",
   "fiche": {
     "Statut": "Conseiller",
     "Origine": "Eukosmia",
-    "Affiliation": "Grand Conseil, province d'Nishiki",
-    "Spécialité": "Art, émotion — influence les émotions"
+    "Affiliation": "Grand Conseil, province de Nishiki",
+    "Spécialité": "Art, émotion — influence les émotions",
+    "Pouvoir": "La Coupe qui entend les âmes : entend les vibrations des âmes voisines, pour s'y synchroniser ou les perturber"
   },
   "paragraphes": [
     "Caeris est le Conseiller de Nishiki, province consacrée à l'art et à l'émotion, dont l'influence s'étend sur les émotions elles-mêmes.",
-    "Le système de pouvoir mentionne par ailleurs « le conseiller d'Nishiki », doté d'une Coupe taillée dans la perception d'autrui. Les documents sources ne précisent pas si cette figure et Caeris ne font qu'un, ou s'il s'agit de deux personnes distinctes à la cour d'Nishiki — les deux fiches sont donc maintenues séparées jusqu'à clarification."
+    "Caeris est la Coupe qui entend les âmes : il peut entendre les vibrations des âmes voisines pour s'y synchroniser ou, au contraire, les perturber. Cité dans le système de pouvoir comme exemple de Coupe personnelle, il a développé cette capacité à travers ses dérivations."
   ],
   "liens": [
     "nishiki",
     "grand-conseil",
-    "conseiller-dorynx"
+    "coupe"
   ],
   "pouvoirs": [
     {

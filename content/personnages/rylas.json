@@ -2,22 +2,22 @@
   "slug": "rylas",
   "nom": "Rylas",
   "categorie": "personnages",
-  "resume": "Assistant strict de Lior Maëlor, gérant les tâches administratives et logistiques.",
-  "affinite": "elysia",
+  "resume": "Assistante du Conseiller de Nishiki (Caeris), elle gère toute la province au quotidien. [PROPOSÉ]",
+  "affinite": "eukosmia",
   "fiche": {
-    "Espèce": "Élysien",
-    "Âge": "25-30 ans",
-    "Localisation": "Élysia",
-    "Rôle": "Assistant personnel",
-    "Spécialité": "Organisation, logistique",
-    "Particularités": "Toujours exaspéré par Lior, mais fidèle"
+    "Statut": "Assistante du Conseiller de Nishiki",
+    "Origine": "Eukosmia",
+    "Localisation": "Nishiki, Eukosmia",
+    "Rôle": "Gère toute la province de Nishiki",
+    "Espèce": "[à définir]",
+    "Histoire": "[à définir]"
   },
   "paragraphes": [
-    "Rylas est l'assistant dévoué de Lior Maëlor. Il gère toutes les tâches administratives et logistiques pour permettre à Lior de se concentrer sur ses mélodies et ses conseils.",
-    "Sans lui, Lior serait probablement perdu dans le chaos d'Élysia. Il compense le manque de sérieux de son maître par une rigueur extrême."
+    "Rylas est l'assistante du Conseiller de Nishiki, Caeris : c'est elle qui gère la province au quotidien, pour lui. [PROPOSÉ]"
   ],
   "liens": [
-    "lior-maelor"
+    "caeris",
+    "nishiki"
   ],
   "pouvoirs": [
     {
