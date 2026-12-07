@@ -2,20 +2,20 @@
   "slug": "osian",
   "categorie": "personnages",
   "nom": "Osian",
-  "resume": "Archimage de Fabrica, la province des inventions et des automates, créateur de systèmes magiques pour tout Aetheria.",
-  "affinite": "aetheria",
+  "resume": "Archimage de Talos, la province des inventions et des automates, créateur de systèmes magiques pour tout Eukosmia.",
+  "affinite": "eukosmia",
   "fiche": {
     "Statut": "Archimage",
-    "Origine": "Aetheria",
-    "Affiliation": "Grand Conseil, province de Fabrica",
+    "Origine": "Eukosmia",
+    "Affiliation": "Grand Conseil, province de Talos",
     "Spécialité": "Inventions, automates — crée des systèmes magiques"
   },
   "paragraphes": [
-    "Osian est l'Archimage de Fabrica, province tournée vers les inventions et les automates. Sa charge consiste à créer des systèmes magiques qui profitent à l'ensemble d'Aetheria."
+    "Osian est l'Archimage de Talos, province tournée vers les inventions et les automates. Sa charge consiste à créer des systèmes magiques qui profitent à l'ensemble d'Eukosmia."
   ],
   "notesManquantes": "Les documents sources ne détaillent pas davantage son parcours ni sa Coupe personnelle.",
   "liens": [
-    "fabrica",
+    "talos",
     "grand-conseil"
   ],
   "pouvoirs": [

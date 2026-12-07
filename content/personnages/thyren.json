@@ -2,20 +2,20 @@
   "slug": "thyren",
   "categorie": "personnages",
   "nom": "Thyren",
-  "resume": "Archimage d'Hydros, la province des routes maritimes et du commerce, qui relie entre elles toutes les provinces d'Aetheria.",
-  "affinite": "aetheria",
+  "resume": "Archimage d'Hansemar, la province des routes maritimes et du commerce, qui relie entre elles toutes les provinces d'Eukosmia.",
+  "affinite": "eukosmia",
   "fiche": {
     "Statut": "Archimage",
-    "Origine": "Aetheria",
-    "Affiliation": "Grand Conseil, province d'Hydros",
+    "Origine": "Eukosmia",
+    "Affiliation": "Grand Conseil, province d'Hansemar",
     "Spécialité": "Routes maritimes, commerce — connecte les provinces"
   },
   "paragraphes": [
-    "Thyren est l'Archimage d'Hydros, province des routes maritimes et du commerce. Son rôle est de connecter entre elles les sept provinces d'Aetheria, assurant la circulation des biens et des échanges à travers l'empire."
+    "Thyren est l'Archimage d'Hansemar, province des routes maritimes et du commerce. Son rôle est de connecter entre elles les sept provinces d'Eukosmia, assurant la circulation des biens et des échanges à travers l'empire."
   ],
   "notesManquantes": "Les documents sources ne détaillent pas davantage son parcours ni sa Coupe personnelle.",
   "liens": [
-    "hydros",
+    "hansemar",
     "grand-conseil"
   ],
   "pouvoirs": [

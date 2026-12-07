@@ -1,0 +1,23 @@
+{
+  "slug": "amadrys",
+  "categorie": "lieux",
+  "nom": "Amadrys",
+  "resume": "Province de jungle et de cristaux vivants, dont l'Archimage Sildae est dite « écouter la Trame ».",
+  "affinite": "eukosmia",
+  "fiche": {
+    "Type": "Province d'Eukosmia",
+    "Spécialité": "Jungle, cristaux vivants",
+    "Archimage": "Sildae",
+    "Rôle": "Écoute la Trame"
+  },
+  "paragraphes": [
+    "Amadrys est la province d'Eukosmia faite de jungle et de cristaux vivants, sous l'autorité de l'Archimage Sildae. Sa particularité, parmi les sept provinces, est d'être celle qui « écoute la Trame »."
+  ],
+  "notesManquantes": "Les documents sources ne détaillent pas la nature exacte de cette écoute de la Trame ni la géographie précise de Amadrys au-delà de cette description.",
+  "liens": [
+    "eukosmia",
+    "sildae",
+    "la-trame",
+    "grand-conseil"
+  ]
+}

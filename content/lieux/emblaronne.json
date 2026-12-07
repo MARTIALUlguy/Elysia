@@ -1,0 +1,22 @@
+{
+  "slug": "emblaronne",
+  "categorie": "lieux",
+  "nom": "Emblaronne",
+  "resume": "Province de la magie organique et de la croissance, qui nourrit l'ensemble de l'empire d'Eukosmia.",
+  "affinite": "eukosmia",
+  "fiche": {
+    "Type": "Province d'Eukosmia",
+    "Spécialité": "Magie organique, croissance",
+    "Archimage": "Agla",
+    "Rôle": "Nourrit l'empire"
+  },
+  "paragraphes": [
+    "Emblaronne est la province d'Eukosmia vouée à la magie organique et à la croissance, sous l'autorité de l'Archimage Agla. Son rôle au sein de l'empire est de nourrir l'ensemble des sept provinces."
+  ],
+  "notesManquantes": "Les documents sources ne donnent pas davantage de détails géographiques ou culturels sur Emblaronne au-delà de ce rôle.",
+  "liens": [
+    "eukosmia",
+    "agla",
+    "grand-conseil"
+  ]
+}

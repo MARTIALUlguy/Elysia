@@ -2,18 +2,18 @@
   "slug": "valerius-sylvar",
   "nom": "Valerius Sylvar",
   "categorie": "personnages",
-  "resume": "Mage d'Aetheria, mentor de Kaelen, capable de contrôler les animaux.",
-  "affinite": "aetheria",
+  "resume": "Mage d'Eukosmia, mentor de Kaelen, capable de contrôler les animaux.",
+  "affinite": "eukosmia",
   "fiche": {
-    "Espèce": "Aetherien",
+    "Espèce": "eukosmt",
     "Âge": "50-60 ans",
-    "Localisation": "Aetheria",
+    "Localisation": "Eukosmia",
     "Pouvoirs": "Contrôle des animaux (vision à travers leurs yeux, contrôle partiel)",
     "Faiblesses": "Dépendance aux animaux, épuisement mental (1h max en continu)",
-    "Rôle": "Mentor de Kaelen, enseignant à l'Académie d'Aethergard"
+    "Rôle": "Mentor de Kaelen, enseignant à l'Académie d'Aléthia"
   },
   "paragraphes": [
-    "Valerius Sylvar est un mage respecté d'Aetheria, mentor de Kaelen.",
+    "Valerius Sylvar est un mage respecté d'Eukosmia, mentor de Kaelen.",
     "Il peut lier son esprit à un animal pour voir à travers ses yeux ou le contrôler partiellement, mais ce pouvoir est limité à un animal à la fois. Son chat est en réalité l'esprit de Magnolia, mais il l'ignore encore."
   ],
   "liens": [

@@ -3,15 +3,15 @@
   "categorie": "personnages",
   "nom": "L'Archimage de Sideria",
   "resume": "Le siège de Sideria au Grand Conseil, dédié aux forges, aux artefacts et aux soldats qui protègent l'empire — son identité reste, à ce jour, à déterminer.",
-  "affinite": "aetheria",
+  "affinite": "eukosmia",
   "fiche": {
     "Statut": "Archimage — nom non précisé",
-    "Origine": "Aetheria",
+    "Origine": "Eukosmia",
     "Affiliation": "Grand Conseil, province de Sideria",
     "Spécialité": "Forges, artefacts, soldats — protège l'empire"
   },
   "paragraphes": [
-    "Sideria est la province d'Aetheria vouée aux forges, aux artefacts et à la formation des soldats qui protègent l'empire — la province d'origine de Damian, adversaire de Kaelen lors du duel d'exhibition."
+    "Sideria est la province d'Eukosmia vouée aux forges, aux artefacts et à la formation des soldats qui protègent l'empire — la province d'origine de Damian, adversaire de Kaelen lors du duel d'exhibition."
   ],
   "notesManquantes": "Le document source laisse ce nom en suspens (un simple « ? » dans le tableau des Archimages) : l'identité de l'Archimage de Sideria n'est pas encore fixée dans le lore.",
   "liens": [

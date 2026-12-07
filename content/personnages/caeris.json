@@ -2,20 +2,20 @@
   "slug": "caeris",
   "categorie": "personnages",
   "nom": "Caeris",
-  "resume": "Archimage d'Orynx, la province de l'art et de l'émotion, dont le domaine touche de près à celui du mystérieux conseiller d'Orynx.",
-  "affinite": "aetheria",
+  "resume": "Archimage d'Nishiki, la province de l'art et de l'émotion, dont le domaine touche de près à celui du mystérieux conseiller d'Nishiki.",
+  "affinite": "eukosmia",
   "fiche": {
     "Statut": "Archimage",
-    "Origine": "Aetheria",
-    "Affiliation": "Grand Conseil, province d'Orynx",
+    "Origine": "Eukosmia",
+    "Affiliation": "Grand Conseil, province d'Nishiki",
     "Spécialité": "Art, émotion — influence les émotions"
   },
   "paragraphes": [
-    "Caeris est l'Archimage d'Orynx, province consacrée à l'art et à l'émotion, dont l'influence s'étend sur les émotions elles-mêmes.",
-    "Le système de pouvoir mentionne par ailleurs « le conseiller d'Orynx », doté d'une Coupe taillée dans la perception d'autrui. Les documents sources ne précisent pas si cette figure et Caeris ne font qu'un, ou s'il s'agit de deux personnes distinctes à la cour d'Orynx — les deux fiches sont donc maintenues séparées jusqu'à clarification."
+    "Caeris est l'Archimage d'Nishiki, province consacrée à l'art et à l'émotion, dont l'influence s'étend sur les émotions elles-mêmes.",
+    "Le système de pouvoir mentionne par ailleurs « le conseiller d'Nishiki », doté d'une Coupe taillée dans la perception d'autrui. Les documents sources ne précisent pas si cette figure et Caeris ne font qu'un, ou s'il s'agit de deux personnes distinctes à la cour d'Nishiki — les deux fiches sont donc maintenues séparées jusqu'à clarification."
   ],
   "liens": [
-    "orynx",
+    "nishiki",
     "grand-conseil",
     "conseiller-dorynx"
   ],

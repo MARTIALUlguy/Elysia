@@ -21,11 +21,11 @@ const cormorant = Cormorant_Garamond({
 
 export const metadata: Metadata = {
   title: {
-    default: "Aetheria & Élysia — Wiki",
-    template: "%s — Aetheria & Élysia",
+    default: "Double-réfraction",
+    template: "%s · Double-réfraction",
   },
   description:
-    "Le wiki de l'univers d'Aetheria et Élysia : personnages, lieux, panthéon, institutions, glossaire du pouvoir et chronologie.",
+    "Wiki de Double-réfraction : Eukosmia, le monde de l'ordre, et Élysia, le monde du chaos. Personnages, lieux, panthéon, institutions, glossaire du pouvoir et chronologie.",
 };
 
 export default function RootLayout({

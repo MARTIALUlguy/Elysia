@@ -14,8 +14,8 @@
   --rule: 255 255 255;
 }
 
-/* Aetheria — ordre, tons dorés et clairs */
-[data-affinite="aetheria"] {
+/* Eukosmia — ordre, tons dorés et clairs */
+[data-affinite="eukosmia"] {
   --surface: 245 236 215;
   --surface-2: 236 223 190;
   --ink: 41 32 15;
@@ -70,7 +70,7 @@ body {
   outline-offset: 2px;
 }
 
-/* Hairline doré — motif Aetheria : structuré, net, symétrique */
+/* Hairline doré — motif Eukosmia : structuré, net, symétrique */
 .rule-ordered {
   position: relative;
 }
@@ -127,7 +127,7 @@ body {
   box-shadow: 0 0 0 1px rgb(var(--accent) / 0.15), 0 18px 40px -20px rgb(var(--accent) / 0.35);
 }
 
-[data-affinite="aetheria"] .card {
+[data-affinite="eukosmia"] .card {
   box-shadow: 0 1px 0 0 rgb(var(--accent) / 0.25);
 }
 
@@ -139,7 +139,7 @@ body {
   background-image: theme("backgroundImage.grain");
 }
 
-/* Le seam entre Aetheria et Élysia, sur la page d'accueil */
+/* Le seam entre Eukosmia et Élysia, sur la page d'accueil */
 .hero-elysia {
   clip-path: polygon(
     0% 9%,
@@ -187,7 +187,7 @@ a:hover {
 }
 
 /* Couleurs des liens selon l'affinité (optionnel) */
-a[data-affinite="aetheria"]:hover {
+a[data-affinite="eukosmia"]:hover {
   color: rgb(var(--accent) / 0.8) !important;
 }
 

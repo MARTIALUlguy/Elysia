@@ -74,7 +74,7 @@ export default async function FichePage({ params }: { params: Params }) {
                 className={`px-3 py-1 rounded-full text-xs font-display uppercase tracking-[0.14em] border
                   ${isElysia 
                     ? "bg-purple-500/10 border-purple-500/30 text-purple-400" 
-                    : entry.affinite === "aetheria" 
+                    : entry.affinite === "eukosmia" 
                       ? "bg-amber-500/10 border-amber-500/30 text-amber-400" 
                       : "bg-slate-500/10 border-slate-500/30 text-slate-400"
                   }`}

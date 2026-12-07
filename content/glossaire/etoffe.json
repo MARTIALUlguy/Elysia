@@ -3,22 +3,22 @@
   "categorie": "glossaire",
   "nom": "L'Étoffe",
   "resume": "La substance qui enveloppe l’âme et permet la magie. Elle vient de la Trame, mais chaque âme la transforme à son image.",
-  "affinite": "aetheria",
+  "affinite": "eukosmia",
   "fiche": {
     "Nature": "Substance contenant l'âme, force vitale",
     "Origine": "Issue de la Trame, transformée par chaque âme"
   },
   "paragraphes": [
-    "L’Étoffe est la matière même de l’âme. Ce n’est pas une simple énergie, mais bien la substance qui compose la pensée, la volonté, et par extension la magie. Elle trouve son origine dans la Trame, cette entité primordiale qui imprègne Aetheria, mais chaque âme la modifie profondément à son contact, la rendant aussi unique que son porteur.",
+    "L’Étoffe est la matière même de l’âme. Ce n’est pas une simple énergie, mais bien la substance qui compose la pensée, la volonté, et par extension la magie. Elle trouve son origine dans la Trame, cette entité primordiale qui imprègne Eukosmia, mais chaque âme la modifie profondément à son contact, la rendant aussi unique que son porteur.",
     "Elle ne se manifeste concrètement que de deux manières : par la volonté directe de celui qui la possède, ou par l’exécution d’un sort. On ne peut pas la toucher comme on toucherait un objet matériel, mais les mages expérimentés peuvent la sentir, surtout lorsqu’ils la travaillent activement.",
-    "Pour la grande majorité des humains, l’Étoffe suit un cycle naturel. Elle s’échappe constamment du corps sous forme d’une aura invisible, puis se recharge grâce au lien permanent que chaque être entretient avec la Trame. C’est ce mouvement perpétuel qui permet aux mages de pratiquer leur art sans craindre l’épuisement total — tant qu’ils restent sur Aetheria, où la Trame est omniprésente."
+    "Pour la grande majorité des humains, l’Étoffe suit un cycle naturel. Elle s’échappe constamment du corps sous forme d’une aura invisible, puis se recharge grâce au lien permanent que chaque être entretient avec la Trame. C’est ce mouvement perpétuel qui permet aux mages de pratiquer leur art sans craindre l’épuisement total — tant qu’ils restent sur Eukosmia, où la Trame est omniprésente."
   ],
   "liens": [
     "ithariel",
     "la-trame",
     "coupe",
     "derivation",
-    "aetheria",
+    "eukosmia",
     "reveil-des-quatre-dieux"
   ]
 }

@@ -3,7 +3,7 @@
   "categorie": "institutions",
   "nom": "Le Système des Égides",
   "resume": "Des humains choisis par les dieux pour servir de lien entre la Trame et le monde matériel.",
-  "affinite": "aetheria",
+  "affinite": "eukosmia",
   "fiche": {
     "Rôle": "Pont entre le monde matériel et la Trame",
     "Sélection": "Âmes spéciales dès la naissance (sauf pour Aelion)",
@@ -11,10 +11,10 @@
     "Autonomie": "Volonté propre, mais les dieux peuvent leur parler ou prendre le contrôle en cas d'extrême nécessité"
   },
   "paragraphes": [
-    "Les Égides sont des humains ordinaires en apparence, mais ils jouent un rôle exceptionnel : ils servent de pont vivant entre la Trame, où résident les dieux, et le monde matériel d’Aetheria. Leur existence permet aux divinités d’agir indirectement dans le monde physique, de communiquer avec les mortels, et de maintenir un certain équilibre entre les dimensions.",
+    "Les Égides sont des humains ordinaires en apparence, mais ils jouent un rôle exceptionnel : ils servent de pont vivant entre la Trame, où résident les dieux, et le monde matériel d’Eukosmia. Leur existence permet aux divinités d’agir indirectement dans le monde physique, de communiquer avec les mortels, et de maintenir un certain équilibre entre les dimensions.",
     "Contrairement à une croyance répandue, les Égides ne sont pas des marionnettes divines. Ils conservent leur propre volonté, leurs émotions, leurs désirs. Cependant, les dieux peuvent leur parler directement dans leur esprit, leur transmettant des ordres, des conseils, ou des avertissements. Dans les situations les plus extrêmes, un dieu peut même prendre le contrôle total du corps de son Égide.",
     "Leur processus de sélection varie selon les dieux. Aelion ne crée pas ses Égides de toutes pièces. Il les choisit parmi les humains déjà nés, quand une personnalité l’intrigue. Maeve en faisait partie, et il l’a laissée libre de ses mouvements. Les autres dieux préfèrent des âmes spécialement conçues pour ce rôle. Ithariel se charge lui-même de forger ces âmes, y incrustant une partie du pouvoir divin de leur futur maître.",
-    "Tous les Égides vivent à Luminia, la contrée sans conseillers, un lieu sacré où leur statut leur confère une place centrale dans la société. Ils y sont au cœur des célébrations, des rituels, et de la vie spirituelle d’Aetheria. Leurs devoirs de surveillance sont nombreux et variés selon leur dieu. Celui de Vaereth veille sur les unions importantes et les mariages.",
+    "Tous les Égides vivent à Luminia, la contrée sans conseillers, un lieu sacré où leur statut leur confère une place centrale dans la société. Ils y sont au cœur des célébrations, des rituels, et de la vie spirituelle d’Eukosmia. Leurs devoirs de surveillance sont nombreux et variés selon leur dieu. Celui de Vaereth veille sur les unions importantes et les mariages.",
     "Chaque Égide possède des pouvoirs liés à son dieu. Celui d’Aelion peut créer des structures complexes et inventer de nouvelles matières. Celui d’Ithariel peut créer des âmes. Celui de Vaereth peut lire les liens du destin et en créer. Celui de Nyxthar peut renvoyer une âme à la Trame ou altérer la perception du temps d’un corps."
   ],
   "liens": [

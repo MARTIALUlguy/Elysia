@@ -11,9 +11,9 @@ export default function Header() {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-4">
         <Link href="/" className="group flex items-center gap-2">
           <span className="font-display text-xl tracking-wide text-ink">
-            <span className="text-accent">Aetheria</span>
-            <span className="mx-1 text-ink-muted">&amp;</span>
-            <span style={{ color: "rgb(155 77 255)" }}>Élysia</span>
+            <span className="text-accent">Double</span>
+            <span className="text-ink-muted">-</span>
+            <span style={{ color: "rgb(155 77 255)" }}>réfraction</span>
           </span>
         </Link>
 

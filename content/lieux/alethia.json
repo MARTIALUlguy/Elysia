@@ -1,0 +1,24 @@
+{
+  "slug": "alethia",
+  "categorie": "lieux",
+  "nom": "Aléthia",
+  "resume": "Province d'Eukosmia dédiée à la théorie magique pure et à l'étude des phénomènes dimensionnels — celle où Kaelen est invoqué, et où se noue l'essentiel du récit actuel.",
+  "affinite": "eukosmia",
+  "fiche": {
+    "Type": "Province d'Eukosmia",
+    "Spécialité": "Théorie magique pure, étude des phénomènes dimensionnels",
+    "Archimage": "Valerius",
+    "Rôle": "Étude des phénomènes dimensionnels"
+  },
+  "paragraphes": [
+    "Aléthia est la province d'Eukosmia consacrée à la théorie magique pure et à l'étude des phénomènes dimensionnels, sous l'autorité de l'Archimage Valerius. C'est dans cette province que se trouve l'Académie d'Aléthia, lieu central de l'enseignement et de la recherche sur les frontières entre les mondes.",
+    "C'est là que Magnolia Bloodraven étudie, et c'est depuis cette province qu'elle invoque accidentellement Kaelen — un événement qui place Aléthia, et son Archimage, au centre des enjeux dimensionnels du récit."
+  ],
+  "liens": [
+    "eukosmia",
+    "valerius",
+    "academie-dalethia",
+    "magnolia-bloodraven",
+    "grand-conseil"
+  ]
+}

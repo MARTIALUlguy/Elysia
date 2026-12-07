@@ -6,7 +6,7 @@ export type Categorie =
   | "glossaire"
   | "chronologie";
 
-export type Affinite = "aetheria" | "elysia" | "entre-deux";
+export type Affinite = "eukosmia" | "elysia" | "entre-deux";
 
 /** Statistiques de personnage (échelle 0-100) */
 export interface Stats {
@@ -65,7 +65,7 @@ export const CATEGORIES: { slug: Categorie; label: string; description: string }
   {
     slug: "lieux",
     label: "Lieux & mondes",
-    description: "Aetheria, Élysia, les Prémisses et tout ce qui s'y trouve.",
+    description: "Eukosmia, Élysia, les Prémisses et tout ce qui s'y trouve.",
   },
   {
     slug: "pantheon",

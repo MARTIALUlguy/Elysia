@@ -1,17 +1,17 @@
 {
-  "slug": "aetheria",
+  "slug": "eukosmia",
   "categorie": "lieux",
-  "nom": "Aetheria",
+  "nom": "Eukosmia",
   "resume": "Le monde où la Trame imprègne tout, façonnant une société centrée sur la magie.",
-  "affinite": "aetheria",
+  "affinite": "eukosmia",
   "fiche": {
     "Type": "Monde, plan dimensionnel",
     "Force dominante": "La Trame",
     "Gouvernance": "Le Grand Conseil (sept Archimages) et le système des Égides"
   },
   "paragraphes": [
-    "Aetheria est le monde où la Trame est partout. On ne peut pas la toucher, ni la voir, mais elle baigne chaque recoin de cette dimension. Cette présence constante a modelé la société : la magie n’est pas seulement une pratique, elle est au cœur de la vie quotidienne, de la politique et de la culture.",
-    "Le territoire est divisé en sept provinces, chacune dirigée par un Archimage. Ensemble, ils forment le Grand Conseil. Aethergard se consacre à la théorie magique pure, Gaya à la magie organique, Sideria aux forges et aux artefacts, Veridian aux jungles et cristaux vivants, Orynx à l’art et à l’émotion, Fabrica aux inventions, et Hydros aux routes maritimes.",
+    "Eukosmia est le monde où la Trame est partout. On ne peut pas la toucher, ni la voir, mais elle baigne chaque recoin de cette dimension. Cette présence constante a modelé la société : la magie n’est pas seulement une pratique, elle est au cœur de la vie quotidienne, de la politique et de la culture.",
+    "Le territoire est divisé en sept provinces, chacune dirigée par un Archimage. Ensemble, ils forment le Grand Conseil. Aléthia se consacre à la théorie magique pure, Emblaronne à la magie organique, Sideria aux forges et aux artefacts, Amadrys aux jungles et cristaux vivants, Nishiki à l’art et à l’émotion, Talos aux inventions, et Hansemar aux routes maritimes.",
     "Chaque province transmet ses propres lignes directrices, mais la magie reste individuelle. Chaque mage doit adapter ces enseignements à sa propre âme, à sa propre Étoffe. Résultat : même deux élèves du même maître ne lanceront jamais un sort de la même manière.",
     "Pour les affaires les plus importantes, les Égides — ces humains choisis par les dieux — supervisent les décisions du Grand Conseil. Pourtant, malgré cette omniprésence de la magie, tout le monde ne la maîtrise pas. Beaucoup se contentent d’utiliser des objets déjà imprégnés, selon les traditions de leur province, certaines privilégiant la nature, d’autres la technologie."
   ],

@@ -2,20 +2,20 @@
   "slug": "agla",
   "categorie": "personnages",
   "nom": "Agla",
-  "resume": "Archimage de Gaya, la province de la magie organique et de la croissance qui nourrit tout l'empire d'Aetheria.",
-  "affinite": "aetheria",
+  "resume": "Archimage de Emblaronne, la province de la magie organique et de la croissance qui nourrit tout l'empire d'Eukosmia.",
+  "affinite": "eukosmia",
   "fiche": {
     "Statut": "Archimage",
-    "Origine": "Aetheria",
-    "Affiliation": "Grand Conseil, province de Gaya",
+    "Origine": "Eukosmia",
+    "Affiliation": "Grand Conseil, province de Emblaronne",
     "Spécialité": "Magie organique, croissance — nourrit l'empire"
   },
   "paragraphes": [
-    "Agla est l'Archimage de Gaya, la province d'Aetheria vouée à la magie organique et à la croissance. Sa charge au sein du Grand Conseil est de veiller à ce que Gaya continue de nourrir l'ensemble de l'empire."
+    "Agla est l'Archimage de Emblaronne, la province d'Eukosmia vouée à la magie organique et à la croissance. Sa charge au sein du Grand Conseil est de veiller à ce que Emblaronne continue de nourrir l'ensemble de l'empire."
   ],
   "notesManquantes": "Les documents sources ne détaillent pas davantage son parcours, sa Coupe personnelle ou son rôle au-delà de cette fonction.",
   "liens": [
-    "gaya",
+    "emblaronne",
     "grand-conseil"
   ],
   "pouvoirs": [

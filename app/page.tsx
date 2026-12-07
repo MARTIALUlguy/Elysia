@@ -27,7 +27,7 @@ export default function HomePage() {
             <p className="font-display text-sm uppercase tracking-[0.3em] text-[#ad7a1b]">
               L&rsquo;ordre
             </p>
-            <h2 className="font-display text-5xl leading-none sm:text-6xl">Aetheria</h2>
+            <h2 className="font-display text-5xl leading-none sm:text-6xl">Eukosmia</h2>
             <p className="max-w-sm text-lg text-[#6b5a35]">
               La Trame, les sept provinces, le Grand Conseil et les Égides — un monde
               structuré où chaque âme façonne, à sa manière, la même magie.
@@ -48,7 +48,7 @@ export default function HomePage() {
 
         <div className="mx-auto max-w-3xl px-5 py-14 text-center">
           <h1 className="font-display text-2xl text-ink sm:text-3xl">
-            Le wiki d&rsquo;Aetheria &amp; Élysia
+            Double-réfraction
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-ink-muted">
             De la fracturation de la Trame jusqu&rsquo;au lien qui unit Kaelen et
