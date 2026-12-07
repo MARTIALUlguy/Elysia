@@ -1,24 +1,23 @@
 {
-  "slug": "karn",
   "categorie": "personnages",
+  "affinite": "elysia",
+  "slug": "karn",
   "nom": "Karn",
   "resume": "Astralin de 18 ans venu des ruines d’Élysia, invoqué accidentellement à Aléthia par Magnolia Bloodraven. Il est le seul à pouvoir accéder aux Prémisses.",
-  "affinite": "elysia",
   "fiche": {
-    "Âge": "18 ans",
-    "Statut": "Astralin",
+    "Statut": "Astralin (descendant d'Astralin) ; invoqué par Magnolia Bloodraven",
     "Origine": "Élysia",
-    "Pouvoir": "Anankrithe, issue de l'Astralithe",
-    "Affiliation": "Aucune formelle — combattant des ruines d'Élysia, aujourd'hui élève surveillé de l'Académie d'Aléthia",
-    "Lien singulier": "Lien d'âme bidirectionnel avec Magnolia Bloodraven",
-    "Accès unique": "Seul capable d'accéder aux Prémisses et d'y emmener quelqu'un d'autre par contact physique direct"
+    "Affiliation": "famille Vadick ; élément surveillé de l'Académie d'Aléthia",
+    "Âge": "18 ans [PROPOSÉ, cohérent avec le wiki]",
+    "Taille": "1,82 m [PROPOSÉ]",
+    "Apparence": "[à définir]. Il porte une cape faite par sa mère.",
+    "Spécialité": "[à définir]",
+    "Fun fact": "il murmure une mélodie quand il se sent tranquille et en sécurité [PROPOSÉ]",
+    "Lien singulier": "lien entre l'âme de Magnolia Bloodraven et son corps (uniquement), alors que son corps et son âme ont tous deux été tirés d'Élysia",
+    "Personnalité": "Sang-froid presque exemplaire, mesuré dans ses gestes, rarement démonstratif et maître de ses réactions. Cette réserve n'est pas de la froideur : un réflexe trop vif quand les siens sont menacés, une douceur auprès de Kénan et de Kara, une loyauté sans faille. Il attribue la mort de son père à l'arrogance de sa jeunesse, et cette culpabilité l'a muré sans jamais l'endurcir."
   },
   "paragraphes": [
-    "Karn a grandi à Élysia, monde en ruines où il combat déjà à 18 ans pour survivre. Quatre ans avant le début du récit, il a tué l’Impératrice Kallista, mettant fin au règne qu’elle avait bâti sur l’exploitation de l’Astralithe.",
-    "Le jour où commence le récit, en plein combat dans les ruines d’Élysia, il est arraché à son monde par une invocation accidentelle : Magnolia Bloodraven, étudiante de l’Académie d'Aléthia, le fait apparaître sans le vouloir. Désespéré, Karn tente de se suicider dans les Prémisses pour briser ce lien inconnu — sans succès, le lien étant indestructible. Il rencontre ensuite Solon Tirel, Conseiller d’Aléthia, devant qui il démontre son Anankrithe, une énergie cristalline noire et violette. Solon Tirel juge son retour impossible pour l’instant et entreprend d’étudier son origine.",
-    "Peu après survient l’incident du Parvis : en pleine crise, Karn menace Magnolia de son épée ; elle tente un sort de protection qu’il contourne grâce à sa vitesse surhumaine. Au moment de frapper, il voit dans ses yeux le reflet de sa sœur Kara, le soir de la mort de leur père — un souvenir qui le fait reculer. Il l’épargne, mais est placé en cellule de confinement sous surveillance.",
-    "Sous la tutelle de Solon Tirel, Karn étudie la magie de téléportation et la structure d’Eukosmia. Il découvre que les Prémisses peuvent stocker des objets ou des personnes pendant une courte durée, sans qu’il contrôle où elles sont ensuite renvoyées. Il propose un duel d’exhibition contre Damian, étudiant de Talos, avec Magnolia à ses côtés — l’occasion d’activer les Prémisses en conditions réelles pour la première fois, et d’en sortir vainqueur. Le confinement de Karn est levé ; Solon Tirel, impressionné mais méfiant, convoque en secret les six Conseillers.",
-    "Aujourd’hui, l’objectif de Karn reste de rentrer à Élysia pour protéger sa famille — un projet bloqué par son lien avec Magnolia, dont la rupture tuerait les deux consciences. Son accès aux Prémisses vient de sa mutation d’Astralin et du fait qu’il est le fils du premier Astralin, qui avait lui-même reçu ses pouvoirs du corps d’Astralithe de Yvain. Avec Magnolia, Solon Tirel et Draken, ils cherchent à ouvrir un portail depuis les Prémisses vers Élysia, sans savoir que l’influence d’Yvain sur cet espace pourrait les mener ailleurs."
+    "Fils aîné d'Azénor et de Klaus, Karn grandit à Élysia pendant la guerre entre humains et Astralins, qui a détruit un grand nombre de villes. À quatorze ans, sa famille croise par hasard Kallista et son groupe : un Astralin qui l'accompagne tue Klaus, qui protégeait Azénor. Karn, qui s'en tient pour responsable, s'élance sur Kallista par pure colère et utilise ses pouvoirs par instinct. Il accède ainsi par hasard aux Prémisses, ce qui perturbe Kallista : choquée par la mort de Klaus, dont elle voulait absorber l'âme pour la lui rendre, elle ne voulait pas blesser un Astralin, qu'elle considère comme de la famille. Les deux s'entretuent. Seul Karn est ressuscité, par Yvain depuis les Prémisses, qui renvoie son corps à Élysia. L'empire des Astralins se divise. Quelques années plus tard, alors qu'il combat un Astralin pour sauver sa famille, l'invocation accidentelle de Magnolia Bloodraven tire son corps et son âme d'Élysia. Seul être vivant à accéder aux Prémisses, il est aujourd'hui élève surveillé de l'Académie d'Aléthia."
   ],
   "liens": [
     "magnolia-bloodraven",
@@ -40,19 +39,22 @@
   ],
   "pouvoirs": [
     {
-      "nom": "Capacité de base",
-      "description": "Description à compléter par l'autre chat de lore",
-      "portee": "À définir",
-      "maitrise": 50,
-      "categorie": "utilisable-plusieurs-fois"
+      "nom": "Création et manipulation d'Anankrithe (javelots, armures, etc.)",
+      "description": "Ses créations bloquent la magie (une déflagration extrêmement forte peut les traverser).",
+      "controle": 80,
+      "limites": "sa fatigue physique et sa concentration ; créer des structures exige de la précision, qu'il perd quand il agit par instinct"
+    },
+    {
+      "nom": "Accès au domaine des Prémisses",
+      "description": "Capacité héritée de Klaus (issue des expériences sur le gisement d'Astralithe), que Karn a activée par hasard pendant le duel contre Kallista (seconde mutation). Vitesse, réflexes et résistance optimisés. Il est le seul à savoir y accéder (Kénan et Kara en sont capables sans le savoir), ne peut pas expliquer comment, et peut y emmener quelqu'un par contact physique direct. Sa famille croit à une dimension de poche qui lui est propre. [Libellé « seul à savoir y accéder » : PROPOSÉ]"
     }
   ],
   "stats": {
-    "force": 50,
-    "vitesse": 50,
-    "intelligence": 50,
-    "endurance": 50,
-    "puissance": 50,
-    "precision": 50
+    "force": 70,
+    "vitesse": 75,
+    "intelligence": 55,
+    "endurance": 85,
+    "puissance": 85,
+    "precision": 70
   }
 }

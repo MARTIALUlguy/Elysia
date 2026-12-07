@@ -1,20 +1,22 @@
 {
-  "slug": "solon-tirel",
   "categorie": "personnages",
-  "nom": "Solon Tirel",
-  "resume": "Conseiller et proviseur de l'Académie d'Aléthia, expert des frontières dimensionnelles — le premier à étudier Karn, et celui qui pourrait déjà en savoir plus qu'il ne le dit sur l'origine des Prémisses.",
   "affinite": "eukosmia",
+  "slug": "solon-tirel",
+  "nom": "Solon Tirel",
+  "resume": "Conseiller et proviseur de l'Académie d'Aléthia, expert des frontières dimensionnelles : le premier à étudier Karn, et celui qui pourrait déjà en savoir plus qu'il ne le dit sur l'origine des Prémisses.",
   "fiche": {
-    "Statut": "Conseiller de la province d'Aléthia, proviseur de l'Académie",
-    "Origine": "Eukosmia",
-    "Affiliation": "Grand Conseil, Académie d'Aléthia",
-    "Spécialité": "Théorie magique pure, étude des phénomènes dimensionnels et des frontières entre les mondes"
+    "Statut": "Conseiller d'Aléthia, proviseur de l'Académie d'Aléthia et plus jeune Conseiller de l'histoire de la province",
+    "Origine": "Aléthia",
+    "Affiliation": "Grand Conseil (siège : Kashimia), Académie d'Aléthia",
+    "Âge": "34 ans [PROPOSÉ]",
+    "Taille": "1,75 m [PROPOSÉ]",
+    "Apparence": "[à définir]",
+    "Spécialité": "théorie magique pure, étude des phénomènes magiques et de la mise en commun des sorts",
+    "Fun fact": "il boit le même thé du matin au soir en disant que le goût change agréablement et que le réchauffer avec sa magie enlève du goût [PROPOSÉ]",
+    "Personnalité": "Poursuit l'obsession d'une vie : comprendre la nature profonde de la Trame et, à travers elle, de l'existence. Il manœuvre les gens comme des pièces, toujours plusieurs coups d'avance, et sourit en sacrifiant un pion. Sa chaleur n'est pas un masque, mais elle n'est pas gratuite : chez lui, affection et intérêt peuvent se superposer."
   },
   "paragraphes": [
-    "Solon Tirel dirige l'Académie d'Aléthia et siège au Grand Conseil en tant que Conseiller de la province d'Aléthia, dédiée à la théorie magique pure et à l'étude des phénomènes dimensionnels.",
-    "C'est lui qui accueille Karn à son arrivée accidentelle à Aléthia : témoin de son Anankrithe, il juge son retour à Élysia impossible pour l'instant et entreprend de l'étudier pour comprendre son origine. Il soigne plus tard Karn d'un sort dérivé de la ligne directrice Cura, après le duel d'exhibition contre Damian.",
-    "Solon Tirel formule l'hypothèse que Karn serait une anomalie dimensionnelle liée à la vacance du trône d'Aelion, Maeve ayant été son Égide et Yvain, dont l'âme réside en Karn, lui ayant été lié. Il envisage de restaurer ce trône — en libérant Maeve ou en désignant un nouvel Égide — pour stabiliser les frontières entre les mondes, et convoque en secret les six Conseillers après le duel, jugeant que l'affaire dépasse le cadre d'un simple incident.",
-    "Impressionné mais méfiant, il veut garder le contrôle du processus tout en cachant certaines informations — peut-être jusque sur l'origine réelle des Prémisses. Une question reste ouverte dans le lore : Solon Tirel soupçonne-t-il déjà ce que sont vraiment les Prémisses, ou les découvre-t-il en même temps que tout le monde ?"
+    "Plus jeune Conseiller de l'histoire d'Aléthia, Solon Tirel dirige l'Académie et siège au Grand Conseil, à Kashimia, au nom de la province dédiée à la science et à la recherche globale. Expert des sorts, il est le premier à avoir étudié Karn après son invocation accidentelle. Il connaît l'existence des Prémisses et ne la révèle pas au reste du Conseil pour le moment. Grâce à son pouvoir, il sait aussi que Maeve est toujours en vie, ce qui explique l'absence d'Égide d'Aelion. Il rend service à tous, mais personne ne sait ce qu'il se passe dans sa tête."
   ],
   "liens": [
     "alethia",
@@ -24,23 +26,32 @@
     "aelion",
     "premisses",
     "magnolia-bloodraven",
-    "draken"
+    "draken",
+    "maeve"
   ],
   "pouvoirs": [
     {
-      "nom": "Capacité de base",
-      "description": "Description à compléter par l'autre chat de lore",
-      "portee": "À définir",
-      "maitrise": 50,
-      "categorie": "utilisable-plusieurs-fois"
+      "nom": "Magie basique et magie avancée",
+      "description": "Il maîtrise la magie usuelle comme les formes les plus poussées, dont la téléportation.",
+      "controle": 80
+    },
+    {
+      "nom": "Insufflation de conscience",
+      "description": "Via son Étoffe, Solon projette sa conscience dans le corps d'un être vivant. Une fois installé, il perçoit la mémoire de son hôte et accède à ses secrets, mais sans aucune prise sur le corps qu'il occupe : il assiste à la vie de son hôte comme un passager clandestin.",
+      "controle": 85,
+      "cout": "le sort utilise son Étoffe en continu",
+      "conditions": "la cible doit être proche de lui ; la victime n'en a pas conscience, sauf les Égides, dont le dieu s'en aperçoit",
+      "distance": "[à définir]",
+      "duree": "[à définir]",
+      "limites": "tant que sa conscience est absente, son propre corps fonctionne seul, animé par sa mémoire musculaire : il se déplace, réagit et répond par simples réflexes, sans conscience véritable de ce qu'il fait"
     }
   ],
   "stats": {
-    "force": 50,
-    "vitesse": 50,
-    "intelligence": 50,
-    "endurance": 50,
-    "puissance": 50,
-    "precision": 50
+    "force": 25,
+    "vitesse": 30,
+    "intelligence": 95,
+    "endurance": 30,
+    "puissance": 75,
+    "precision": 85
   }
 }

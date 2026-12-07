@@ -1,20 +1,23 @@
 {
-  "slug": "yvain",
   "categorie": "personnages",
+  "affinite": "elysia",
+  "slug": "yvain",
   "nom": "Yvain",
   "resume": "Mortel aimé de Maeve, exilé après leur transgression dans la dimension devenue Élysia, où il créa l'Astralithe en y infusant toute sa magie et son âme à la fin de sa vie.",
-  "affinite": "elysia",
   "fiche": {
-    "Statut": "Mortel, amant de Maeve, créateur de l'Astralithe",
-    "Origine": "Eukosmia",
-    "Exilé vers": "La dimension devenue Élysia",
-    "Héritage": "Son âme et sa magie infusent l'Astralithe, et par elle, Karn"
+    "Statut": "pseudo-Égide (mortel, décédé) ; époux de Maeve ; créateur de l'Astralithe ; son corps est devenu un gisement d'Astralithe sur Élysia à sa mort ; son âme demeure sans corps dans les Prémisses, d'où elle ne retourne pas à la Trame (non connectée aux Prémisses) [PROPOSÉ pour « pseudo-Égide » comme libellé]",
+    "Origine": "Amadrys",
+    "Affiliation": "culte d'Aelion",
+    "Exil": "Élysia",
+    "Âge": "décédé à environ 70 ans (35 ans au bannissement, comme Maeve)",
+    "Taille": "1,76 m [PROPOSÉ]",
+    "Apparence": "[à définir]",
+    "Spécialité": "[à définir]",
+    "Fun fact": "il gardait toujours une pierre plate dans sa poche et ne résistait jamais à une eau calme, le ricochet était son duel d'enfance favori avec Maeve [PROPOSÉ]",
+    "Personnalité": "Réfléchi plus qu'insouciant, il pèse chaque risque avant d'agir, mais une fois sa décision prise, il s'y tient avec une obstination douce et inflexible. Profondément attaché aux siens, il ne se ménage jamais pour défendre ce qui compte, et garde toute sa combativité face à l'adversité."
   },
   "paragraphes": [
-    "Yvain était un simple mortel lorsqu'il tomba amoureux de Maeve, alors Égide d'Aelion. Grâce à l'ancienne Égide de Vaereth, le couple trouva refuge dans un espace situé entre les dimensions, hors du regard des dieux — ce qui deviendra plus tard les Prémisses — où il put vivre sa relation avec Maeve jusqu'à ce qu'elle lui cède une partie de son pouvoir divin.",
-    "Cette transgression lui valut d'être exilé dans une dimension qui deviendra Élysia, tandis que Maeve était bannie dans le Voile. Yvain passa le restant de sa vie à essayer de retrouver Maeve et de changer de dimension, sans jamais y parvenir — même s'il conserva, semble-t-il, une certaine familiarité avec les Prémisses, l'espace qu'il avait appris à connaître intimement du temps de sa relation avec Maeve.",
-    "À la fin de sa vie, il créa l'Astralithe : il y infusa toute sa magie et son âme. L'Astralithe devint un minéral capable de restructurer les humains et de leur donner des pouvoirs. Des siècles plus tard, des scientifiques d'Élysia l'activèrent par des tests, déclenchant en cascade la naissance des Astralins, la chasse qui leur fut faite, puis l'avènement de l'Impératrice Kallista.",
-    "L'âme et la magie de Yvain se retrouvent aujourd'hui portées par Karn à travers l'Astralithe qui l'a transformé — un lien qui explique l'accès de Karn aux Prémisses, ainsi que le lien d'âme qui s'est formé entre lui et Magnolia."
+    "Mortel d'Amadrys, Yvain aime Maeve depuis l'enfance, bien avant qu'elle ne devienne Égide d'Aelion. Il conçoit avec elle l'accès aux Prémisses, où l'ancienne Égide de Vaereth célèbre leur union. Le mariage mélange leurs âmes et leurs Étoffes et fait de lui un pseudo-Égide hors de portée d'Aelion. Maeve est scellée dans le Voile, lui est exilé à Élysia, où il parcourt le monde pour trouver un moyen de retrouver Maeve et de la rejoindre, laissant un peu partout l'Astralithe, déclinaison de l'Anankrithe de Maeve qu'il a créée. À la fin de sa vie, il y infuse toute sa magie. Son corps meurt et devient un gros gisement d'Astralithe, son âme gagne les Prémisses, où elle demeure sans corps : la Trame n'étant pas connectée aux Prémisses, elle ne retourne pas à la Trame. Il ressuscite plus tard Karn, mort face à Kallista, et le renvoie à Élysia."
   ],
   "liens": [
     "maeve",
@@ -24,23 +27,31 @@
     "aelion",
     "egide-de-vaereth",
     "le-voile",
-    "elysia"
+    "elysia",
+    "amadrys",
+    "kallista"
   ],
   "pouvoirs": [
     {
-      "nom": "Capacité de base",
-      "description": "Description à compléter par l'autre chat de lore",
-      "portee": "À définir",
-      "maitrise": 50,
-      "categorie": "utilisable-plusieurs-fois"
+      "nom": "Magie basique",
+      "description": "[à définir]"
+    },
+    {
+      "nom": "Création et manipulation de la matière",
+      "description": "Issue du mélange de son Étoffe et de celle de Maeve par le mariage. Il en a infusé la totalité dans l'Astralithe à la fin de sa vie. Il a créé l'Astralithe, déclinaison de l'Anankrithe de Maeve.",
+      "controle": 50
+    },
+    {
+      "nom": "Accès limité aux Prémisses",
+      "description": "De son vivant, il pouvait s'y rendre et les contrôler un peu. Aucun accès à la magie dimensionnelle."
     }
   ],
   "stats": {
-    "force": 50,
-    "vitesse": 50,
-    "intelligence": 50,
+    "force": 40,
+    "vitesse": 45,
+    "intelligence": 80,
     "endurance": 50,
-    "puissance": 50,
-    "precision": 50
+    "puissance": 70,
+    "precision": 60
   }
 }

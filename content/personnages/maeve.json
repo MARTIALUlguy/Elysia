@@ -1,20 +1,22 @@
 {
-  "slug": "maeve",
   "categorie": "personnages",
-  "nom": "Maeve",
-  "resume": "Ancienne Égide d'Aelion, bannie dans le Voile depuis 221 ans pour avoir aimé un mortel — Yvain — et lui avoir cédé une part de son pouvoir divin.",
   "affinite": "entre-deux",
+  "slug": "maeve",
+  "nom": "Maeve",
+  "resume": "Ancienne Égide d'Aelion, scellée dans le Voile depuis 400 ans (temps d'Eukosmia) ; l'histoire collective la dit morte pendant la confrontation, ce qui est faux. [PROPOSÉ]",
   "fiche": {
-    "Statut": "Ancienne Égide d'Aelion, aujourd'hui prisonnière du Voile",
-    "Origine": "Eukosmia",
-    "Affiliation": "Aelion (autrefois)",
-    "Bannie depuis": "221 ans"
+    "Statut": "ancienne Égide d'Aelion, scellée dans le Voile depuis 400 ans (temps d'Eukosmia) ; l'histoire collective la dit morte pendant la confrontation, ce qui est faux",
+    "Origine": "Amadrys",
+    "Affiliation": "cercle des Égides (Aelion)",
+    "Âge": "435 ans (35 ans + 400 ans de Voile), apparence figée à 35 ans depuis son scellement",
+    "Taille": "1,68 m [PROPOSÉ]",
+    "Apparence": "femme d'environ 35 ans [reste à définir]",
+    "Spécialité": "[à définir]",
+    "Fun fact": "elle collectionne depuis l'enfance les pierres aux textures inédites [PROPOSÉ]",
+    "Personnalité": "Curieuse sans limite, elle explore tout ce qui l'attire et suit ses impulsions en veillant à ne jamais nuire à autrui. Durant son service d'Égide, elle masquait cette nature libre derrière la retenue ; la solitude du Voile a fait resurgir l'enfant qu'elle avait enterrée, sans retenue : lumineuse, imprévisible, inquiétante."
   },
   "paragraphes": [
-    "Maeve était l'Égide d'Aelion, le dieu de la matière — une mortelle choisie pour incarner une part de son pouvoir divin, sous la surveillance constante du Grand Conseil et des dieux eux-mêmes. Elle tomba amoureuse d'Yvain, un mortel, une relation à haut risque pour une Égide.",
-    "Grâce à l'aide de l'ancienne Égide de Vaereth, qui la connaissait et s'entendait bien avec elle, Maeve trouva accès à un espace situé entre les dimensions, hors du regard des dieux — ce qui deviendra plus tard les Prémisses. C'est là qu'elle put vivre sa relation avec Yvain assez longtemps pour que les choses aillent jusqu'à la transgression : elle lui donna une partie de son pouvoir divin, par amour.",
-    "Les conséquences furent immédiates et irréversibles. Maeve fut bannie dans le Voile, la dimension du chaos, tandis qu'Yvain était exilé dans une autre dimension, celle qui deviendra Élysia. Dans le Voile, hostile et semi-conscient, elle survit depuis 221 ans en canalisant un fragment de son pouvoir divin, luttant sans relâche contre une force qui tente de l'absorber.",
-    "Aujourd'hui, sa libération est au cœur des enjeux du récit : Karn, Magnolia et l'âme de Yvain qu'il porte cherchent un moyen d'ouvrir un portail interdimensionnel vers le Voile pour la délivrer et restaurer l'équilibre cosmique, en composant avec un trône d'Aelion resté vacant depuis son bannissement."
+    "Choisie à 12 ans pour devenir l'Égide d'Aelion, dieu de la matière, Maeve incarne une part de son pouvoir divin pendant 23 ans, sous la surveillance constante du Grand Conseil et des dieux. Aimée d'Yvain depuis l'enfance, elle crée avec un peu de son aide théorique l'Anankrithe, une matière qui bloque la magie et la magie divine, puis conçoit avec lui l'accès à un espace entre les dimensions, hors de ce monde : les Prémisses. L'ancienne Égide de Vaereth y célèbre leur union. Ce mariage mélange leurs âmes et leurs Étoffes et les soustrait au contrôle d'Aelion : c'est la transgression. Pour les affronter, Yvain et elle, les dieux prennent possession des Égides de Vaereth et d'Ithariel (cette dernière meurt de ses blessures) avec l'aide des Conseillers encore en vie. Maeve est scellée dans le Voile à 35 ans, Yvain est exilé à Élysia. Elle y lutte depuis 400 ans pour ne pas être corrompue et envoie une part de son pouvoir vers Eukosmia, où elle se loge dans l'Étoffe de Magnolia à sa naissance. Elle ignore ce qu'elle est devenue."
   ],
   "liens": [
     "aelion",
@@ -24,23 +26,31 @@
     "egide-de-vaereth",
     "systeme-des-egides",
     "karn",
-    "transgression-de-maeve"
+    "transgression-de-maeve",
+    "magnolia-bloodraven",
+    "sildae",
+    "amadrys",
+    "anankrithe",
+    "solon-tirel"
   ],
   "pouvoirs": [
     {
-      "nom": "Capacité de base",
-      "description": "Description à compléter par l'autre chat de lore",
-      "portee": "À définir",
-      "maitrise": 50,
-      "categorie": "utilisable-plusieurs-fois"
+      "nom": "Magie basique",
+      "description": "[à définir]"
+    },
+    {
+      "nom": "Création et manipulation de la matière (Anankrithe comprise)",
+      "description": "Pouvoir donné par Aelion mais aussi à elle, logé dans son Étoffe. Depuis le Voile, elle concentre une partie de son pouvoir pour l'envoyer vers Eukosmia. Elle a créé l'Anankrithe (avec un peu d'aide théorique d'Yvain), une matière qui bloque la magie et la magie divine.",
+      "controle": 95,
+      "limites": "son Étoffe est très vaste, mais ses sorts lui coûtent beaucoup"
     }
   ],
   "stats": {
-    "force": 50,
-    "vitesse": 50,
-    "intelligence": 50,
-    "endurance": 50,
-    "puissance": 50,
-    "precision": 50
+    "force": 55,
+    "vitesse": 60,
+    "intelligence": 75,
+    "endurance": 70,
+    "puissance": 90,
+    "precision": 75
   }
 }

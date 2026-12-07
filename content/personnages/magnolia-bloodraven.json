@@ -1,49 +1,56 @@
 {
-  "slug": "magnolia-bloodraven",
   "categorie": "personnages",
-  "nom": "Magnolia Bloodraven",
-  "resume": "Étudiante de l'Académie d'Aléthia surnommée « la Chimère » : son Étoffe porte cousu en elle un fragment du mana de Maeve, une impureté rare qui rend sa magie aussi puissante qu'incontrôlable.",
   "affinite": "eukosmia",
+  "slug": "magnolia-bloodraven",
+  "nom": "Magnolia Bloodraven",
+  "resume": "Étudiante de l'Académie d'Aléthia : un fragment du pouvoir de Maeve, logé dans son Étoffe à sa naissance, rend sa magie immense mais incontrôlable. [PROPOSÉ]",
   "fiche": {
-    "Statut": "Étudiante à l'Académie d'Aléthia, surnommée « la Chimère »",
-    "Origine": "Eukosmia",
-    "Affiliation": "Académie d'Aléthia, province d'Aléthia",
-    "Pouvoir": "Magie dérivée de l'Étoffe — fiole marquée par une lisière étrangère",
-    "Lien singulier": "Lien d'âme bidirectionnel avec Karn"
+    "Statut": "étudiante à l'Académie d'Aléthia (plus de surnom)",
+    "Origine": "Aléthia",
+    "Affiliation": "famille aristocratique Bloodraven et Académie d'Aléthia",
+    "Âge": "17 ans [PROPOSÉ, cohérent avec le wiki]",
+    "Taille": "1,63 m [PROPOSÉ]",
+    "Apparence": "jeune fille aux yeux et cheveux d'ambre",
+    "Spécialité": "[à définir]",
+    "Fun fact": "elle raconte ses journées à Caleus, son chat, et lui parle de tout [PROPOSÉ]",
+    "Lien singulier": "lien entre son âme et le corps de Karn",
+    "Personnalité": "Fière et droite, d'une noblesse naturelle sans morgue : une carapace entretenue avec soin. Dessous, une faille : elle sent en elle un potentiel immense qu'elle n'arrive pas à utiliser, et chaque échec de maîtrise lui souffle qu'elle n'en sera jamais digne. Elle étudie pour prouver sa valeur plus que par soif de savoir."
   },
   "paragraphes": [
-    "Magnolia porte, cousu dans sa propre Étoffe, un fragment du mana de Maeve — une lisière qui n'est pas la sienne. C'est cette impureté rare, visible dans la texture de son Étoffe, qui lui vaut son surnom de « Chimère » parmi les étudiants d'Aléthia.",
-    "Lors de l'invocation accidentelle de Karn, ce fragment étranger, toujours lié à Maeve, chercha à retrouver l'âme de Yvain que Karn porte via l'Astralithe. Il en résulta un lien d'âme bidirectionnel entre les deux, fondé sur le lien originel entre Maeve et Yvain : Magnolia perçoit désormais une résonance avec Karn, tandis que lui perçoit son rythme cardiaque et ses émotions.",
-    "Sur le plan magique, Magnolia excelle en théorie mais échoue en pratique : sa fiole, fragilisée par la lisière étrangère, déborde de façon incontrôlable dès qu'elle tente une dérivation trop ambitieuse, provoquant ses déflagrations de mana violacé. Le lien avec Karn lui offre un premier progrès inattendu : synchroniser son Étoffe sur ses pulsations lui procure 2 à 3 secondes de précision accrue.",
-    "Lors du duel d'exhibition contre Damian, transportée dans les Prémisses par Karn, elle libère une déflagration de mana violacé d'une puissance supérieure aux standards académiques, stabilisée par cette synchronisation — un record de puissance pour une déflagration étudiante. Blessée, elle est hospitalisée pour des brûlures internes, mais reste fière de sa performance."
+    "Héritière de la famille de mages Bloodraven, étudiante de l'Académie d'Aléthia, aux yeux et cheveux d'ambre. À sa naissance, une part du pouvoir de Maeve, envoyée depuis le Voile, s'est logée dans son Étoffe et a modifié son âme : une impureté unique qui rend sa magie immense et incontrôlable. Elle tente un sort de lien (contrat) avec son chat Caleus, pour se rapprocher de lui ou l'utiliser comme catalyseur de ses pouvoirs. Le sort échoue avec Caleus et tire à la place Karn d'Élysia, corps et âme. Le lien qui les unit est le résidu du lien divin de Maeve et d'Yvain."
   ],
   "liens": [
     "karn",
-    "etoffe",
-    "fiole",
     "maeve",
-    "coupe",
-    "academie-dalethia",
     "solon-tirel",
-    "damian",
-    "premisses",
-    "entretissage"
+    "academie-dalethia",
+    "alethia",
+    "etoffe",
+    "anankrithe",
+    "le-voile"
   ],
   "pouvoirs": [
     {
-      "nom": "Capacité de base",
-      "description": "Description à compléter par l'autre chat de lore",
-      "portee": "À définir",
-      "maitrise": 50,
-      "categorie": "utilisable-plusieurs-fois"
+      "nom": "Magie basique",
+      "description": "[à définir]",
+      "controle": 10
+    },
+    {
+      "nom": "Étoffe marquée par une lisière étrangère",
+      "description": "Un fragment du pouvoir de Maeve, entré dans son Étoffe à sa naissance, a modifié son âme. Impureté unique, source d'une magie immense mais incontrôlable.",
+      "controle": 1
+    },
+    {
+      "nom": "Évolution prévue (à ne pas dévoiler dans la version lecteur)",
+      "description": "Au début du récit, elle ne peut pas utiliser l'Anankrithe. Après la stabilisation liée à son évolution, elle pourra matérialiser de l'Anankrithe à volonté, même à distance."
     }
   ],
   "stats": {
-    "force": 50,
-    "vitesse": 50,
-    "intelligence": 50,
-    "endurance": 50,
-    "puissance": 50,
-    "precision": 50
+    "force": 25,
+    "vitesse": 35,
+    "intelligence": 67,
+    "endurance": 35,
+    "puissance": 90,
+    "precision": 15
   }
 }
