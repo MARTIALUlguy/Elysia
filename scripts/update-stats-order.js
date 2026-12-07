@@ -33,7 +33,7 @@ function updateStatsOrder(filePath) {
     intelligence: entry.stats.precision || entry.stats.intelligence || 5, // Remplacer precision par intelligence
     endurance: entry.stats.endurance || 5,
     puissance: entry.stats.volonte || entry.stats.puissance || 5, // Remplacer volonte par puissance
-    controle: entry.stats.controle || 5,
+    precision: entry.stats.precision || 5,
   };
   
   // Vérifier si on a fait des changements
@@ -43,7 +43,7 @@ function updateStatsOrder(filePath) {
     newStats.force !== entry.stats.force ||
     newStats.vitesse !== entry.stats.vitesse ||
     newStats.endurance !== entry.stats.endurance ||
-    newStats.controle !== entry.stats.controle;
+    newStats.precision !== entry.stats.precision;
   
   if (statsChanged) {
     entry.stats = newStats;

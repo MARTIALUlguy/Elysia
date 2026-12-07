@@ -15,7 +15,7 @@ export interface Stats {
   intelligence: number;
   endurance: number;
   puissance: number;
-  controle: number;
+  precision: number;
 }
 
 /** Pouvoir d'un personnage */
@@ -24,6 +24,11 @@ export interface Pouvoir {
   description: string;
   limites?: string;
   cout?: string;
+  /** Chaque pouvoir a sa propre stat de contrôle (la stat générale s'appelle « précision »). */
+  controle?: number;
+  duree?: string;
+  conditions?: string;
+  distance?: string;
 }
 
 export interface Entry {

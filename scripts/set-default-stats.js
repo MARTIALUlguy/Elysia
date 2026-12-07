@@ -17,7 +17,7 @@ const DEFAULT_STATS = {
   intelligence: 5,
   endurance: 5,
   puissance: 5,
-  controle: 5,
+  precision: 5,
 };
 
 function setDefaultStats(filePath) {

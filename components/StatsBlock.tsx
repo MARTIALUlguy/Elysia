@@ -20,11 +20,11 @@ const STAT_LABELS: Record<keyof Stats, string> = {
   intelligence: "Intelligence",
   endurance: "Endurance",
   puissance: "Puissance",
-  controle: "Contrôle",
+  precision: "Précision",
 };
 
 // Ordre d'affichage des donuts
-const STAT_ORDER: (keyof Stats)[] = ["force", "vitesse", "intelligence", "endurance", "puissance", "controle"];
+const STAT_ORDER: (keyof Stats)[] = ["force", "vitesse", "intelligence", "endurance", "puissance", "precision"];
 
 export default function StatsBlock({ stats }: StatsBlockProps) {
   if (!stats) {
