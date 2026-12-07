@@ -11,6 +11,12 @@ const nextConfig = {
       { source: "/lieux/hydros", destination: "/lieux/hansemar", permanent: true },
       { source: "/lieux/gaya", destination: "/lieux/emblaronne", permanent: true },
       { source: "/lieux/orynx", destination: "/lieux/nishiki", permanent: true },
+      // Migration 2026-12 : anciens slugs des personnages et de la chronologie
+      { source: "/personnages/kaelen", destination: "/personnages/karn", permanent: true },
+      { source: "/personnages/laura", destination: "/personnages/kara", permanent: true },
+      { source: "/personnages/pere-de-kaelen", destination: "/personnages/klaus", permanent: true },
+      { source: "/personnages/valerius", destination: "/personnages/solon-tirel", permanent: true },
+      { source: "/chronologie/invocation-de-kaelen", destination: "/chronologie/invocation-de-karn", permanent: true },
     ];
   },
 };

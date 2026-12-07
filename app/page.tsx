@@ -4,7 +4,7 @@ import { getEntriesByCategorie, findEntryBySlug } from "@/lib/content";
 import { CATEGORY_ICONS } from "@/components/icons";
 
 const SPOTLIGHT = [
-  "kaelen",
+  "karn",
   "magnolia-bloodraven",
   "premisses",
   "astralithe",
@@ -51,7 +51,7 @@ export default function HomePage() {
             Double-réfraction
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-ink-muted">
-            De la fracturation de la Trame jusqu&rsquo;au lien qui unit Kaelen et
+            De la fracturation de la Trame jusqu&rsquo;au lien qui unit Karn et
             Magnolia, chaque personnage, chaque lieu et chaque terme du système de
             pouvoir a sa fiche — reliées entre elles comme les deux mondes qu&rsquo;elles
             racontent.

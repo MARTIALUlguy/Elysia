@@ -2,7 +2,7 @@
   "slug": "draken",
   "categorie": "personnages",
   "nom": "Draken",
-  "resume": "Maître d'armes de l'Académie d'Aléthia, l'un des rares à traiter Kaelen avec respect dès son arrivée.",
+  "resume": "Maître d'armes de l'Académie d'Aléthia, l'un des rares à traiter Karn avec respect dès son arrivée.",
   "affinite": "eukosmia",
   "fiche": {
     "Statut": "Maître d'armes",
@@ -10,13 +10,13 @@
     "Affiliation": "Académie d'Aléthia"
   },
   "paragraphes": [
-    "Draken est le maître d'armes de l'Académie d'Aléthia. Il fait partie des personnages clés associés à l'Académie aux côtés de Valerius et Magnolia, et se montre respectueux envers Kaelen malgré la méfiance générale qui entoure son arrivée."
+    "Draken est le maître d'armes de l'Académie d'Aléthia. Il fait partie des personnages clés associés à l'Académie aux côtés de Solon Tirel et Magnolia, et se montre respectueux envers Karn malgré la méfiance générale qui entoure son arrivée."
   ],
   "notesManquantes": "Les documents sources ne détaillent pas davantage son rôle, sa spécialité de combat ou son passé au-delà de cette mention.",
   "liens": [
     "academie-dalethia",
-    "kaelen",
-    "valerius"
+    "karn",
+    "solon-tirel"
   ],
   "pouvoirs": [
     {

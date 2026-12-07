@@ -1,0 +1,58 @@
+{
+  "slug": "karn",
+  "categorie": "personnages",
+  "nom": "Karn",
+  "resume": "Astralin de 18 ans venu des ruines d’Élysia, invoqué accidentellement à Aléthia par Magnolia Bloodraven. Il est le seul à pouvoir accéder aux Prémisses.",
+  "affinite": "elysia",
+  "fiche": {
+    "Âge": "18 ans",
+    "Statut": "Astralin",
+    "Origine": "Élysia",
+    "Pouvoir": "Matière Stellaire, issue de l'Astralithe",
+    "Affiliation": "Aucune formelle — combattant des ruines d'Élysia, aujourd'hui élève surveillé de l'Académie d'Aléthia",
+    "Lien singulier": "Lien d'âme bidirectionnel avec Magnolia Bloodraven",
+    "Accès unique": "Seul capable d'accéder aux Prémisses et d'y emmener quelqu'un d'autre par contact physique direct"
+  },
+  "paragraphes": [
+    "Karn a grandi à Élysia, monde en ruines où il combat déjà à 18 ans pour survivre. Quatre ans avant le début du récit, il a tué l’Impératrice Kallista, mettant fin au règne qu’elle avait bâti sur l’exploitation de l’Astralithe.",
+    "Le jour où commence le récit, en plein combat dans les ruines d’Élysia, il est arraché à son monde par une invocation accidentelle : Magnolia Bloodraven, étudiante de l’Académie d'Aléthia, le fait apparaître sans le vouloir. Désespéré, Karn tente de se suicider dans les Prémisses pour briser ce lien inconnu — sans succès, le lien étant indestructible. Il rencontre ensuite Solon Tirel, Archimage d’Aléthia, devant qui il démontre sa Matière Stellaire, une énergie cristalline noire et violette. Solon Tirel juge son retour impossible pour l’instant et entreprend d’étudier son origine.",
+    "Peu après survient l’incident du Parvis : en pleine crise, Karn menace Magnolia de son épée ; elle tente un sort de protection qu’il contourne grâce à sa vitesse surhumaine. Au moment de frapper, il voit dans ses yeux le reflet de sa sœur Kara, le soir de la mort de leur père — un souvenir qui le fait reculer. Il l’épargne, mais est placé en cellule de confinement sous surveillance.",
+    "Sous la tutelle de Solon Tirel, Karn étudie la magie de téléportation et la structure d’Eukosmia. Il découvre que les Prémisses peuvent stocker des objets ou des personnes pendant une courte durée, sans qu’il contrôle où elles sont ensuite renvoyées. Il propose un duel d’exhibition contre Damian, étudiant de Sideria, avec Magnolia à ses côtés — l’occasion d’activer les Prémisses en conditions réelles pour la première fois, et d’en sortir vainqueur. Le confinement de Karn est levé ; Solon Tirel, impressionné mais méfiant, convoque en secret les sept Archimages.",
+    "Aujourd’hui, l’objectif de Karn reste de rentrer à Élysia pour protéger sa famille — un projet bloqué par son lien avec Magnolia, dont la rupture tuerait les deux consciences. Son accès aux Prémisses vient de sa mutation d’Astralin et du fait qu’il est le fils du premier Astralin, qui avait lui-même reçu ses pouvoirs du corps d’Astralithe de Yvain. Avec Magnolia, Solon Tirel et Draken, ils cherchent à ouvrir un portail depuis les Prémisses vers Élysia, sans savoir que l’influence d’Yvain sur cet espace pourrait les mener ailleurs."
+  ],
+  "liens": [
+    "magnolia-bloodraven",
+    "elysia",
+    "astralithe",
+    "matiere-stellaire",
+    "premisses",
+    "solon-tirel",
+    "kallista",
+    "damian",
+    "kara",
+    "klaus",
+    "yvain",
+    "maeve",
+    "aelion",
+    "academie-dalethia",
+    "entretissage",
+    "astralins"
+  ],
+  "pouvoirs": [
+    {
+      "nom": "Capacité de base",
+      "description": "Description à compléter par l'autre chat de lore",
+      "portee": "À définir",
+      "maitrise": 50,
+      "categorie": "utilisable-plusieurs-fois"
+    }
+  ],
+  "stats": {
+    "force": 50,
+    "vitesse": 50,
+    "intelligence": 50,
+    "endurance": 50,
+    "puissance": 50,
+    "controle": 50
+  }
+}

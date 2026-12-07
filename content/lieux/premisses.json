@@ -7,14 +7,14 @@
   "fiche": {
     "Type": "Espace interdimensionnel",
     "Origine": "Créé par Maeve avec ses pouvoirs d’Égide d’Aelion et les conseils d’Yvain",
-    "Accès": "Kaelen seul, par contact physique direct"
+    "Accès": "Karn seul, par contact physique direct"
   },
   "paragraphes": [
     "Les Prémisses ne font partie d’aucune dimension connue. Cet espace a été façonné par Maeve, alors Égide d’Aelion, en utilisant ses pouvoirs et les conseils d’Yvain.",
     "On y trouve une pleine lune basse et brillante, un sol parfaitement lisse qui semble s’étendre sans fin, le tout baigné dans la matière stellaire créée par Maeve.",
     "C’est là que l’ancienne Égide de Vaereth a uni Yvain et Maeve. Ce mariage a eu une conséquence immédiate : il a divisé le lien qu’Aelion entretenait avec eux deux.",
-    "À la mort de son corps sur Élysia, Yvain a transféré son âme dans les Prémisses. Grâce à la puissance de son Étoffe et à son isolement du fragment de Trame local, il y a conservé sa conscience et y a développé de nouveaux pouvoirs. Plus tard, Kaelen et Kallista y ont fait leur apparition. À l’issue de leur affrontement, l’âme de Kallista y est restée, bien que seul Yvain en ait connaissance.",
-    "Aujourd’hui, seul Kaelen peut accéder aux Prémisses et en ressortir, par simple contact physique. Il ignore cependant l’histoire de ce lieu.",
+    "À la mort de son corps sur Élysia, Yvain a transféré son âme dans les Prémisses. Grâce à la puissance de son Étoffe et à son isolement du fragment de Trame local, il y a conservé sa conscience et y a développé de nouveaux pouvoirs. Plus tard, Karn et Kallista y ont fait leur apparition. À l’issue de leur affrontement, l’âme de Kallista y est restée, bien que seul Yvain en ait connaissance.",
+    "Aujourd’hui, seul Karn peut accéder aux Prémisses et en ressortir, par simple contact physique. Il ignore cependant l’histoire de ce lieu.",
     "Les Prémisses possèdent une propriété unique : tout Astralin qui y pénètre subit une deuxième mutation. Cette mutation se manifeste différemment selon les individus, mais elle disparaît dès que l’Astralin quitte les Prémisses."
   ],
   "liens": [
@@ -22,7 +22,7 @@
     "yvain",
     "egide-de-vaereth",
     "vaereth",
-    "kaelen",
+    "karn",
     "kallista",
     "aelion",
     "astralins",

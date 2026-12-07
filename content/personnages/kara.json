@@ -1,0 +1,38 @@
+{
+  "slug": "kara",
+  "categorie": "personnages",
+  "nom": "Kara",
+  "resume": "La sœur de Karn, restée à Élysia — dont le souvenir, un soir de deuil, surgit dans le regard de Magnolia au moment décisif de l'incident du Parvis.",
+  "affinite": "elysia",
+  "fiche": {
+    "Statut": "Sœur de Karn",
+    "Origine": "Élysia"
+  },
+  "paragraphes": [
+    "Kara est la sœur de Karn. Elle n'apparaît dans les documents sources qu'à travers un souvenir : lors de l'incident du Parvis, alors que Karn s'apprête à frapper Magnolia en pleine crise, il voit dans les yeux de celle-ci le reflet de Kara, le soir de la mort de leur père — un instant qui le fait reculer et l'épargner.",
+    "C'est ce souvenir précis, et lui seul, que les documents sources rattachent à Kara ; sa vie à Élysia, sa relation avec Karn et son sort pendant l'absence de son frère restent des questions ouvertes."
+  ],
+  "notesManquantes": "Les documents sources ne donnent aucun autre détail sur Kara que cette mention lors de l'incident du Parvis.",
+  "liens": [
+    "karn",
+    "klaus",
+    "magnolia-bloodraven"
+  ],
+  "pouvoirs": [
+    {
+      "nom": "Capacité de base",
+      "description": "Description à compléter par l'autre chat de lore",
+      "portee": "À définir",
+      "maitrise": 50,
+      "categorie": "utilisable-plusieurs-fois"
+    }
+  ],
+  "stats": {
+    "force": 50,
+    "vitesse": 50,
+    "intelligence": 50,
+    "endurance": 50,
+    "puissance": 50,
+    "controle": 50
+  }
+}

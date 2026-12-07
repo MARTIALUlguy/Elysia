@@ -9,22 +9,22 @@
     "Origine": "Eukosmia",
     "Affiliation": "Académie d'Aléthia, province d'Aléthia",
     "Pouvoir": "Magie dérivée de l'Étoffe — fiole marquée par une lisière étrangère",
-    "Lien singulier": "Lien d'âme bidirectionnel avec Kaelen"
+    "Lien singulier": "Lien d'âme bidirectionnel avec Karn"
   },
   "paragraphes": [
     "Magnolia porte, cousu dans sa propre Étoffe, un fragment du mana de Maeve — une lisière qui n'est pas la sienne. C'est cette impureté rare, visible dans la texture de son Étoffe, qui lui vaut son surnom de « Chimère » parmi les étudiants d'Aléthia.",
-    "Lors de l'invocation accidentelle de Kaelen, ce fragment étranger, toujours lié à Maeve, chercha à retrouver l'âme de Yvain que Kaelen porte via l'Astralithe. Il en résulta un lien d'âme bidirectionnel entre les deux, fondé sur le lien originel entre Maeve et Yvain : Magnolia perçoit désormais une résonance avec Kaelen, tandis que lui perçoit son rythme cardiaque et ses émotions.",
-    "Sur le plan magique, Magnolia excelle en théorie mais échoue en pratique : sa fiole, fragilisée par la lisière étrangère, déborde de façon incontrôlable dès qu'elle tente une dérivation trop ambitieuse, provoquant ses déflagrations de mana violacé. Le lien avec Kaelen lui offre un premier progrès inattendu : synchroniser son Étoffe sur ses pulsations lui procure 2 à 3 secondes de précision accrue.",
-    "Lors du duel d'exhibition contre Damian, transportée dans les Prémisses par Kaelen, elle libère une déflagration de mana violacé d'une puissance supérieure aux standards académiques, stabilisée par cette synchronisation — un record de puissance pour une déflagration étudiante. Blessée, elle est hospitalisée pour des brûlures internes, mais reste fière de sa performance."
+    "Lors de l'invocation accidentelle de Karn, ce fragment étranger, toujours lié à Maeve, chercha à retrouver l'âme de Yvain que Karn porte via l'Astralithe. Il en résulta un lien d'âme bidirectionnel entre les deux, fondé sur le lien originel entre Maeve et Yvain : Magnolia perçoit désormais une résonance avec Karn, tandis que lui perçoit son rythme cardiaque et ses émotions.",
+    "Sur le plan magique, Magnolia excelle en théorie mais échoue en pratique : sa fiole, fragilisée par la lisière étrangère, déborde de façon incontrôlable dès qu'elle tente une dérivation trop ambitieuse, provoquant ses déflagrations de mana violacé. Le lien avec Karn lui offre un premier progrès inattendu : synchroniser son Étoffe sur ses pulsations lui procure 2 à 3 secondes de précision accrue.",
+    "Lors du duel d'exhibition contre Damian, transportée dans les Prémisses par Karn, elle libère une déflagration de mana violacé d'une puissance supérieure aux standards académiques, stabilisée par cette synchronisation — un record de puissance pour une déflagration étudiante. Blessée, elle est hospitalisée pour des brûlures internes, mais reste fière de sa performance."
   ],
   "liens": [
-    "kaelen",
+    "karn",
     "etoffe",
     "fiole",
     "maeve",
     "coupe",
     "academie-dalethia",
-    "valerius",
+    "solon-tirel",
     "damian",
     "premisses",
     "entretissage"

@@ -2,23 +2,23 @@
   "slug": "kallista",
   "categorie": "personnages",
   "nom": "Kallista",
-  "resume": "Impératrice autoproclamée d'Élysia, elle exploita l'Astralithe pour dominer un monde en ruines — jusqu'à sa chute, tuée par Kaelen quatre ans avant le début du récit.",
+  "resume": "Impératrice autoproclamée d'Élysia, elle exploita l'Astralithe pour dominer un monde en ruines — jusqu'à sa chute, tuée par Karn quatre ans avant le début du récit.",
   "affinite": "elysia",
   "fiche": {
     "Statut": "Ancienne Impératrice d'Élysia (déchue)",
     "Origine": "Élysia",
     "Pouvoir": "Domination fondée sur l'exploitation de l'Astralithe",
-    "Fin": "Tuée par Kaelen, quatre ans avant le début du récit"
+    "Fin": "Tuée par Karn, quatre ans avant le début du récit"
   },
   "paragraphes": [
     "Après l'activation de l'Astralithe par des scientifiques d'Élysia et la cascade d'événements qui s'ensuivit — naissance des Astralins, chasse aux Astralins considérés comme une menace — Kallista s'imposa comme Impératrice en exploitant l'Astralithe pour dominer Élysia.",
-    "Son règne prit fin quatre ans avant le début du récit, lorsqu'elle fut tuée par Kaelen. Les documents sources ne précisent pas les circonstances exactes de cet affrontement ni la nature de son pouvoir au-delà de son lien à l'Astralithe.",
+    "Son règne prit fin quatre ans avant le début du récit, lorsqu'elle fut tuée par Karn. Les documents sources ne précisent pas les circonstances exactes de cet affrontement ni la nature de son pouvoir au-delà de son lien à l'Astralithe.",
     "Depuis sa chute, Élysia n'a plus de gouvernement central : le monde est retombé dans l'anarchie des groupes armés, des factions d'Astralins et des solitaires."
   ],
   "liens": [
     "astralithe",
     "elysia",
-    "kaelen",
+    "karn",
     "regne-de-kallista",
     "chute-de-kallista",
     "astralins"

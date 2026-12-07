@@ -1,0 +1,37 @@
+{
+  "slug": "klaus",
+  "categorie": "personnages",
+  "nom": "Klaus",
+  "resume": "Une figure absente, connue seulement par sa mort — un soir dont le souvenir ressurgit chez Karn au moment le plus critique de l'incident du Parvis.",
+  "affinite": "elysia",
+  "fiche": {
+    "Statut": "Défunt, père de Karn et de Kara",
+    "Origine": "Élysia"
+  },
+  "paragraphes": [
+    "Klaus n'est jamais nommé ni décrit directement dans les documents sources : il n'existe, dans le récit, qu'à travers sa mort, un soir que Karn et Kara ont vécu ensemble.",
+    "Ce souvenir resurgit lors de l'incident du Parvis, lorsque Karn, sur le point de frapper Magnolia, voit dans son regard le reflet de Kara ce soir-là — un instant qui le pousse à épargner Magnolia plutôt qu'à la tuer."
+  ],
+  "notesManquantes": "Les documents sources ne précisent ni les circonstances de sa mort, ni son identité au-delà de son lien à Karn et Kara.",
+  "liens": [
+    "karn",
+    "kara"
+  ],
+  "pouvoirs": [
+    {
+      "nom": "Capacité de base",
+      "description": "Description à compléter par l'autre chat de lore",
+      "portee": "À définir",
+      "maitrise": 50,
+      "categorie": "utilisable-plusieurs-fois"
+    }
+  ],
+  "stats": {
+    "force": 50,
+    "vitesse": 50,
+    "intelligence": 50,
+    "endurance": 50,
+    "puissance": 50,
+    "controle": 50
+  }
+}

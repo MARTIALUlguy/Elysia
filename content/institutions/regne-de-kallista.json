@@ -7,17 +7,17 @@
   "fiche": {
     "Nature": "Régime impérial fondé sur l'exploitation de l'Astralithe",
     "Dirigeante": "L'Impératrice Kallista",
-    "Fin": "Kallista tuée par Kaelen, quatre ans avant le début du récit"
+    "Fin": "Kallista tuée par Karn, quatre ans avant le début du récit"
   },
   "paragraphes": [
     "Après l'activation de l'Astralithe par des scientifiques d'Élysia et la cascade d'événements qui s'ensuivit — naissance des Astralins, chasse aux Astralins considérés comme une menace — Kallista s'imposa comme Impératrice en exploitant l'Astralithe pour dominer Élysia, instaurant le seul pouvoir centralisé que le monde ait connu depuis sa chute.",
-    "Ce régime prit fin quatre ans avant le début du récit, lorsque Kaelen tua Kallista. Depuis, Élysia est retombée dans l'anarchie des factions et des groupes armés, sans qu'aucun pouvoir centralisé n'ait émergé pour lui succéder."
+    "Ce régime prit fin quatre ans avant le début du récit, lorsque Karn tua Kallista. Depuis, Élysia est retombée dans l'anarchie des factions et des groupes armés, sans qu'aucun pouvoir centralisé n'ait émergé pour lui succéder."
   ],
   "liens": [
     "kallista",
     "astralithe",
     "elysia",
-    "kaelen",
+    "karn",
     "factions-delysia"
   ]
 }

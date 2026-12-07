@@ -1,8 +1,8 @@
 {
   "slug": "valerius-sylvar",
-  "nom": "Valerius Sylvar",
+  "nom": "Solon Tirel",
   "categorie": "personnages",
-  "resume": "Mage d'Eukosmia, mentor de Kaelen, capable de contrôler les animaux.",
+  "resume": "Mage d'Eukosmia, mentor de Karn, capable de contrôler les animaux.",
   "affinite": "eukosmia",
   "fiche": {
     "Espèce": "eukosmt",
@@ -10,14 +10,14 @@
     "Localisation": "Eukosmia",
     "Pouvoirs": "Contrôle des animaux (vision à travers leurs yeux, contrôle partiel)",
     "Faiblesses": "Dépendance aux animaux, épuisement mental (1h max en continu)",
-    "Rôle": "Mentor de Kaelen, enseignant à l'Académie d'Aléthia"
+    "Rôle": "Mentor de Karn, enseignant à l'Académie d'Aléthia"
   },
   "paragraphes": [
-    "Valerius Sylvar est un mage respecté d'Eukosmia, mentor de Kaelen.",
+    "Solon Tirel est un mage respecté d'Eukosmia, mentor de Karn.",
     "Il peut lier son esprit à un animal pour voir à travers ses yeux ou le contrôler partiellement, mais ce pouvoir est limité à un animal à la fois. Son chat est en réalité l'esprit de Magnolia, mais il l'ignore encore."
   ],
   "liens": [
-    "kaelen",
+    "karn",
     "magnolia-bloodraven"
   ],
   "pouvoirs": [

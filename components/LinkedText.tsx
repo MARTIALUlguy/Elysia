@@ -16,7 +16,7 @@ function isWordChar(char: string): boolean {
 
 /**
  * Composant qui remplace les noms de fiches dans un texte par des liens cliquables.
- * Exemple: "Kaelen rencontre Maeve" → "Kaelen rencontre <Link>Maeve</Link>"
+ * Exemple: "Karn rencontre Maeve" → "Karn rencontre <Link>Maeve</Link>"
  */
 export default function LinkedText({ text }: { text: string }) {
   // Build the map on the server (since it uses fs.readFileSync)

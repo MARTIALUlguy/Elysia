@@ -2,7 +2,7 @@
   "slug": "chute-de-kallista",
   "categorie": "chronologie",
   "nom": "La Chute de Kallista",
-  "resume": "Libérée en −16, Kallista rassemble les Astralins et mène leur royaume dans une guerre contre les humains, avant de mourir face à Kaelen en −4.",
+  "resume": "Libérée en −16, Kallista rassemble les Astralins et mène leur royaume dans une guerre contre les humains, avant de mourir face à Karn en −4.",
   "affinite": "elysia",
   "epoque": "Ère du Chaos",
   "ordre": 5,
@@ -14,17 +14,17 @@
   },
   "paragraphes": [
     "En −16, Kallista, une Astralin, fut libérée d’une prison que les humains avaient transformée en laboratoire. Elle prit la tête d’un groupe d’Astralins qui grandit jusqu’à former un royaume. Les Astralins et les humains entrèrent ensuite en guerre.",
-    "Le conflit dura près de dix ans. En −4, Kallista mourut au combat contre Kaelen. La guerre prit fin avec elle.",
+    "Le conflit dura près de dix ans. En −4, Kallista mourut au combat contre Karn. La guerre prit fin avec elle.",
     "Depuis, les Astralins n’ont plus de nation unifiée et les humains ont repris le dessus sur Élysia. Aucun humain n’ose toutefois approcher de l’ancienne capitale des Astralins, où Kallista est enterrée, par peur de raviver le conflit."
   ],
   "liens": [
     "creation-de-lastralithe",
     "kallista",
-    "kaelen",
+    "karn",
     "elysia",
     "astralins",
     "regne-de-kallista",
     "factions-delysia",
-    "invocation-de-kaelen"
+    "invocation-de-karn"
   ]
 }
