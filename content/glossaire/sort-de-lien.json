@@ -1,0 +1,22 @@
+{
+  "slug": "sort-de-lien",
+  "categorie": "glossaire",
+  "nom": "Le Sort de lien",
+  "resume": "Le sort qui repose sur le pouvoir de Vaereth et lie deux êtres : mariage ou contrat. [PROPOSÉ]",
+  "affinite": "eukosmia",
+  "fiche": {
+    "Source": "Le pouvoir de Vaereth [PROPOSÉ]",
+    "Formes": "Mariage ou contrat [PROPOSÉ]"
+  },
+  "paragraphes": [
+    "Le sort de lien repose sur le pouvoir de Vaereth : il lie deux êtres, dans le cadre d'un mariage ou d'un contrat. [PROPOSÉ]",
+    "Le dragon de Damian (une extension de sa volonté) et le sort de Solon Tirel (un parasitage) ne sont pas des liens. [PROPOSÉ]"
+  ],
+  "liens": [
+    "vaereth",
+    "maeve",
+    "yvain",
+    "magnolia-bloodraven",
+    "karn"
+  ]
+}

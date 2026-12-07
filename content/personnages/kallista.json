@@ -2,19 +2,21 @@
   "slug": "kallista",
   "categorie": "personnages",
   "nom": "Kallista",
-  "resume": "Impératrice autoproclamée d'Élysia, elle exploita l'Astralithe pour dominer un monde en ruines, jusqu'à sa chute, tuée par Karn quatre ans avant le début du récit.",
+  "resume": "Ancienne Impératrice des Astralins, Éclipsée : son pouvoir était d'absorber et d'utiliser les âmes. Morte en s'entretuant avec Karn en −4. [PROPOSÉ]",
   "affinite": "elysia",
   "fiche": {
-    "Statut": "Ancienne Impératrice d'Élysia (déchue)",
+    "Statut": "Ancienne Impératrice des Astralins (déchue) ; Éclipsée",
     "Origine": "Élysia",
-    "Pouvoir": "Domination fondée sur l'exploitation de l'Astralithe",
-    "Fin": "Tuée par Karn, quatre ans avant le début du récit"
+    "Nature": "Humaine à génétique spéciale, mutée au contact de l'Astralithe",
+    "Pouvoir": "Absorber et utiliser les âmes",
+    "Fin": "Morte en s'entretuant avec Karn, quatre ans avant le début du récit ; corps vide enterré dans la capitale de l'empire astralin, âme restée dans les Prémisses"
   },
   "paragraphes": [
-    "Après l'activation de l'Astralithe par des scientifiques d'Élysia et la cascade d'événements qui s'ensuivit : naissance des Astralins, chasse aux Astralins considérés comme une menace, Kallista s'imposa comme Impératrice en exploitant l'Astralithe pour dominer Élysia.",
-    "Son règne prit fin quatre ans avant le début du récit, lorsqu'elle fut tuée par Karn. Les documents sources ne précisent pas les circonstances exactes de cet affrontement ni la nature de son pouvoir au-delà de son lien à l'Astralithe.",
-    "Depuis sa chute, Élysia n'a plus de gouvernement central : le monde est retombé dans l'anarchie des groupes armés, des factions d'Astralins et des solitaires."
+    "Humaine à génétique spéciale, Kallista a muté au contact de l'Astralithe et est devenue une Éclipsée. Libérée d'un camp d'expérimentation sur les Astralins, elle a rejoint ses libérateurs, pris leur tête et fondé l'empire des Astralins. [PROPOSÉ]",
+    "Son pouvoir était d'absorber et d'utiliser les âmes. Elle considérait chaque Astralin comme sa famille et ne voulait en aucun cas en blesser un : c'est ce qui a rendu possible la réussite de Karn contre elle. [PROPOSÉ]",
+    "Morte en s'entretuant avec Karn (14 ans), son corps vide est enterré dans la capitale de l'empire astralin et son âme est restée dans les Prémisses. À sa mort, l'empire s'est divisé, mettant fin officiellement au conflit, malgré des combats résiduels. [PROPOSÉ]"
   ],
+  "notesManquantes": "Le nom de la capitale de l'empire astralin, où Kallista est enterrée, n'est pas défini. [à définir]",
   "liens": [
     "astralithe",
     "elysia",
@@ -22,7 +24,9 @@
     "regne-de-kallista",
     "chute-de-kallista",
     "astralins",
-    "yvain"
+    "yvain",
+    "eclipe",
+    "premisses"
   ],
   "pouvoirs": [
     {

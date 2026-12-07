@@ -1,0 +1,33 @@
+{
+  "slug": "eryss",
+  "categorie": "personnages",
+  "nom": "Eryss",
+  "resume": "Rôle inconnu. [à définir]",
+  "affinite": "elysia",
+  "fiche": {
+    "Statut": "[à définir]",
+    "Origine": "[à définir]"
+  },
+  "paragraphes": [
+    "[à définir]"
+  ],
+  "notesManquantes": "Eryss est absent du wiki et son rôle est inconnu : fiche à créer entièrement. [à définir]",
+  "liens": [],
+  "pouvoirs": [
+    {
+      "nom": "Capacité de base",
+      "description": "Description à compléter par l'autre chat de lore",
+      "portee": "À définir",
+      "maitrise": 50,
+      "categorie": "utilisable-plusieurs-fois"
+    }
+  ],
+  "stats": {
+    "force": 50,
+    "vitesse": 50,
+    "intelligence": 50,
+    "endurance": 50,
+    "puissance": 50,
+    "precision": 50
+  }
+}

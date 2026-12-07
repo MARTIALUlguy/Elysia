@@ -2,20 +2,28 @@
   "slug": "klaus",
   "categorie": "personnages",
   "nom": "Klaus",
-  "resume": "Une figure absente, connue seulement par sa mort — un soir dont le souvenir ressurgit chez Karn au moment le plus critique de l'incident du Parvis.",
+  "resume": "Le père de Karn et de Kara, tué par un Astralin du groupe de Kallista alors qu'il protégeait Azénor. [PROPOSÉ]",
   "affinite": "elysia",
   "fiche": {
     "Statut": "Défunt, père de Karn et de Kara",
-    "Origine": "Élysia"
+    "Origine": "Élysia",
+    "Nature": "Astralin : humain muté lors d'expériences sur le gisement d'Astralithe d'Yvain",
+    "Accès aux Prémisses": "Donné par les expériences, transmis à ses enfants ; il l'ignorait",
+    "Mort": "Quatre ans avant le début du récit (−4), en protégeant Azénor",
+    "Métier": "[à définir]"
   },
   "paragraphes": [
-    "Klaus n'est jamais nommé ni décrit directement dans les documents sources : il n'existe, dans le récit, qu'à travers sa mort, un soir que Karn et Kara ont vécu ensemble.",
-    "Ce souvenir resurgit lors de l'incident du Parvis, lorsque Karn, sur le point de frapper Magnolia, voit dans son regard le reflet de Kara ce soir-là — un instant qui le pousse à épargner Magnolia plutôt qu'à la tuer."
+    "Klaus est le père de Karn et de Kara. Humain à génétique modifiée, il a été muté en Astralin lors des expériences menées par des scientifiques sur le gisement d'Astralithe d'Yvain : ces expériences lui ont donné un accès aux Prémisses qu'il ignorait, transmis ensuite à ses enfants. [PROPOSÉ]",
+    "Il ne connaissait pas Kallista. Quatre ans avant le début du récit, un Astralin du groupe de Kallista l'a tué alors qu'il protégeait Azénor. [PROPOSÉ]"
   ],
-  "notesManquantes": "Les documents sources ne précisent ni les circonstances de sa mort, ni son identité au-delà de son lien à Karn et Kara.",
+  "notesManquantes": "Le métier de Klaus n'est pas défini dans les documents sources (l'ancienne arme associée au personnage a été retirée du canon). Le sort de son âme est un point ouvert : Kallista voulait l'absorber, Karn l'en a empêchée. [à définir]",
   "liens": [
     "karn",
-    "kara"
+    "kara",
+    "astralithe",
+    "astralins",
+    "creation-de-lastralithe",
+    "chute-de-kallista"
   ],
   "pouvoirs": [
     {

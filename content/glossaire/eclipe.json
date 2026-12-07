@@ -1,0 +1,19 @@
+{
+  "slug": "eclipe",
+  "categorie": "glossaire",
+  "nom": "L'Éclipsé",
+  "resume": "Un Astralin dont les capacités représentent, à lui seul, une menace de l'échelle d'un pays. [PROPOSÉ]",
+  "affinite": "elysia",
+  "fiche": {
+    "Nature": "Statut d'un Astralin [PROPOSÉ]",
+    "Rarété": "Il en existe peu ; Kallista n'est pas la première [PROPOSÉ]"
+  },
+  "paragraphes": [
+    "Un Éclipsé est un Astralin dont les capacités sont assez puissantes pour représenter, à lui seul, une menace de l'échelle d'un pays. [PROPOSÉ]",
+    "Il en existe peu. Kallista n'est pas la première : les autres Éclipsés sont à découvrir plus tard. [PROPOSÉ]"
+  ],
+  "liens": [
+    "astralins",
+    "kallista"
+  ]
+}

@@ -40,7 +40,7 @@ export default function HomePage() {
             </p>
             <h2 className="font-display text-5xl leading-none sm:text-6xl">Élysia</h2>
             <p className="max-w-sm text-lg text-[#a996c9]">
-              L&rsquo;Astralithe, les Astralins, un monde en ruines sans pouvoir central
+              L&rsquo;Astralithe, les Astralins, un monde marqu&eacute; par la guerre entre humains et Astralins
               — où le corps est réécrit plutôt que l&rsquo;âme façonnée.
             </p>
           </div>

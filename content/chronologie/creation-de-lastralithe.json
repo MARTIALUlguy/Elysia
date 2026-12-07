@@ -7,15 +7,16 @@
   "epoque": "Ère du Chaos",
   "ordre": 4,
   "fiche": {
-    "Date": "Activation : −23 ; création plus de 300 ans avant l’activation",
-    "Création": "Plus de 300 ans avant l’activation (date précise inconnue)",
+    "Date": "Activation : −23 ; création entre −400 et −365 ; mort d’Yvain : −365",
+    "Création": "Entre −400 et −365, pendant l’exil d’Yvain",
     "Activation": "−23"
   },
   "paragraphes": [
     "Après son exil, Yvain parcourut Élysia à la recherche d’un moyen de retrouver Maeve. Il passa le reste de sa vie à expérimenter et à apprendre auprès des Élysiens. Peu avant sa mort, il créa un minéral dérivé de l'Anankrithe : l’Astralithe, qu’il plaça dans le monde.",
-    "Refusant que sa mort soit une fin, Yvain envoya son âme dans les Prémisses, où aucune Trame ne pouvait l’accueillir.",
-    "Plus de 300 ans après sa création, en −23, des scientifiques d’Élysia finirent par activer l’Astralithe au cours de leurs tests. Celle-ci peut réécrire la biologie et la matière. Les zones où l’on trouvait ses fragments devinrent des lieux de tension, puis des zones dangereuses à mesure que les mutations se propageaient.",
-    "Ces transformations donnèrent naissance aux Astralins. La population les accusa des bouleversements et les pourchassa durant plusieurs années, dans une traque sanglante."
+    "À sa mort, en −365, son corps est devenu un gros gisement d’Astralithe situé sur Élysia, et son âme a gagné les Prémisses : la Trame n’étant pas connectée aux Prémisses, elle n’y retourne pas. [PROPOSÉ]",
+    "En −23, soit 342 ans après la mort d’Yvain, des scientifiques d’Élysia activèrent l’Astralithe au cours de leurs tests. [PROPOSÉ] Celle-ci peut réécrire la biologie et la matière. Les zones où l’on trouvait ses fragments devinrent des lieux de tension, puis des zones dangereuses à mesure que les mutations se propageaient.",
+    "Ces transformations donnèrent naissance aux Astralins. La population les accusa des bouleversements et les pourchassa durant plusieurs années, dans une traque sanglante.",
+    "Des expériences menées sur Klaus, sur ce même gisement, l'ont muté en Astralin et lui ont donné l'accès aux Prémisses, transmis à ses enfants. [PROPOSÉ]"
   ],
   "liens": [
     "transgression-de-maeve",
@@ -26,6 +27,7 @@
     "astralithe",
     "elysia",
     "astralins",
-    "chute-de-kallista"
+    "chute-de-kallista",
+    "klaus"
   ]
 }

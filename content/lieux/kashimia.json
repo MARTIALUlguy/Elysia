@@ -1,0 +1,25 @@
+{
+  "slug": "kashimia",
+  "categorie": "lieux",
+  "nom": "Kashimia",
+  "resume": "La cité-province neutre et religieuse, consacrée aux quatre dieux, siège du Grand Conseil et des Égides. [PROPOSÉ]",
+  "affinite": "eukosmia",
+  "fiche": {
+    "Type": "Cité-province neutre et religieuse [PROPOSÉ]",
+    "Rôle": "Siège du Grand Conseil et des Égides [PROPOSÉ]",
+    "Consécration": "Les quatre dieux : Aelion (matière), Ithariel, Nyxthar (mort et temps), Vaereth (liens) [PROPOSÉ]"
+  },
+  "paragraphes": [
+    "Kashimia est la cité-province neutre et religieuse, consacrée aux quatre dieux : Aelion (matière), Ithariel, Nyxthar (mort et temps) et Vaereth (liens). Elle est le siège du Grand Conseil et des Égides. [PROPOSÉ]",
+    "Six provinces se répartissent le territoire autour de Kashimia : six provinces et la cité, sept territoires, un chiffre sacré. [PROPOSÉ]"
+  ],
+  "notesManquantes": "Le lien exact entre Kashimia, le Système des Égides et Luminia est à clarifier : le Système des Égides dit que les Égides vivent à Luminia, la sauvegarde fait de Kashimia leur siège. [à définir]",
+  "liens": [
+    "eukosmia",
+    "grand-conseil",
+    "aelion",
+    "ithariel",
+    "nyxthar",
+    "vaereth"
+  ]
+}

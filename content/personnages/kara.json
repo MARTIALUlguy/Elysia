@@ -2,21 +2,23 @@
   "slug": "kara",
   "categorie": "personnages",
   "nom": "Kara",
-  "resume": "La sœur de Karn, restée à Élysia — dont le souvenir, un soir de deuil, surgit dans le regard de Magnolia au moment décisif de l'incident du Parvis.",
+  "resume": "La sœur de Karn, restée à Élysia : des barrières et des murs d'Anankrithe pourpre qui bloquent la magie. [PROPOSÉ]",
   "affinite": "elysia",
   "fiche": {
     "Statut": "Sœur de Karn",
-    "Origine": "Élysia"
+    "Origine": "Élysia",
+    "Pouvoir": "Barrières et murs d'Anankrithe pourpre, qui bloquent la magie",
+    "Accès aux Prémisses": "Hérité des expériences menées sur Klaus, ignoré d'elle",
+    "Âge": "[à définir]"
   },
   "paragraphes": [
-    "Kara est la sœur de Karn. Elle n'apparaît dans les documents sources qu'à travers un souvenir : lors de l'incident du Parvis, alors que Karn s'apprête à frapper Magnolia en pleine crise, il voit dans les yeux de celle-ci le reflet de Kara, le soir de la mort de leur père — un instant qui le fait reculer et l'épargner.",
-    "C'est ce souvenir précis, et lui seul, que les documents sources rattachent à Kara ; sa vie à Élysia, sa relation avec Karn et son sort pendant l'absence de son frère restent des questions ouvertes."
+    "Kara est la sœur de Karn, restée à Élysia. Elle dresse des barrières et des murs d'Anankrithe pourpre, une matière qui bloque la magie. [PROPOSÉ]",
+    "Comme son frère Karn et son frère Kénan, elle possède un accès aux Prémisses hérité des expériences menées sur Klaus, sans le savoir. [PROPOSÉ]"
   ],
-  "notesManquantes": "Les documents sources ne donnent aucun autre détail sur Kara que cette mention lors de l'incident du Parvis.",
+  "notesManquantes": "L'âge de Kara n'est pas défini dans les documents sources. [à définir]",
   "liens": [
     "karn",
-    "klaus",
-    "magnolia-bloodraven"
+    "klaus"
   ],
   "pouvoirs": [
     {

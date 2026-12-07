@@ -11,7 +11,9 @@
   "paragraphes": [
     "Le Grand Conseil réunit les six Conseillers d'Eukosmia : Solon Tirel (Aléthia), Agla (Emblaronne), Sildae (Amadrys), Caeris (Nishiki), Osian (Talos) et Thyren (Hansemar), dans une instance de gouvernance qui structure toute la société d'Eukosmia.",
     "Le Grand Conseil surveille également le système des Égides : c'est lui qui a le pouvoir de bannir ou d'emprisonner une Égide défaillante, comme ce fut le cas pour Maeve après sa transgression avec Yvain.",
-    "C'est ce même Grand Conseil que Solon Tirel convoque en secret après le duel de Karn et Magnolia, jugeant que les implications dimensionnelles de leur lien dépassent le cadre d'un simple combat étudiant."
+    "C'est ce même Grand Conseil que Solon Tirel convoque en secret après le duel de Karn et Magnolia, jugeant que les implications dimensionnelles de leur lien dépassent le cadre d'un simple combat étudiant.",
+    "Chaque province a sa propre institution de défense. Face à une menace globale, les provinces mettent leurs efforts en commun.",
+    "La garde d'exception est une unité d'élite sous la commande directe du Grand Conseil."
   ],
   "liens": [
     "eukosmia",
@@ -22,6 +24,7 @@
     "osian",
     "thyren",
     "systeme-des-egides",
-    "maeve"
+    "maeve",
+    "kashimia"
   ]
 }

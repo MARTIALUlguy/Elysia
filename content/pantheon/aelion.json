@@ -14,7 +14,8 @@
     "Avec Ithariel, il a eu une idée : créer un monde peuplé d’êtres radicalement différents des dieux. Des êtres mortels, limités, mais capables de pensées et d’actions que l’immortalité divine ne permettrait jamais. Pendant qu’Ithariel forgeait les âmes, Aelion a façonné la matière : les roches, les montagnes, les océans, tout ce qui possède un poids, une forme, une présence physique. Puis il a laissé ce monde évoluer.",
     "Il ne crée pas ses Égides. Il les choisit parmi les humains déjà nés, quand une personnalité l’intrigue. Maeve en faisait partie. Il l’a laissée libre, presque sans surveillance. Elle est tombée amoureuse d’Yvain, un mortel. Ce qui a marqué Aelion, c’est ce qu’ils ont accompli ensemble : une matière capable de bloquer les liens divins, empêchant la Trame d’y pénétrer directement.",
     "Quand il a découvert cette création, les autres dieux ont réagi de manières variées. Ils ont décidé de ne pas intervenir.",
-    "Puis est venue la cérémonie en son honneur. Maeve a révélé son lien avec Yvain. Ce lien réduisait le contrôle qu’il pouvait exercer sur elle. L’affrontement qui a suivi a été violent. Depuis, son lien avec Maeve reste présent, mais incomplet. Tant qu’elle vit quelque part dans la Trame, il ne peut en désigner une autre. Solon Tirel a émis l’hypothèse que c’est cette survie qui bloque toute nouvelle nomination."
+    "Puis est venue la cérémonie en son honneur. Maeve a révélé son lien avec Yvain. Ce lien réduisait le contrôle qu’il pouvait exercer sur elle. L’affrontement qui a suivi a été violent. Depuis, son lien avec Maeve reste présent, mais incomplet. Tant qu’elle vit quelque part dans la Trame, il ne peut en désigner une autre. Solon Tirel a émis l’hypothèse que c’est cette survie qui bloque toute nouvelle nomination.",
+    "Dans l'histoire collective, Maeve et Yvain sont dits morts pendant la confrontation, ce qui expliquerait l'absence d'Égide d'Aelion. C'est faux : Maeve est toujours en vie, scellée dans le Voile, et c'est pour cela qu'Aelion ne peut pas avoir de nouvelle Égide. [PROPOSÉ]"
   ],
   "liens": [
     "la-trame",
@@ -25,6 +26,7 @@
     "maeve",
     "yvain",
     "premisses",
-    "systeme-des-egides"
+    "systeme-des-egides",
+    "kashimia"
   ]
 }

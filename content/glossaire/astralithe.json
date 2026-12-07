@@ -2,18 +2,19 @@
   "slug": "astralithe",
   "categorie": "glossaire",
   "nom": "L'Astralithe",
-  "resume": "Le minéral né de la mort de Yvain, où il infusa toute sa magie et son âme. Cette pierre est capable de restructurer biologiquement certains animaux et végétaux.",
+  "resume": "La déclinaison de l'Anankrithe créée par Yvain, où il infusa toute sa magie ; à sa mort, son corps est devenu un gros gisement d'Astralithe. [PROPOSÉ] Cette pierre est capable de restructurer biologiquement certains animaux et végétaux.",
   "affinite": "elysia",
   "fiche": {
-    "Nature": "Minéral né de la mort de Yvain",
+    "Nature": "Déclinaison de l'Anankrithe créée par Yvain ; à sa mort, son corps est devenu un gisement d'Astralithe sur Élysia [PROPOSÉ]",
     "Effet": "Réécrit la biologie de certaines entités qui y sont exposé",
     "Risque": "Dégénérescence progressive du corps, perte de contrôle (pas de fiole qui se vide)"
   },
   "paragraphes": [
-    "L'Astralithe est un minéral né de la volonté de Yvain de revoir Maeve, dans lequel il a infusé toute sa magie et son âme à la fin de sa vie en exil, dans la dimension qui deviendra Élysia. Elle ne façonne pas une âme qui existe déjà : elle réécrit la structure du corps de quiconque y est exposé, lui donnant des capacités qui n'ont rien à voir avec ce que cette personne était auparavant.",
+    "L'Astralithe est la déclinaison de l'Anankrithe de Maeve créée par Yvain, dans laquelle il a infusé toute sa magie à la fin de sa vie en exil à Élysia. [PROPOSÉ] Elle ne façonne pas une âme qui existe déjà : elle réécrit la structure du corps de quiconque y est exposé, lui donnant des capacités qui n'ont rien à voir avec ce que cette personne était auparavant.",
     "Là où l'Étoffe suppose de travailler ce qu'on est déjà, l'Astralithe impose une transformation qu'on n'a pas choisie dans sa forme précise. C'est pour cela qu'elle produit des Astralins aussi différents les uns des autres dans leurs capacités : chaque corps réagit à sa manière à une matière qui, elle, n'a pas de logique individuelle propre à chaque personne, contrairement à l'Étoffe, façonnée par Ithariel de façon unique pour chacun.",
     "L'Astralithe ne connaît pas de fiole qui se remplit et se vide : le risque n'est pas l'épuisement, mais la dégénérescence progressive du corps qui l'héberge, ou la perte de contrôle face à une matière qui n'a jamais été pensée pour cohabiter durablement avec un être vivant.",
-    "Des siècles après sa création, des scientifiques d'Élysia l'activèrent par des tests, déclenchant en cascade la naissance des Astralins, la chasse qui leur fut faite, puis l'avènement de l'Impératrice Kallista. Une piste reste ouverte, non exploitée à ce jour : rien n'empêche, en théorie, qu'un Astralin conserve une âme intacte, forgée par Ithariel comme n'importe qui d'autre, et devienne un jour capable de façonner sa propre Étoffe en plus des capacités que lui a données l'Astralithe."
+    "Des siècles après sa création, des scientifiques d'Élysia l'activèrent par des tests, déclenchant en cascade la naissance des Astralins, la chasse qui leur fut faite, puis l'avènement de l'Impératrice Kallista. Une piste reste ouverte, non exploitée à ce jour : rien n'empêche, en théorie, qu'un Astralin conserve une âme intacte, forgée par Ithariel comme n'importe qui d'autre, et devienne un jour capable de façonner sa propre Étoffe en plus des capacités que lui a données l'Astralithe.",
+    "Des scientifiques d'Élysia ont mené des expériences sur le gisement d'Yvain (procédé inconnu) : cela a activé l'Astralithe et sa capacité à changer la génétique animale et végétale. Des expériences sur Klaus, sur ce même gisement, l'ont muté en Astralin et lui ont donné l'accès aux Prémisses, transmis à ses enfants. [PROPOSÉ]"
   ],
   "liens": [
     "yvain",
@@ -24,6 +25,7 @@
     "elysia",
     "kallista",
     "creation-de-lastralithe",
-    "chute-de-kallista"
+    "chute-de-kallista",
+    "klaus"
   ]
 }
