@@ -17,6 +17,7 @@ const nextConfig = {
       { source: "/personnages/pere-de-kaelen", destination: "/personnages/klaus", permanent: true },
       { source: "/personnages/valerius", destination: "/personnages/solon-tirel", permanent: true },
       { source: "/chronologie/invocation-de-kaelen", destination: "/chronologie/invocation-de-karn", permanent: true },
+      { source: "/glossaire/matiere-stellaire", destination: "/glossaire/anankrithe", permanent: true },
     ];
   },
 };
