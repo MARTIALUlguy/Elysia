@@ -29,7 +29,7 @@ export default function HomePage() {
             </p>
             <h2 className="font-display text-5xl leading-none sm:text-6xl">Eukosmia</h2>
             <p className="max-w-sm text-lg text-[#6b5a35]">
-              La Trame, les sept provinces, le Grand Conseil et les Égides — un monde
+              La Trame, les six provinces, le Grand Conseil et les Égides — un monde
               structuré où chaque âme façonne, à sa manière, la même magie.
             </p>
           </div>

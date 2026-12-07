@@ -7,13 +7,13 @@
   "fiche": {
     "Type": "Province d'Eukosmia",
     "Spécialité": "Forges, artefacts, soldats",
-    "Archimage": "Non nommé dans les documents sources",
-    "Rôle": "Protège l'empire"
+    "Rôle": "Protège l'empire",
+    "Conseiller": "Non nommé dans les documents sources"
   },
   "paragraphes": [
     "Sideria est la province d'Eukosmia consacrée aux forges, aux artefacts et à la formation des soldats, chargée de la protection de l'empire. C'est la province d'origine de Damian, adversaire de Karn et Magnolia lors du duel d'exhibition."
   ],
-  "notesManquantes": "Le nom de l'Archimage de Sideria n'est pas précisé dans les documents sources (indiqué par un « ? » dans le tableau des provinces).",
+  "notesManquantes": "Le nom du Conseiller de Sideria n'est pas précisé dans les documents sources (indiqué par un « ? » dans le tableau des provinces).",
   "liens": [
     "eukosmia",
     "archimage-de-sideria",

@@ -2,16 +2,16 @@
   "slug": "osian",
   "categorie": "personnages",
   "nom": "Osian",
-  "resume": "Archimage de Talos, la province des inventions et des automates, créateur de systèmes magiques pour tout Eukosmia.",
+  "resume": "Conseiller de Talos, la province des inventions et des automates, créateur de systèmes magiques pour tout Eukosmia.",
   "affinite": "eukosmia",
   "fiche": {
-    "Statut": "Archimage",
+    "Statut": "Conseiller",
     "Origine": "Eukosmia",
     "Affiliation": "Grand Conseil, province de Talos",
     "Spécialité": "Inventions, automates — crée des systèmes magiques"
   },
   "paragraphes": [
-    "Osian est l'Archimage de Talos, province tournée vers les inventions et les automates. Sa charge consiste à créer des systèmes magiques qui profitent à l'ensemble d'Eukosmia."
+    "Osian est le Conseiller de Talos, province tournée vers les inventions et les automates. Sa charge consiste à créer des systèmes magiques qui profitent à l'ensemble d'Eukosmia."
   ],
   "notesManquantes": "Les documents sources ne détaillent pas davantage son parcours ni sa Coupe personnelle.",
   "liens": [

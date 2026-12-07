@@ -7,11 +7,11 @@
   "fiche": {
     "Type": "Province d'Eukosmia",
     "Spécialité": "Inventions, automates",
-    "Archimage": "Osian",
-    "Rôle": "Crée des systèmes magiques"
+    "Rôle": "Crée des systèmes magiques",
+    "Conseiller": "Osian"
   },
   "paragraphes": [
-    "Talos est la province d'Eukosmia vouée aux inventions et aux automates, sous l'autorité de l'Archimage Osian. Elle est le foyer de création des systèmes magiques employés à travers l'empire."
+    "Talos est la province d'Eukosmia vouée aux inventions et aux automates, sous l'autorité du Conseiller Osian. Elle est le foyer de création des systèmes magiques employés à travers l'empire."
   ],
   "notesManquantes": "Les documents sources ne détaillent pas davantage la géographie ou la culture de Talos au-delà de ce rôle.",
   "liens": [
