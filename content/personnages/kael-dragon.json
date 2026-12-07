@@ -2,17 +2,17 @@
   "slug": "kael-dragon",
   "categorie": "personnages",
   "nom": "Kael (le dragon de foudre)",
-  "resume": "Familier de Damian, dragon capable de décharger de l'électricité — à ne pas confondre avec Karn, dont le nom est proche mais l'histoire sans rapport.",
+  "resume": "Dragon de foudre de Damian, extension de sa volonté, capable de décharger de l'électricité. [PROPOSÉ]",
   "affinite": "eukosmia",
   "fiche": {
-    "Statut": "Familier",
+    "Statut": "Extension de la volonté de Damian",
     "Nature": "Dragon de foudre",
     "Affiliation": "Lié à Damian, étudiant de Talos"
   },
   "paragraphes": [
-    "Kael est le familier de Damian, un dragon de foudre qui l'accompagne lors du duel d'exhibition contre Karn et Magnolia. Pendant l'affrontement, il décharge de l'électricité pour tenter de briser les défenses de ses adversaires, en complément des pièges de Vinculum et de Laceum posés par Damian."
+    "Kael est le dragon de foudre de Damian, une extension de sa volonté qui l'accompagne lors du duel contre Karn et Magnolia. Pendant l'affrontement, il décharge de l'électricité pour tenter de briser les défenses de ses adversaires, en complément des pièges de Vinculum et de Laceum posés par Damian."
   ],
-  "notesManquantes": "Les documents sources ne donnent aucune autre information sur l'origine ou la nature de ce familier au-delà de son rôle pendant le duel.",
+  "notesManquantes": "Les documents sources ne donnent aucune autre information sur l'origine ou la nature de Kael au-delà de son rôle pendant le duel.",
   "liens": [
     "damian",
     "talos"

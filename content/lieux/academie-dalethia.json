@@ -2,7 +2,7 @@
   "slug": "academie-dalethia",
   "categorie": "lieux",
   "nom": "L'Académie d'Aléthia",
-  "resume": "Lieu central pour l'étude de la magie théorique et des phénomènes dimensionnels — le foyer de Magnolia, de Solon Tirel, et depuis peu, de Karn.",
+  "resume": "Lieu central pour l'étude de la magie théorique et des phénomènes dimensionnels, le foyer de Magnolia, de Solon Tirel, et depuis peu, de Karn.",
   "affinite": "eukosmia",
   "fiche": {
     "Emplacement": "Province d'Aléthia",
@@ -11,8 +11,8 @@
   },
   "paragraphes": [
     "L'Académie d'Aléthia est le lieu central pour l'étude de la magie théorique et des phénomènes dimensionnels sur Eukosmia, dirigée par le Conseiller Solon Tirel, qui en est aussi le proviseur.",
-    "C'est ici que Magnolia Bloodraven, étudiante surnommée « la Chimère », étudie une magie qu'elle maîtrise en théorie mais peine à contrôler en pratique. Draken, maître d'armes de l'Académie, s'y montre respectueux envers Karn.",
-    "C'est également à l'Académie que Karn est involontairement invoqué depuis Élysia, qu'il y est d'abord placé en confinement après l'incident du Parvis, puis qu'il y affronte Damian lors du duel d'exhibition qui active pour la première fois les Prémisses en conditions réelles, sur le Parvis de l'établissement."
+    "C'est ici que Magnolia Bloodraven étudie une magie qu'elle maîtrise en théorie mais peine à contrôler en pratique. Draken, maître d'armes de l'Académie, s'y montre respectueux envers Karn.",
+    "C'est également à l'Académie que Karn est involontairement invoqué depuis Élysia, qu'il y affronte Damian dans un duel qui active pour la première fois les Prémisses en conditions réelles. [PROPOSÉ]"
   ],
   "liens": [
     "alethia",

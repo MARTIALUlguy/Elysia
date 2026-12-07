@@ -1,0 +1,19 @@
+{
+  "slug": "luminia",
+  "categorie": "lieux",
+  "nom": "Luminia",
+  "resume": "La contrée sans conseillers, où vivent les Égides. [PROPOSÉ]",
+  "affinite": "eukosmia",
+  "fiche": {
+    "Type": "[à définir]",
+    "Rôle": "Lieu de vie des Égides [PROPOSÉ]",
+    "Statut politique": "Contrée sans conseillers [PROPOSÉ]"
+  },
+  "paragraphes": [
+    "Tous les Égides vivent à Luminia, la contrée sans conseillers, un lieu sacré où leur statut leur confère une place centrale dans la société. Ils y sont au cœur des célébrations, des rituels, et de la vie spirituelle d'Eukosmia."
+  ],
+  "liens": [
+    "systeme-des-egides",
+    "eukosmia"
+  ]
+}

@@ -2,7 +2,7 @@
   "slug": "factions-delysia",
   "categorie": "institutions",
   "nom": "Les factions d'Élysia",
-  "resume": "Depuis la chute de Kallista, Élysia ne connaît plus de pouvoir central — seulement des groupes armés, des factions d'Astralins et des solitaires.",
+  "resume": "Depuis la chute de Kallista, Élysia ne connaît plus de pouvoir central, seulement des groupes armés, des factions d'Astralins et des solitaires.",
   "affinite": "elysia",
   "fiche": {
     "Nature": "Groupes armés, factions d'Astralins, solitaires",
@@ -12,7 +12,7 @@
   "paragraphes": [
     "Depuis la chute de l'Impératrice Kallista, tuée par Karn quatre ans avant le début du récit, Élysia n'a plus de gouvernement central. La société qui subsiste s'organise autour de groupes armés, de factions d'Astralins et de solitaires, sur les vestiges recyclés d'une technologie autrefois moderne."
   ],
-  "notesManquantes": "Les documents sources ne nomment aucune faction précise ni aucun de leurs chefs — seulement l'existence générale de cette organisation éclatée.",
+  "notesManquantes": "Les documents sources ne nomment aucune faction précise ni aucun de leurs chefs, seulement l'existence générale de cette organisation éclatée.",
   "liens": [
     "elysia",
     "astralins",

@@ -11,13 +11,12 @@
     "Dimension sans aucun fragment": "Repli figé pour l'éternité"
   },
   "paragraphes": [
-    "Le Repli marque la fin de la vie consciente d'un mage dont la fiole d'Étoffe s'est brisée : privée de toute Étoffe active, l'âme se referme sur elle-même. C'est l'exact opposé du geste qui consiste à déplier son Étoffe pour lancer un sort — ici, il n'y a plus rien à déplier.",
-    "Le Repli n'est pas une fin en soi : c'est un état de transition, dont la durée et l'issue dépendent entièrement du lieu où il survient. Sur Eukosmia, où la Trame imprègne tout le plan dimensionnel, l'âme repliée se dissout progressivement, particule par particule, et retourne à la Trame globale après un long moment — pas instantané, mais un retour assuré.",
-    "Dans une dimension qui possède son propre fragment de Trame, hérité de la fracturation originelle, l'âme repliée ne rejoint pas la Trame globale mais ce fragment local — un retour plus modeste, mais un retour tout de même. Dans une dimension totalement dépourvue de tout fragment de Trame, en revanche, l'âme repliée n'a nulle part où aller : elle reste figée pour l'éternité, ni dissoute, ni vivante, ni en chemin vers quoi que ce soit.",
+    "Le Repli marque la fin de la vie consciente d'un mage dont la fiole d'Étoffe s'est brisée : privée de toute Étoffe active, l'âme se referme sur elle-même. C'est l'exact opposé du geste qui consiste à déplier son Étoffe pour lancer un sort : ici, il n'y a plus rien à déplier.",
+    "Le Repli n'est pas une fin en soi : c'est un état de transition, dont la durée et l'issue dépendent entièrement du lieu où il survient. Sur Eukosmia, où la Trame imprègne tout le plan dimensionnel, l'âme repliée se dissout progressivement, particule par particule, et retourne à la Trame globale après un long moment, pas instantané, mais un retour assuré.",
+    "Dans une dimension qui possède son propre fragment de Trame, hérité de la fracturation originelle, l'âme repliée ne rejoint pas la Trame globale mais ce fragment local, un retour plus modeste, mais un retour tout de même. Dans une dimension totalement dépourvue de tout fragment de Trame, en revanche, l'âme repliée n'a nulle part où aller : elle reste figée pour l'éternité, ni dissoute, ni vivante, ni en chemin vers quoi que ce soit.",
     "Cette dernière possibilité donne un poids réel à l'endroit où un personnage choisit de risquer sa magie jusqu'au bout : vider son Étoffe sur Eukosmia reste une tragédie ordinaire ; le faire ailleurs, sans savoir si le lieu porte le moindre fragment de Trame, revient à jouer son âme sur une inconnue qu'on ne peut jamais vérifier à l'avance."
   ],
   "liens": [
-    "fiole",
     "la-trame",
     "etoffe",
     "piece-entiere",
