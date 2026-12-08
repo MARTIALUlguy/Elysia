@@ -8,3 +8,6 @@ build
 .env*.local
 
 *.tsbuildinfo
+
+# Sauvegarde locale de session (ne jamais committer : contient des révélations)
+sauvegarde-double-refraction-*.md
