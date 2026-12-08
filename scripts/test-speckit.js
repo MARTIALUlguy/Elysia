@@ -15,7 +15,7 @@ const CONTENT_DIR = join(process.cwd(), 'content');
 const TEST_CATEGORY = 'test-speckit';
 const TEST_DIR = join(CONTENT_DIR, TEST_CATEGORY);
 
-console.log('🧪 Test de Better Spec Kit pour Aetheria & Elysia\n');
+console.log('🧪 Test de Better Spec Kit pour Double-réfraction\n');
 
 /**
  * Teste la création d'une fiche simple

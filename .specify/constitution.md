@@ -1,4 +1,4 @@
-# 📜 Constitution d'Aetheria & Elysia Wiki
+# 📜 Constitution d'Eukosmia & Elysia Wiki
 
 **Version:** 1.1  
 **Dernière mise à jour:** 2026-10-16  
@@ -9,7 +9,7 @@
 
 ## 🎯 Purpose (Mission)
 
-Ce projet est **l'autorité canonique unique** pour l'univers d'Aetheria & Elysia. 
+Ce projet est **l'autorité canonique unique** pour l'univers d'Eukosmia & Elysia. 
 Toute information concernant le panthéon, la chronologie, les personnages, les lieux, 
 les institutions et la terminologie doit être validée, documentée et maintenue ici.
 
@@ -55,7 +55,7 @@ les institutions et la terminologie doit être validée, documentée et maintenu
   "categorie": "STRING",      // REQUIRED: pantheon|personnages|lieux|institutions|glossaire|chronologie
   "nom": "STRING",           // REQUIRED: nom canonique
   "resume": "STRING",        // REQUIRED: résumé concis (1-2 phrases)
-  "affinite": "STRING",      // REQUIRED: aetheria, elysia, ou entre-deux
+  "affinite": "STRING",      // REQUIRED: eukosmia, elysia, ou entre-deux
   "fiche": {                 // OPTIONAL: champs techniques
     "clé": "valeur"          // Format clé:valeur
   },
@@ -85,12 +85,12 @@ les institutions et la terminologie doit être validée, documentée et maintenu
 
 ### Affinités (à utiliser dans le champ `affinite`)
 
-**Système d'affinités du projet Aetheria & Élysia :**
+**Système d'affinités du projet Double-réfraction :**
 
 | Affinité | Utilisation | Exemples |
 |----------|-------------|----------|
-| `aetheria` | Tout ce qui est lié au monde d'Aetheria | dieux (Aelion, Ithariel), lieux (Aethergard), institutions (Grand Conseil) |
-| `elysia` | Tout ce qui est lié au monde d'Élysia | personnages (Kaelen, Kallista), lieux, événements post-apocalyptiques |
+| `eukosmia` | Tout ce qui est lié au monde d'Eukosmia | dieux (Aelion, Ithariel), lieux (Aléthia), institutions (Grand Conseil) |
+| `elysia` | Tout ce qui est lié au monde d'Élysia | personnages (Karn, Kallista), lieux, événements post-apocalyptiques |
 | `entre-deux` | Espaces inter-dimensionnels | Prémisses, Voile |
 
 **⚠️ IMPORTANT :** Utiliser UNIQUEMENT ces trois affinités principales. Aucune autre valeur n'est acceptée sans validation.
@@ -101,7 +101,7 @@ les institutions et la terminologie doit être validée, documentée et maintenu
 
 ### Nommage des Fichiers
 - **Format :** `{slug}.json` où slug est en minuscules
-- **Exemples :** `nyx.json`, `bataille-aetheria.json`, `temple-elysia.json`
+- **Exemples :** `nyx.json`, `bataille-eukosmia.json`, `temple-elysia.json`
 - **Interdits :** espaces, majuscules, caractères spéciaux (sauf tirets)
 
 ### Format des Dates
@@ -123,7 +123,7 @@ les institutions et la terminologie doit être validée, documentée et maintenu
   "fiche": {
     "race": "Elfe",
     "age": "342 ans",
-    "titre": "Archimage des Arcanes",
+    "titre": "Conseiller des Arcanes",
     "allégeance": "Ordre des Mages"
   }
   ```
@@ -232,7 +232,7 @@ Avant toute validation (`review`), vérifier :
   "categorie": "pantheon",
   "nom": "Aelion",
   "resume": "Il a façonné la matière et choisit ses Égides parmi les humains déjà nés.",
-  "affinite": "aetheria",
+  "affinite": "eukosmia",
   "fiche": {
     "Domaine": "La matière physique",
     "Rôle": "Créateur du monde matériel et de ses lois",
@@ -249,10 +249,10 @@ Avant toute validation (`review`), vérifier :
 ### Exemple de Fiche Valide (Personnage)
 ```json
 {
-  "slug": "kaelen",
+  "slug": "karn",
   "categorie": "personnages",
-  "nom": "Kaelen",
-  "resume": "Astralin de 18 ans venu des ruines d’Élysia, invoqué accidentellement à Aethergard.",
+  "nom": "Karn",
+  "resume": "Astralin de 18 ans venu des ruines d’Élysia, invoqué accidentellement à Aléthia.",
   "affinite": "elysia",
   "fiche": {
     "Âge": "18 ans",
@@ -261,7 +261,7 @@ Avant toute validation (`review`), vérifier :
     "Pouvoir": "Matière Stellaire, issue de l'Astralithe"
   },
   "paragraphes": [
-    "Kaelen a grandi à Élysia, monde en ruines où il combat déjà à 18 ans pour survivre...",
+    "Karn a grandi à Élysia, monde en ruines où il combat déjà à 18 ans pour survivre...",
     "Le jour où commence le récit, il est arraché à son monde par une invocation accidentelle..."
   ],
   "liens": ["magnolia-bloodraven", "elysia", "astralithe", "premisses"]
@@ -274,18 +274,18 @@ Avant toute validation (`review`), vérifier :
   "slug": "premisses",
   "categorie": "lieux",
   "nom": "Les Prémisses",
-  "resume": "Un espace entre les dimensions, créé par Maeve pour échapper aux contraintes d’Aetheria.",
+  "resume": "Un espace entre les dimensions, créé par Maeve pour échapper aux contraintes d’Eukosmia.",
   "affinite": "entre-deux",
   "fiche": {
     "Type": "Espace interdimensionnel",
     "Origine": "Créé par Maeve avec ses pouvoirs d’Égide d’Aelion et les conseils d’Yvain",
-    "Accès": "Kaelen seul, par contact physique direct"
+    "Accès": "Karn seul, par contact physique direct"
   },
   "paragraphes": [
     "Les Prémisses ne font partie d’aucune dimension connue...",
     "On y trouve une pleine lune basse et brillante, un sol parfaitement lisse..."
   ],
-  "liens": ["maeve", "yvain", "kaelen", "kallista"]
+  "liens": ["maeve", "yvain", "karn", "kallista"]
 }
 ```
 
@@ -295,7 +295,7 @@ Avant toute validation (`review`), vérifier :
 
 Pour toute question ou clarification sur cette constitution :
 - **Propriétaire :** ulguy
-- **Projet :** Aetheria & Elysia Wiki
+- **Projet :** Eukosmia & Elysia Wiki
 - **Priorité :** La constitution prime sur toute autre directive
 
 ---

@@ -222,6 +222,58 @@ RULES.ex = (ctx) => {
   return r;
 };
 
+/** Élisions : « de » devant voyelle (ou Y vocalique) → « d' » ; « d' » devant h aspiré → « de ». */
+const ELISIONS = [
+  { re: "\\bde (Yvain|Aelion|Ithariel|Aléthia|Amadrys|Emblaronne|Élysia|Eukosmia|Anankrithe|Astralithe|Académie|Orynx)", vers: "d'$1" },
+  { re: "\\bd'(Hansemar)", vers: "de $1" },
+];
+RULES.elisions = (ctx) => {
+  const r = [];
+  for (const f of ctx.valides) {
+    for (const [champ, t] of textes(f.d)) {
+      for (const e of ELISIONS) {
+        const m = t.match(new RegExp(e.re, "gi")) || [];
+        if (!m.length) continue;
+        const correction = m[0].replace(new RegExp(e.re, "i"), e.vers);
+        r.push({ niveau: "erreur", fiche: f.rel, champ, occurrences: m.length, message: `élision : « ${m[0]} » → « ${correction} » ×${m.length}` });
+      }
+    }
+  }
+  return r;
+};
+
+/** Anciens noms hors contenu : scripts/, package*.json et .specify/*.json. */
+const HORS_CONTENU_DIRS = ["scripts", ".specify"];
+const HORS_CONTENU_FICHIERS = ["package.json", "package-lock.json"];
+const HORS_CONTENU_EXCLUS = new Set(["lint-wiki.js"]); // liste les anciens noms volontairement
+const HORS_CONTENU_TERMES = ["Aetheria", "aetheria", "Aethergard", "Kaelen", "Valerius", "Archimage", "Fabrica", "Veridian", "Orynx", "Sideria"];
+RULES.horscontenu = () => {
+  const r = [];
+  const analyser = (rel, t) => {
+    for (const terme of HORS_CONTENU_TERMES) {
+      const n = (t.match(mot(terme)) || []).length;
+      if (n) r.push({ niveau: "erreur", fiche: rel, champ: "source", terme, occurrences: n, message: `ancien nom « ${terme} » ×${n} hors content/` });
+    }
+  };
+  for (const dir of HORS_CONTENU_DIRS) {
+    const p = path.join(ROOT, dir);
+    if (!fs.existsSync(p)) continue;
+    const parcourir = (q) => {
+      for (const e of fs.readdirSync(q, { withFileTypes: true })) {
+        const f = path.join(q, e.name);
+        if (e.isDirectory()) parcourir(f);
+        else if (/\.(js|json|md)$/.test(e.name) && !HORS_CONTENU_EXCLUS.has(e.name)) analyser(path.relative(ROOT, f), fs.readFileSync(f, "utf8"));
+      }
+    };
+    parcourir(p);
+  }
+  for (const f of HORS_CONTENU_FICHIERS) {
+    const p = path.join(ROOT, f);
+    if (fs.existsSync(p)) analyser(f, fs.readFileSync(p, "utf8"));
+  }
+  return r;
+};
+
 RULES.liens = (ctx) => {
   const r = [];
   for (const f of ctx.valides) {

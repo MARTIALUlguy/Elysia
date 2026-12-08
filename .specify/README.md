@@ -1,6 +1,6 @@
 # 📁 Dossier .specify - Configuration Spec Kit
 
-Ce dossier contient la configuration de **Better Spec Kit** pour le projet Aetheria & Elysia Wiki.
+Ce dossier contient la configuration de **Better Spec Kit** pour le projet Double-réfraction.
 
 ## 📄 Fichiers Principaux
 

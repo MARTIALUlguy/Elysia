@@ -113,7 +113,7 @@ function exportFullWiki() {
   const exportDir = process.cwd();
   const categories = readdirSync(contentDir).filter(cat => CATEGORY_ORDER.includes(cat));
   let totalEntries = 0;
-  let mdContent = `# 🌍 AETHERIA & ÉLYSIA – WIKI COMPLET\n`;
+  let mdContent = `# 🌍 DOUBLE-RÉFRACTION – WIKI COMPLET\n`;
   mdContent += `*Dernière mise à jour : ${new Date().toLocaleDateString('fr-FR')} – ${countAllEntries()} fiches*\n\n`;
   mdContent += `---\n\n`;
 
@@ -174,7 +174,7 @@ function exportFullWiki() {
   }
 
   // Écrit le fichier de sortie
-  const outputPath = join(exportDir, 'AETHERIA_ELYSIA_WIKI_COMPLET.md');
+  const outputPath = join(exportDir, 'DOUBLE_REFRACTION_WIKI_COMPLET.md');
   writeFileSync(outputPath, mdContent, 'utf-8');
 
   console.log(`✅ Wiki complet généré : ${outputPath}`);

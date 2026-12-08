@@ -5,9 +5,9 @@ import { join } from 'node:path';
 const LOCALIZATION_RULES = {
   "Astralin": "elysia",
   "Élysien": "elysia",
-  "Aetherien": "aetheria",
-  "Mage": "aetheria",
-  "Humain": "aetheria", // Par défaut
+  "Eukosmien": "eukosmia",
+  "Mage": "eukosmia",
+  "Humain": "eukosmia", // Par défaut
   "Dieu": "entre-deux"
 };
 
