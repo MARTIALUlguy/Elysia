@@ -72,6 +72,12 @@ export function getAllStaticParams(): { categorie: Categorie; slug: string }[] {
   return getAllEntries().map((e) => ({ categorie: e.categorie, slug: e.slug }));
 }
 
+/** Variantes de noms à lier en plus du nom exact (jamais écrasées par un autre nom). */
+const VARIANTS_NOMS: Record<string, string> = {
+  Magnolia: "magnolia-bloodraven",
+  Solon: "solon-tirel",
+};
+
 /**
  * Crée une map { nom: { slug, categorie } } pour tous les termes à lier
  * Inclut les variantes (sans accents, sans apostrophes) pour une meilleure détection.
@@ -106,6 +112,12 @@ export function buildNameToSlugMap(): Record<string, { slug: string; categorie: 
     map[noApostrophe] = { slug, categorie };
     map[slugified] = { slug, categorie };
     map[nom.toLowerCase()] = { slug, categorie };
+  }
+
+  // Variantes déclarées (prénom d'un personnage au nom composé, etc.)
+  for (const [variante, slug] of Object.entries(VARIANTS_NOMS)) {
+    const entry = allEntries.find((e) => e.slug === slug);
+    if (entry && !(variante in map)) map[variante] = { slug: entry.slug, categorie: entry.categorie };
   }
 
   return map;
