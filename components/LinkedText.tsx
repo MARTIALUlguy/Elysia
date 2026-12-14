@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { renderWorkTags } from "./WorkTags";
 
 /** Entrée de la table nom vers fiche, calculée côté serveur (lib/content.ts). */
 export interface NameToSlugEntry {
@@ -111,9 +112,9 @@ export default function LinkedText({ text, nameToSlug, selfSlug }: LinkedTextPro
     // Pas d'auto-lien : la fiche ne se lie pas vers elle-même
     if (selfSlug && m.entry.slug === selfSlug) continue;
 
-    // Ajouter le texte avant le match
+    // Ajouter le texte avant le match (avec mentions de travail en badges)
     if (m.start > currentPos) {
-      result.push(text.slice(currentPos, m.start));
+      result.push(...renderWorkTags(text.slice(currentPos, m.start)));
     }
 
     // Ajouter le lien
@@ -131,9 +132,9 @@ export default function LinkedText({ text, nameToSlug, selfSlug }: LinkedTextPro
     currentPos = m.end;
   }
 
-  // Ajouter le texte après le dernier match
+  // Ajouter le texte après le dernier match (avec mentions de travail en badges)
   if (currentPos < text.length) {
-    result.push(text.slice(currentPos));
+    result.push(...renderWorkTags(text.slice(currentPos)));
   }
 
   return <>{result}</>;

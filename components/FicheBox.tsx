@@ -1,4 +1,5 @@
 import LinkedText, { type NameToSlugMap } from "./LinkedText";
+import { renderWorkTags } from "./WorkTags";
 
 interface FicheBoxProps {
   fiche: Record<string, string>;
@@ -13,7 +14,7 @@ export default function FicheBox({ fiche, nameToSlug, selfSlug }: FicheBoxProps)
   if (entries.length === 0) return null;
 
   const withText = (value: string) =>
-    nameToSlug ? <LinkedText text={value} nameToSlug={nameToSlug} selfSlug={selfSlug} /> : value;
+    nameToSlug ? <LinkedText text={value} nameToSlug={nameToSlug} selfSlug={selfSlug} /> : renderWorkTags(value);
 
   // Faits courts dans le tableau ; Personnalité et Liens deviennent des blocs de lecture.
   const faits = entries.filter(([label]) => label !== "Personnalité" && label !== "Liens");
