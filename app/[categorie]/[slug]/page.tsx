@@ -18,6 +18,10 @@ export function generateStaticParams() {
   return getAllStaticParams();
 }
 
+// Résumé tronqué pour la description (les résumés font plusieurs milliers de caractères)
+const tronquer = (texte: string, max = 160) =>
+  texte.length <= max ? texte : `${texte.slice(0, max - 1).trimEnd()}…`;
+
 export async function generateMetadata({
   params,
 }: {
@@ -26,7 +30,21 @@ export async function generateMetadata({
   const { categorie, slug } = await params;
   const cat = CATEGORIES.find((c) => c.slug === categorie);
   const entry = cat ? getEntry(cat.slug, slug) : undefined;
-  return { title: entry?.nom ?? "Introuvable" };
+  if (!entry) return { title: "Introuvable" };
+
+  const description = entry.resume ? tronquer(entry.resume) : undefined;
+  const url = `/${categorie}/${slug}`;
+  return {
+    title: entry.nom,
+    description,
+    alternates: { canonical: url },
+    openGraph: {
+      title: `${entry.nom} · Double-réfraction`,
+      description,
+      url,
+      type: "article",
+    },
+  };
 }
 
 // Table nom vers slug, calculée une fois côté serveur et passée en prop

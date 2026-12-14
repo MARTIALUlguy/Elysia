@@ -20,6 +20,7 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://wiki-elysia.vercel.app"),
   title: {
     default: "Double-réfraction",
     template: "%s · Double-réfraction",
