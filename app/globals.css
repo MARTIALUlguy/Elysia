@@ -225,6 +225,14 @@ a[data-affinite="entre-deux"]:hover {
 }
 
 /* Style pour les liens dans les paragraphes (éviter le soulignement par défaut) */
+/* Lecture : corps 20 px, graisse 500, interligne 1,7, lignes d'environ 65 caractères */
+.prose-fiche {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.7;
+  max-width: 65ch;
+}
+
 .prose-fiche a:not(:hover) {
   text-decoration: none;
 }
