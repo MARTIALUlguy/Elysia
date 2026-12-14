@@ -9,5 +9,6 @@ build
 
 *.tsbuildinfo
 
-# Sauvegarde locale de session (ne jamais committer : contient des révélations)
-sauvegarde-double-refraction-*.md
+# Sauvegardes locales de session (ne jamais committer : contiennent des révélations)
+sauvegarde-*.md
+fiches-5-personnages-*.md
