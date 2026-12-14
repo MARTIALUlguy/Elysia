@@ -2,6 +2,7 @@ import Link from "next/link";
 import { CATEGORIES } from "@/lib/types";
 import { buildSearchIndex } from "@/lib/content";
 import SearchOverlay from "./SearchOverlay";
+import RefractionGlyph from "./RefractionGlyph";
 
 export default function Header() {
   const index = buildSearchIndex();
@@ -10,10 +11,9 @@ export default function Header() {
     <header className="sticky top-0 z-40 border-b border-rule/10 bg-bg/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-4">
         <Link href="/" className="group flex items-center gap-2">
+          <RefractionGlyph className="h-5 w-10 shrink-0" />
           <span className="font-display text-xl tracking-wide text-ink">
-            <span className="text-accent">Double</span>
-            <span className="text-ink-muted">-</span>
-            <span style={{ color: "rgb(155 77 255)" }}>réfraction</span>
+            Double-réfraction
           </span>
         </Link>
 

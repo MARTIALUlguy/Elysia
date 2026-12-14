@@ -2,6 +2,7 @@ import Link from "next/link";
 import { CATEGORIES } from "@/lib/types";
 import { getEntriesByCategorie, findEntryBySlug } from "@/lib/content";
 import { CATEGORY_ICONS } from "@/components/icons";
+import RefractionGlyph from "@/components/RefractionGlyph";
 
 const SPOTLIGHT = [
   "karn",
@@ -47,6 +48,7 @@ export default function HomePage() {
         </div>
 
         <div className="mx-auto max-w-3xl px-5 py-14 text-center">
+          <RefractionGlyph className="mx-auto mb-4 h-6 w-12" />
           <h1 className="font-display text-2xl text-ink sm:text-3xl">
             Double-réfraction
           </h1>
