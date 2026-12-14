@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { CATEGORIES, type Entry } from "@/lib/types";
-import { buildNameToSlugMap, getAllStaticParams, getEntry, resolveLiens } from "@/lib/content";
+import { buildNameToSlugMap, getAllStaticParams, getEntry, getMentions, resolveLiens } from "@/lib/content";
 import FicheBox from "@/components/FicheBox";
 import LiensList from "@/components/LiensList";
 import LinkedText from "@/components/LinkedText";
@@ -68,6 +68,12 @@ export default async function FichePage({ params }: { params: Params }) {
   const isElysia = entry.affinite === "elysia";
   const Icon = CATEGORY_ICONS[entry.categorie];
   const liens = resolveLiens(entry.liens);
+  // Fiches qui citent celle-ci (lien explicite ou mention du nom)
+  const mentions = getMentions(entry).map((m) => ({
+    slug: m.slug,
+    nom: m.nom,
+    categorie: m.categorie,
+  }));
 
   // Pour les personnages : layout spécial avec onglets
   if (entry.categorie === "personnages") {
@@ -121,6 +127,16 @@ export default async function FichePage({ params }: { params: Params }) {
 
           {/* Conteneur d'onglets pour les personnages */}
           <PersonnageTabsContainer entry={entry} liens={liens} nameToSlug={nameToSlug} />
+
+          {/* Fiches qui mentionnent celle-ci */}
+          {mentions.length > 0 && (
+            <div className="mt-12">
+              <p className="mb-3 font-display text-xs uppercase tracking-[0.14em] text-accent">
+                Mentionné dans
+              </p>
+              <LiensList liens={mentions} />
+            </div>
+          )}
         </article>
       </div>
     );
@@ -189,6 +205,16 @@ export default async function FichePage({ params }: { params: Params }) {
               Voir aussi
             </p>
             <LiensList liens={liens} />
+          </div>
+        )}
+
+        {/* Fiches qui mentionnent celle-ci */}
+        {mentions.length > 0 && (
+          <div className="mt-8">
+            <p className="mb-3 font-display text-xs uppercase tracking-[0.14em] text-accent">
+              Mentionné dans
+            </p>
+            <LiensList liens={mentions} />
           </div>
         )}
       </article>

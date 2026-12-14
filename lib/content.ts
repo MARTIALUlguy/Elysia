@@ -52,11 +52,66 @@ export function resolveLiens(liens: string[] | undefined): ResolvedLien[] {
     .map((e) => ({ slug: e.slug, nom: e.nom, categorie: e.categorie }));
 }
 
+/** Réunit tout le texte d'une entrée (recherche plein texte et citations de noms). */
+function texteDeEntree(e: Entry): string {
+  const parts: string[] = [
+    e.resume ?? "",
+    e.epigraphe ?? "",
+    e.notesManquantes ?? "",
+    ...(e.paragraphes ?? []),
+    ...Object.values(e.fiche ?? {}),
+  ];
+  for (const p of e.pouvoirs ?? []) {
+    parts.push(
+      p.nom ?? "",
+      p.description ?? "",
+      p.note ?? "",
+      p.cout ?? "",
+      p.limites ?? "",
+      p.duree ?? "",
+      p.conditions ?? "",
+      p.distance ?? "",
+      ...(p.details ?? []).map((d) => `${d.label} ${d.texte}`)
+    );
+  }
+  return parts.join(" ");
+}
+
+const DIACRITIQUES = /[\u0300-\u036f]/g;
+function normalise(s: string): string {
+  return s.normalize("NFD").replace(DIACRITIQUES, "").toLowerCase();
+}
+
+/** Vérifie que `nom` apparaît dans `texte` en mot entier (insensible à la casse). */
+function contientMotEntier(texte: string, nom: string): boolean {
+  const echappe = nom.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return new RegExp(`(^|[^\\p{L}\\p{M}'’])${echappe}([^\\p{L}\\p{M}'’]|$)`, "iu").test(texte);
+}
+
+/**
+ * Fiches qui mentionnent l'entrée donnée : lien explicite dans `liens`
+ * ou citation du nom (ou d'une de ses variantes) dans le texte.
+ */
+export function getMentions(entry: Entry): Entry[] {
+  const all = getAllEntries();
+  const map = buildNameToSlugMap();
+  const noms = Object.keys(map).filter((n) => map[n].slug === entry.slug);
+
+  return all.filter((b) => {
+    if (b.categorie === entry.categorie && b.slug === entry.slug) return false;
+    if (b.liens?.includes(entry.slug)) return true;
+    const texte = texteDeEntree(b);
+    return noms.some((n) => contientMotEntier(texte, n));
+  });
+}
+
 export interface SearchItem {
   slug: string;
   categorie: Categorie;
   nom: string;
   resume: string;
+  /** Texte intégral (résumé, paragraphes, encart, pouvoirs) pour la recherche plein texte. */
+  texte: string;
 }
 
 export function buildSearchIndex(): SearchItem[] {
@@ -65,6 +120,7 @@ export function buildSearchIndex(): SearchItem[] {
     categorie: e.categorie,
     nom: e.nom,
     resume: e.resume,
+    texte: texteDeEntree(e),
   }));
 }
 

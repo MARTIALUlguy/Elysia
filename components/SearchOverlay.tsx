@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
 import Link from "next/link";
 import type { SearchItem } from "@/lib/content";
 import { CATEGORIES } from "@/lib/types";
@@ -18,8 +19,10 @@ function normalize(s: string): string {
 const LABELS = Object.fromEntries(CATEGORIES.map((c) => [c.slug, c.label]));
 
 export default function SearchOverlay({ index }: { index: SearchItem[] }) {
+  const router = useRouter();
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
+  const [active, setActive] = useState(0);
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
@@ -48,10 +51,39 @@ export default function SearchOverlay({ index }: { index: SearchItem[] }) {
     if (!q) return [];
     return index
       .filter(
-        (item) => normalize(item.nom).includes(q) || normalize(item.resume).includes(q)
+        (item) =>
+          normalize(item.nom).includes(q) ||
+          normalize(item.resume).includes(q) ||
+          normalize(item.texte).includes(q)
       )
       .slice(0, 24);
   }, [query, index]);
+
+  // Résultats groupés par catégorie (dans l'ordre des catégories du wiki)
+  const groupes = useMemo(
+    () =>
+      CATEGORIES.map((c) => ({ categorie: c, items: results.filter((r) => r.categorie === c.slug) }))
+        .filter((g) => g.items.length > 0),
+    [results]
+  );
+
+  // Navigation au clavier : index plat des résultats
+  useEffect(() => {
+    setActive(0);
+  }, [query]);
+
+  function onKeyDown(e: React.KeyboardEvent) {
+    if (e.key === "ArrowDown") {
+      e.preventDefault();
+      setActive((a) => Math.min(a + 1, results.length - 1));
+    } else if (e.key === "ArrowUp") {
+      e.preventDefault();
+      setActive((a) => Math.max(a - 1, 0));
+    } else if (e.key === "Enter" && results[active]) {
+      setOpen(false);
+      router.push(`/${results[active].categorie}/${results[active].slug}`);
+    }
+  }
 
   return (
     <>
@@ -82,6 +114,7 @@ export default function SearchOverlay({ index }: { index: SearchItem[] }) {
                 ref={inputRef}
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
+                onKeyDown={onKeyDown}
                 placeholder="Un personnage, un lieu, un terme du pouvoir…"
                 className="w-full bg-transparent font-body text-lg outline-none placeholder:text-ink-muted/70"
               />
@@ -96,23 +129,34 @@ export default function SearchOverlay({ index }: { index: SearchItem[] }) {
               {query.trim() && results.length === 0 && (
                 <p className="px-4 py-6 text-center text-ink-muted">Aucun résultat.</p>
               )}
-              {results.map((r) => {
-                const Icon = CATEGORY_ICONS[r.categorie];
-                return (
-                  <Link
-                    key={`${r.categorie}-${r.slug}`}
-                    href={`/${r.categorie}/${r.slug}`}
-                    onClick={() => setOpen(false)}
-                    className="flex items-start gap-3 border-b border-rule/5 px-4 py-3 last:border-0 hover:bg-surface"
-                  >
-                    <Icon className="mt-1 h-4 w-4 shrink-0 text-accent" />
-                    <span>
-                      <span className="block font-display text-base text-ink">{r.nom}</span>
-                      <span className="block text-sm text-ink-muted">{LABELS[r.categorie]}</span>
-                    </span>
-                  </Link>
-                );
-              })}
+              {groupes.map((g) => (
+                <div key={g.categorie.slug}>
+                  <p className="border-b border-rule/10 bg-surface px-4 py-1.5 font-display text-xs uppercase tracking-[0.14em] text-accent">
+                    {g.categorie.label}
+                  </p>
+                  {g.items.map((r) => {
+                    const Icon = CATEGORY_ICONS[r.categorie];
+                    const flatIndex = results.indexOf(r);
+                    return (
+                      <Link
+                        key={`${r.categorie}-${r.slug}`}
+                        href={`/${r.categorie}/${r.slug}`}
+                        onClick={() => setOpen(false)}
+                        onMouseEnter={() => setActive(flatIndex)}
+                        className={`flex items-start gap-3 border-b border-rule/5 px-4 py-3 last:border-0 ${
+                          flatIndex === active ? "bg-surface" : "hover:bg-surface"
+                        }`}
+                      >
+                        <Icon className="mt-1 h-4 w-4 shrink-0 text-accent" />
+                        <span>
+                          <span className="block font-display text-base text-ink">{r.nom}</span>
+                          <span className="block text-sm text-ink-muted">{LABELS[r.categorie]}</span>
+                        </span>
+                      </Link>
+                    );
+                  })}
+                </div>
+              ))}
             </div>
           </div>
         </div>
