@@ -16,6 +16,8 @@
   --accent-text: 150 160 230;
   --pouvoir-limites: 251 191 36;
   --pouvoir-cout: 34 211 238;
+  /* Repère « humain normal » des stats (fonds sombres) */
+  --stat-ref: 255 110 110;
 }
 
 /* Eukosmia — ordre, tons dorés et clairs */
@@ -31,6 +33,8 @@
   --accent-text: 138 100 15;
   --pouvoir-limites: 146 84 0;
   --pouvoir-cout: 14 100 116;
+  /* Repère « humain normal » des stats (fond clair, cible WCAG AA) */
+  --stat-ref: 190 40 40;
 }
 
 /* Élysia — chaos, tons violets et sombres */

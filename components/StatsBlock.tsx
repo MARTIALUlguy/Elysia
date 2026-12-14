@@ -2,6 +2,9 @@
 
 import { Stats } from "@/lib/types";
 
+// Moyenne d'un humain normal, repère affiché sur chaque donut et sur le radar
+export const HUMAN_AVERAGE = 30;
+
 interface StatsBlockProps {
   stats: Stats | null;
 }
@@ -84,19 +87,37 @@ export default function StatsBlock({ stats }: StatsBlockProps) {
     return points;
   });
 
+  // Points du repère « humain normal » sur chaque axe du radar (rayon = 30)
+  const humanPoints = ordre.map((_, index) => {
+    const angle = (index * 2 * Math.PI) / ordre.length - Math.PI / 2;
+    return {
+      x: 150 + 100 * (HUMAN_AVERAGE / 100) * Math.cos(angle),
+      y: 150 + 100 * (HUMAN_AVERAGE / 100) * Math.sin(angle),
+    };
+  });
+
   return (
     <div className="space-y-8">
       {/* Donuts SVG */}
-      <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+      <div className="grid grid-cols-3 gap-4">
         {ordre.map((statKey) => {
           const value = stats[statKey] ?? 0;
           const label = STAT_LABELS[statKey];
           const color = getStatColor(value);
           const circumference = 2 * Math.PI * 40;
           const offset = getStrokeOffset(value);
+          // Position du repère « humain normal » sur le cercle (0 en haut, sens horaire)
+          const refAngle = (HUMAN_AVERAGE / 100) * 2 * Math.PI - Math.PI / 2;
+          const refX = 44 + 40 * Math.cos(refAngle);
+          const refY = 44 + 40 * Math.sin(refAngle);
 
           return (
-            <div key={statKey} className="text-center">
+            <div
+              key={statKey}
+              className="text-center"
+              role="img"
+              aria-label={`${label} ${value} sur 100, humain normal ${HUMAN_AVERAGE}`}
+            >
               <div className="relative w-20 h-20 mx-auto">
                 <svg className="w-20 h-20" viewBox="0 0 88 88">
                   {/* Cercle de fond */}
@@ -123,6 +144,8 @@ export default function StatsBlock({ stats }: StatsBlockProps) {
                     transform="rotate(-90 44 44)"
                     style={{ transition: "stroke-dashoffset 0.5s ease-out" }}
                   />
+                  {/* Repère « humain normal » (30) */}
+                  <circle cx={refX} cy={refY} r={2} fill="rgb(var(--stat-ref))" />
                   {/* Valeur au centre */}
                   <text
                     x={44}
@@ -143,6 +166,16 @@ export default function StatsBlock({ stats }: StatsBlockProps) {
           );
         })}
       </div>
+
+      {/* Légende du repère « humain normal » */}
+      <p className="flex items-center justify-center gap-2 text-xs text-ink-muted">
+        <span
+          aria-hidden="true"
+          className="inline-block h-2.5 w-2.5 rounded-full"
+          style={{ backgroundColor: "rgb(var(--stat-ref))" }}
+        />
+        {HUMAN_AVERAGE} = humain normal
+      </p>
 
       {/* Radar Chart SVG */}
       <div className="card rounded-sm p-6">
@@ -191,6 +224,15 @@ export default function StatsBlock({ stats }: StatsBlockProps) {
                 </g>
               );
             })}
+
+            {/* Repère « humain normal » : anneau pointillé à 30 sur chaque axe */}
+            <polygon
+              points={humanPoints.map((p) => `${p.x},${p.y}`).join(" ")}
+              fill="none"
+              stroke="rgb(var(--stat-ref) / 0.8)"
+              strokeWidth="1.5"
+              strokeDasharray="3 5"
+            />
 
             {/* Polygone du profil */}
             <polygon

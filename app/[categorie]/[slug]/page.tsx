@@ -87,6 +87,13 @@ export default async function FichePage({ params }: { params: Params }) {
             </div>
           </div>
 
+          {/* Épigraphe, sous le titre */}
+          {entry.epigraphe && (
+            <p className="mb-8 max-w-2xl text-lg italic text-ink-muted">
+              « {entry.epigraphe} »
+            </p>
+          )}
+
           {/* Fiche technique (toujours visible) */}
           {entry.fiche && (
             <div className="mb-8">
@@ -121,6 +128,12 @@ export default async function FichePage({ params }: { params: Params }) {
         {entry.epoque && (
           <p className="mt-2 font-display text-sm uppercase tracking-[0.16em] text-accent">
             {entry.epoque}
+          </p>
+        )}
+        {/* Épigraphe, sous le titre, avant le résumé */}
+        {entry.epigraphe && (
+          <p className="mt-4 max-w-2xl text-lg italic text-ink-muted">
+            « {entry.epigraphe} »
           </p>
         )}
         <p className="mt-4 max-w-2xl text-xl italic text-ink-muted">
