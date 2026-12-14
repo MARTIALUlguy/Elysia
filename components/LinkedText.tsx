@@ -1,9 +1,20 @@
 import Link from "next/link";
-import { buildNameToSlugMap } from "@/lib/content";
 import type { ReactNode } from "react";
 
-// Cache pour éviter de recalculer la map à chaque rendu
-let nameToSlugCache: ReturnType<typeof buildNameToSlugMap> | null = null;
+/** Entrée de la table nom vers fiche, calculée côté serveur (lib/content.ts). */
+export interface NameToSlugEntry {
+  slug: string;
+  categorie: string;
+}
+export type NameToSlugMap = Record<string, NameToSlugEntry>;
+
+interface LinkedTextProps {
+  text: string;
+  /** Table nom vers slug, produite côté serveur et passée en prop. */
+  nameToSlug: NameToSlugMap;
+  /** Slug de la fiche courante : jamais d'auto-lien vers soi-même. */
+  selfSlug?: string;
+}
 
 /**
  * Vérifie si un caractère est un "caractère de mot" (incluant apostrophes)
@@ -16,16 +27,10 @@ function isWordChar(char: string): boolean {
 
 /**
  * Composant qui remplace les noms de fiches dans un texte par des liens cliquables.
- * Exemple: "Karn rencontre Maeve" → "Karn rencontre <Link>Maeve</Link>"
+ * Purement présentationnel : la table nom vers slug est calculée côté serveur
+ * et passée en prop (aucune lecture du disque ici, utilisable côté client).
  */
-export default function LinkedText({ text }: { text: string }) {
-  // Build the map on the server (since it uses fs.readFileSync)
-  // Use cache to avoid rebuilding on every render
-  if (!nameToSlugCache) {
-    nameToSlugCache = buildNameToSlugMap();
-  }
-  const nameToSlug = nameToSlugCache;
-
+export default function LinkedText({ text, nameToSlug, selfSlug }: LinkedTextProps) {
   // Trie les noms par longueur (plus longs d'abord) pour éviter les conflits
   // Exemple: "L'Astralithe" doit être détecté avant "Astralithe"
   const allNames = Object.keys(nameToSlug).sort((a, b) => b.length - a.length);
@@ -35,7 +40,7 @@ export default function LinkedText({ text }: { text: string }) {
     start: number;
     end: number;
     matchedText: string;
-    entry: { slug: string; categorie: string };
+    entry: NameToSlugEntry;
   }
 
   const matches: Match[] = [];
@@ -47,20 +52,20 @@ export default function LinkedText({ text }: { text: string }) {
 
     // Escape le nom pour la regex
     const escapedName = name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    
+
     // Regex pour trouver le nom (case-insensitive)
     const regex = new RegExp(escapedName, 'gi');
-    
+
     // Trouver tous les matches valides
     let match;
     while ((match = regex.exec(text)) !== null) {
       const matchStart = match.index;
       const matchEnd = match.index + match[0].length;
-      
+
       // Vérifier que c'est un match de mot entier
       const boundaryBefore = matchStart === 0 || !isWordChar(text[matchStart - 1]);
       const boundaryAfter = matchEnd >= text.length || !isWordChar(text[matchEnd]);
-      
+
       if (boundaryBefore && boundaryAfter) {
         matches.push({
           start: matchStart,
@@ -82,7 +87,7 @@ export default function LinkedText({ text }: { text: string }) {
   // Filtrer les matches chevauchants
   const filteredMatches: Match[] = [];
   let lastEnd = -1;
-  
+
   for (const m of matches) {
     if (m.start >= lastEnd) {
       filteredMatches.push(m);
@@ -103,6 +108,9 @@ export default function LinkedText({ text }: { text: string }) {
   let currentPos = 0;
 
   for (const m of filteredMatches) {
+    // Pas d'auto-lien : la fiche ne se lie pas vers elle-même
+    if (selfSlug && m.entry.slug === selfSlug) continue;
+
     // Ajouter le texte avant le match
     if (m.start > currentPos) {
       result.push(text.slice(currentPos, m.start));

@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import type { Entry } from "@/lib/types";
 import EntryCard from "./EntryCard";
+import type { NameToSlugMap } from "./LinkedText";
 import { SearchIcon } from "./icons";
 
 function normalize(s: string): string {
@@ -12,7 +13,7 @@ function normalize(s: string): string {
     .toLowerCase();
 }
 
-export default function CategoryGrid({ entries }: { entries: Entry[] }) {
+export default function CategoryGrid({ entries, nameToSlug }: { entries: Entry[]; nameToSlug?: NameToSlugMap }) {
   const [query, setQuery] = useState("");
 
   const filtered = useMemo(() => {
@@ -40,7 +41,7 @@ export default function CategoryGrid({ entries }: { entries: Entry[] }) {
       ) : (
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {filtered.map((entry) => (
-            <EntryCard key={entry.slug} entry={entry} />
+            <EntryCard key={entry.slug} entry={entry} nameToSlug={nameToSlug} />
           ))}
         </div>
       )}

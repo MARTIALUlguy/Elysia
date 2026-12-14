@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { CATEGORIES, type Categorie } from "@/lib/types";
-import { getEntriesByCategorie } from "@/lib/content";
+import { buildNameToSlugMap, getEntriesByCategorie } from "@/lib/content";
 import CategoryGrid from "@/components/CategoryGrid";
 import Timeline from "@/components/Timeline";
 import { CATEGORY_ICONS } from "@/components/icons";
@@ -46,7 +46,7 @@ export default async function CategoriePage({ params }: { params: Params }) {
       {cat.slug === "chronologie" ? (
         <Timeline entries={entries} />
       ) : (
-        <CategoryGrid entries={entries} />
+        <CategoryGrid entries={entries} nameToSlug={buildNameToSlugMap()} />
       )}
     </div>
   );

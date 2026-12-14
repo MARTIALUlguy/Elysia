@@ -1,8 +1,7 @@
 "use client";
 
-import Link from "next/link";
-import { Pouvoir, Categorie } from "@/lib/types";
-import { CATEGORY_ICONS } from "./icons";
+import { Pouvoir } from "@/lib/types";
+import definitionsCommunes from "@/data/definitions-pouvoirs.json";
 
 interface PouvoirsGridProps {
   pouvoirs: Pouvoir[];
@@ -28,6 +27,15 @@ function CostIcon({ className = "w-4 h-4" }: { className?: string }) {
   );
 }
 
+/** Couleur du libellé d'un détail : les limites et les coûts ont leur teinte propre
+ * (variables CSS, contrastées sur fond clair comme sur fond sombre). */
+function detailLabelStyle(label: string): React.CSSProperties {
+  const l = label.toLowerCase();
+  if (l.includes("limite") || l.includes("contournement")) return { color: "rgb(var(--pouvoir-limites))" };
+  if (l.includes("coût")) return { color: "rgb(var(--pouvoir-cout))" };
+  return { color: "rgb(var(--accent-text))" };
+}
+
 export default function PouvoirsGrid({ pouvoirs, pouvoirFiche }: PouvoirsGridProps) {
   // Si aucun pouvoir défini
   if (!pouvoirs || pouvoirs.length === 0) {
@@ -39,35 +47,96 @@ export default function PouvoirsGrid({ pouvoirs, pouvoirFiche }: PouvoirsGridPro
   }
 
   return (
-    <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-      {pouvoirs.map((pouvoir, index) => (
-        <div
-          key={index}
-          className="card rounded-sm p-6 transition-all duration-200 hover:shadow-lg"
-        >
-          <h3 className="font-display text-xl text-ink mb-3">{pouvoir.nom}</h3>
+    <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+      {pouvoirs.map((pouvoir, index) => {
+        const definition = pouvoir.definition ? definitionsCommunes[pouvoir.definition] : undefined;
 
-          {pouvoir.description && (
-            <p className="text-ink-muted leading-relaxed mb-4">{pouvoir.description}</p>
-          )}
+        return (
+          <div
+            key={index}
+            className="card rounded-sm p-6 transition-all duration-200 hover:shadow-lg"
+          >
+            <div className="flex items-start justify-between gap-3 mb-3">
+              <h3 className="font-display text-xl text-ink">{pouvoir.nom}</h3>
+              {typeof pouvoir.controle === "number" && (
+                <span
+                  className="shrink-0 rounded-full border border-accent/40 px-3 py-0.5 font-display text-xs uppercase tracking-[0.1em]"
+                  style={{ color: "rgb(var(--accent-text))" }}
+                  title="Stat de contrôle propre à ce pouvoir"
+                >
+                  Contrôle : {pouvoir.controle}
+                </span>
+              )}
+            </div>
 
-          {/* Informations supplémentaires */}
-          <div className="space-y-2 text-sm">
-            {pouvoir.limites && (
-              <div className="flex items-center gap-2 text-amber-400/80">
-                <WarningIcon className="w-3.5 h-3.5 flex-shrink-0" />
-                <span>{pouvoir.limites}</span>
+            {pouvoir.description && (
+              <p className="text-ink-muted leading-relaxed mb-4">{pouvoir.description}</p>
+            )}
+
+            {/* Définition commune (Magie basique, Magie avancée), en bloc discret */}
+            {definition && (
+              <div className="mb-4 rounded-sm border border-rule/15 bg-surface-2 px-4 py-3">
+                <p
+                  className="mb-1 font-display text-xs uppercase tracking-[0.12em]"
+                  style={{ color: "rgb(var(--accent-text))" }}
+                >
+                  {definition.titre} : définition commune
+                </p>
+                <p className="text-sm text-ink-muted leading-relaxed">{definition.texte}</p>
               </div>
             )}
-            {pouvoir.cout && (
-              <div className="flex items-center gap-2 text-cyan-400/80">
-                <CostIcon className="w-3.5 h-3.5 flex-shrink-0" />
-                <span>{pouvoir.cout}</span>
+
+            {/* Détails ordonnés du pouvoir */}
+            {pouvoir.details && pouvoir.details.length > 0 && (
+              <div className="space-y-2.5 text-sm leading-relaxed">
+                {pouvoir.details.map((detail, j) => (
+                  <div key={j} className="grid grid-cols-[minmax(0,9rem)_1fr] gap-3">
+                    <span
+                      className="font-display text-xs uppercase tracking-[0.08em] pt-0.5"
+                      style={detailLabelStyle(detail.label)}
+                    >
+                      {detail.label}
+                    </span>
+                    <span className="text-ink">{detail.texte}</span>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {/* Note complémentaire */}
+            {pouvoir.note && (
+              <p className="mt-4 text-sm italic text-ink-muted leading-relaxed">{pouvoir.note}</p>
+            )}
+
+            {/* Champs simples des anciennes fiches (portee, cout, duree, conditions, distance, limites) */}
+            {(!pouvoir.details || pouvoir.details.length === 0) && (
+              <div className="space-y-2 text-sm">
+                {pouvoir.limites && (
+                  <div className="flex items-start gap-2" style={{ color: "rgb(var(--pouvoir-limites))" }}>
+                    <WarningIcon className="w-3.5 h-3.5 flex-shrink-0 mt-0.5" />
+                    <span className="text-ink"><span className="font-display text-xs uppercase tracking-[0.08em]" style={{ color: "rgb(var(--pouvoir-limites))" }}>Limites : </span>{pouvoir.limites}</span>
+                  </div>
+                )}
+                {pouvoir.cout && (
+                  <div className="flex items-start gap-2" style={{ color: "rgb(var(--pouvoir-cout))" }}>
+                    <CostIcon className="w-3.5 h-3.5 flex-shrink-0 mt-0.5" />
+                    <span className="text-ink"><span className="font-display text-xs uppercase tracking-[0.08em]" style={{ color: "rgb(var(--pouvoir-cout))" }}>Coût : </span>{pouvoir.cout}</span>
+                  </div>
+                )}
+                {pouvoir.duree && (
+                  <div className="text-sm text-ink"><span className="font-display text-xs uppercase tracking-[0.08em]" style={{ color: "rgb(var(--accent-text))" }}>Durée : </span>{pouvoir.duree}</div>
+                )}
+                {pouvoir.conditions && (
+                  <div className="text-sm text-ink"><span className="font-display text-xs uppercase tracking-[0.08em]" style={{ color: "rgb(var(--accent-text))" }}>Conditions : </span>{pouvoir.conditions}</div>
+                )}
+                {pouvoir.distance && (
+                  <div className="text-sm text-ink"><span className="font-display text-xs uppercase tracking-[0.08em]" style={{ color: "rgb(var(--accent-text))" }}>Distance : </span>{pouvoir.distance}</div>
+                )}
               </div>
             )}
           </div>
-        </div>
-      ))}
+        );
+      })}
     </div>
   );
 }

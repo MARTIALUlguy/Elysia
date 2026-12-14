@@ -1,9 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { Suspense } from "react";
 import { CATEGORIES, type Entry } from "@/lib/types";
-import { getAllStaticParams, getEntry, resolveLiens } from "@/lib/content";
+import { buildNameToSlugMap, getAllStaticParams, getEntry, resolveLiens } from "@/lib/content";
 import FicheBox from "@/components/FicheBox";
 import LiensList from "@/components/LiensList";
 import LinkedText from "@/components/LinkedText";
@@ -30,6 +29,10 @@ export async function generateMetadata({
   return { title: entry?.nom ?? "Introuvable" };
 }
 
+// Table nom vers slug, calculée une fois côté serveur et passée en prop
+// (aucun accès disque côté client).
+const nameToSlug = buildNameToSlugMap();
+
 export default async function FichePage({ params }: { params: Params }) {
   const { categorie, slug } = await params;
   const cat = CATEGORIES.find((c) => c.slug === categorie);
@@ -37,7 +40,7 @@ export default async function FichePage({ params }: { params: Params }) {
 
   const cacheKey = `${cat.slug}:${slug}`;
   let entry = entryCache.get(cacheKey);
-  
+
   if (!entry) {
     entry = getEntry(cat.slug, slug);
     if (!entry) notFound();
@@ -72,10 +75,10 @@ export default async function FichePage({ params }: { params: Params }) {
               {/* Badge d'affinité */}
               <span
                 className={`px-3 py-1 rounded-full text-xs font-display uppercase tracking-[0.14em] border
-                  ${isElysia 
-                    ? "bg-purple-500/10 border-purple-500/30 text-purple-400" 
-                    : entry.affinite === "eukosmia" 
-                      ? "bg-amber-500/10 border-amber-500/30 text-amber-400" 
+                  ${isElysia
+                    ? "bg-purple-500/10 border-purple-500/30 text-purple-400"
+                    : entry.affinite === "eukosmia"
+                      ? "bg-amber-500/10 border-amber-500/30 text-amber-400"
                       : "bg-slate-500/10 border-slate-500/30 text-slate-400"
                   }`}
               >
@@ -87,14 +90,12 @@ export default async function FichePage({ params }: { params: Params }) {
           {/* Fiche technique (toujours visible) */}
           {entry.fiche && (
             <div className="mb-8">
-              <FicheBox fiche={entry.fiche} />
+              <FicheBox fiche={entry.fiche} nameToSlug={nameToSlug} selfSlug={entry.slug} />
             </div>
           )}
 
           {/* Conteneur d'onglets pour les personnages */}
-          <Suspense fallback={null}>
-            <PersonnageTabsContainer entry={entry} liens={liens} />
-          </Suspense>
+          <PersonnageTabsContainer entry={entry} liens={liens} nameToSlug={nameToSlug} />
         </article>
       </div>
     );
@@ -123,19 +124,19 @@ export default async function FichePage({ params }: { params: Params }) {
           </p>
         )}
         <p className="mt-4 max-w-2xl text-xl italic text-ink-muted">
-          <LinkedText text={entry.resume} />
+          <LinkedText text={entry.resume} nameToSlug={nameToSlug} selfSlug={entry.slug} />
         </p>
 
         {entry.fiche && (
           <div className="mt-8">
-            <FicheBox fiche={entry.fiche} />
+            <FicheBox fiche={entry.fiche} nameToSlug={nameToSlug} selfSlug={entry.slug} />
           </div>
         )}
 
         <div className="prose-fiche mt-10 space-y-5">
           {entry.paragraphes.map((p, i) => (
             <p key={i} className="leading-relaxed text-ink">
-              <LinkedText text={p} />
+              <LinkedText text={p} nameToSlug={nameToSlug} selfSlug={entry.slug} />
             </p>
           ))}
         </div>
@@ -145,7 +146,9 @@ export default async function FichePage({ params }: { params: Params }) {
             <p className="mb-1 font-display text-xs uppercase tracking-[0.14em] text-accent">
               Ce que la source ne dit pas
             </p>
-            <p className="text-ink-muted"><LinkedText text={entry.notesManquantes} /></p>
+            <p className="text-ink-muted">
+              <LinkedText text={entry.notesManquantes} nameToSlug={nameToSlug} selfSlug={entry.slug} />
+            </p>
           </div>
         )}
 

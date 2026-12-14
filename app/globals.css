@@ -12,6 +12,10 @@
   --accent: 150 160 230;
   --accent-soft: 195 204 245;
   --rule: 255 255 255;
+  /* Couleurs de texte à contraste renforcé et teintes des pouvoirs */
+  --accent-text: 150 160 230;
+  --pouvoir-limites: 251 191 36;
+  --pouvoir-cout: 34 211 238;
 }
 
 /* Eukosmia — ordre, tons dorés et clairs */
@@ -23,6 +27,10 @@
   --accent: 212 165 60;
   --accent-soft: 217 169 74;
   --rule: 41 32 15;
+  /* Texte doré lisible sur fond crème (cible WCAG AA 4,5:1) */
+  --accent-text: 138 100 15;
+  --pouvoir-limites: 146 84 0;
+  --pouvoir-cout: 14 100 116;
 }
 
 /* Élysia — chaos, tons violets et sombres */
@@ -34,6 +42,19 @@
   --accent: 175 95 255;
   --accent-soft: 205 155 255;
   --rule: 255 255 255;
+  --accent-text: 175 95 255;
+  --pouvoir-limites: 251 191 36;
+  --pouvoir-cout: 34 211 238;
+}
+
+/* Sur les fonds clairs d'Eukosmia, tout ce qui est texte doré passe par --accent-text */
+[data-affinite="eukosmia"] .text-accent,
+[data-affinite="eukosmia"] .contrast-link {
+  color: rgb(var(--accent-text));
+}
+[data-affinite="eukosmia"] .hover\:text-accent:hover,
+[data-affinite="eukosmia"] .group:hover .group-hover\:text-accent {
+  color: rgb(var(--accent-text));
 }
 
 * {
@@ -188,7 +209,7 @@ a:hover {
 
 /* Couleurs des liens selon l'affinité (optionnel) */
 a[data-affinite="eukosmia"]:hover {
-  color: rgb(var(--accent) / 0.8) !important;
+  color: rgb(var(--accent-text) / 0.8) !important;
 }
 
 a[data-affinite="elysia"]:hover {
