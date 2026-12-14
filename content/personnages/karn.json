@@ -3,21 +3,22 @@
   "affinite": "elysia",
   "slug": "karn",
   "nom": "Karn",
-  "resume": "Astralin de 18 ans venu des ruines d’Élysia, invoqué accidentellement à Aléthia par Magnolia Bloodraven. Il est le seul à pouvoir accéder aux Prémisses.",
+  "epigraphe": "Je suis un homme, pas un monstre. Mais je ferai le nécessaire pour protéger ma famille.",
+  "resume": "Fils aîné d'Azénor et de Klaus, Karn grandit à Élysia pendant la guerre entre humains et Astralins, qui a détruit un grand nombre de villes. Klaus, premier Astralin répertorié (muté à cause du gisement du corps d'Yvain), a toujours été recherché : pendant toute sa vie, Karn a appris à fuir les combats et les personnes qui les traquent pour retrouver Klaus. À quatorze ans, sa famille croise par hasard Kallista et son groupe. Durant l'affrontement, un calcul trop optimiste de Karn laisse Azénor exposée et un Astralin tue Klaus en tentant de l'atteindre. Karn, qui s'en tient pour responsable, s'élance sur Kallista par pure colère et utilise ses pouvoirs par instinct. Il accède ainsi par hasard aux Prémisses, ce qui perturbe Kallista et permet à leur combat de se terminer par la mort des deux. Seul Karn est ressuscité, par Yvain depuis les Prémisses, qui lui renvoie son corps à Élysia. L'empire des Astralins se divise. Quelques années plus tard, alors qu'il combat un Astralin qui voulait venger Kallista, l'invocation accidentelle de Magnolia Bloodraven tire son corps et son âme des Prémisses pour l'invoquer à Eukosmia. Seul à Eukosmia à savoir accéder aux Prémisses, il est aujourd'hui surveillé à l'Académie d'Aléthia et y cherche un moyen de retourner sur Élysia.",
   "fiche": {
+    "Âge": "19 ans",
+    "Taille": "1,84 m",
+    "Apparence": "jeune homme de carrure athlétique, cheveux noirs, regard violet sombre et attentif, cicatrices fines aux avant-bras et une sur le flanc droit de son bas-ventre. Tenue : cape à capuche noire faite par sa mère.",
+    "Fun fact": "il murmure une mélodie quand il se sent tranquille et en sécurité pour apaiser son esprit",
     "Statut": "Astralin (descendant d'Astralin) ; invoqué par Magnolia Bloodraven",
     "Origine": "Élysia",
-    "Affiliation": "famille Vadick ; élément surveillé de l'Académie d'Aléthia",
-    "Âge": "18 ans [PROPOSÉ, cohérent avec le wiki]",
-    "Taille": "1,82 m [PROPOSÉ]",
-    "Apparence": "[à définir]. Il porte une cape faite par sa mère.",
-    "Spécialité": "[à définir]",
-    "Fun fact": "il murmure une mélodie quand il se sent tranquille et en sécurité [PROPOSÉ]",
-    "Lien singulier": "lien entre l'âme de Magnolia Bloodraven et son corps (uniquement), alors que son corps et son âme ont tous deux été tirés d'Élysia",
-    "Personnalité": "Sang-froid presque exemplaire, mesuré dans ses gestes, rarement démonstratif et maître de ses réactions. Cette réserve n'est pas de la froideur : un réflexe trop vif quand les siens sont menacés, une douceur auprès de Kénan et de Kara, une loyauté sans faille. Il attribue la mort de son père à l'arrogance de sa jeunesse, et cette culpabilité l'a muré sans jamais l'endurcir."
+    "Affiliation": "famille Vadick ; Académie d'Aléthia",
+    "Spécialité": "combat rapproché et armes d'Anankrithe adaptatives",
+    "Personnalité": "Sang-froid presque exemplaire, mesuré dans ses gestes, rarement démonstratif et maître de ses réactions. Cette réserve n'est pas de la froideur : un réflexe trop vif quand les siens sont menacés, une douceur auprès de Kénan et de Kara, une loyauté sans faille. Il attribue la mort de son père à l'arrogance de sa jeunesse, et cette culpabilité l'a muré sans jamais l'endurcir à l'intérieur.",
+    "Liens": "Magnolia Bloodraven (lien : son corps est lié à l'âme de Magnolia, uniquement, alors que son corps et son âme ont tous deux été tirés des Prémisses) · Azénor (mère) · Klaus (père, décédé) · Kénan et Kara (frère et sœur restés à Élysia) · Kallista (morte en s'entretuant avec lui) · Yvain (lié à lui par les Prémisses et l'Astralithe) · Solon Tirel (proviseur de l'Académie qui le surveille) · Draken (maître d'armes de l'Académie, le traite avec respect dès son arrivée)"
   },
   "paragraphes": [
-    "Fils aîné d'Azénor et de Klaus, Karn grandit à Élysia pendant la guerre entre humains et Astralins, qui a détruit un grand nombre de villes. À quatorze ans, sa famille croise par hasard Kallista et son groupe : un Astralin qui l'accompagne tue Klaus, qui protégeait Azénor. Karn, qui s'en tient pour responsable, s'élance sur Kallista par pure colère et utilise ses pouvoirs par instinct. Il accède ainsi par hasard aux Prémisses, ce qui perturbe Kallista : choquée par la mort de Klaus, dont elle voulait absorber l'âme pour la lui rendre, elle ne voulait pas blesser un Astralin, qu'elle considère comme de la famille. Les deux s'entretuent. Seul Karn est ressuscité, par Yvain depuis les Prémisses, qui renvoie son corps à Élysia. L'empire des Astralins se divise. Quelques années plus tard, alors qu'il combat un Astralin pour sauver sa famille, l'invocation accidentelle de Magnolia Bloodraven tire son corps et son âme d'Élysia. Seul être vivant à accéder aux Prémisses, il est aujourd'hui élève surveillé de l'Académie d'Aléthia."
+    "Fils aîné d'Azénor et de Klaus, Karn grandit à Élysia pendant la guerre entre humains et Astralins, qui a détruit un grand nombre de villes. Klaus, premier Astralin répertorié (muté à cause du gisement du corps d'Yvain), a toujours été recherché : pendant toute sa vie, Karn a appris à fuir les combats et les personnes qui les traquent pour retrouver Klaus. À quatorze ans, sa famille croise par hasard Kallista et son groupe. Durant l'affrontement, un calcul trop optimiste de Karn laisse Azénor exposée et un Astralin tue Klaus en tentant de l'atteindre. Karn, qui s'en tient pour responsable, s'élance sur Kallista par pure colère et utilise ses pouvoirs par instinct. Il accède ainsi par hasard aux Prémisses, ce qui perturbe Kallista et permet à leur combat de se terminer par la mort des deux. Seul Karn est ressuscité, par Yvain depuis les Prémisses, qui lui renvoie son corps à Élysia. L'empire des Astralins se divise. Quelques années plus tard, alors qu'il combat un Astralin qui voulait venger Kallista, l'invocation accidentelle de Magnolia Bloodraven tire son corps et son âme des Prémisses pour l'invoquer à Eukosmia. Seul à Eukosmia à savoir accéder aux Prémisses, il est aujourd'hui surveillé à l'Académie d'Aléthia et y cherche un moyen de retourner sur Élysia."
   ],
   "liens": [
     "magnolia-bloodraven",
@@ -44,24 +45,48 @@
     "draken",
     "elara-veythar"
   ],
+  "statsTitre": "hors Prémisses, amplifications des couches d'Astralithe comprises",
+  "stats": {
+    "force": 75,
+    "vitesse": 75,
+    "agilite": 70,
+    "resistance": 85,
+    "endurance": 90,
+    "connaissances": 35,
+    "intelligence": 65,
+    "precision": 75,
+    "puissance": 75
+  },
   "pouvoirs": [
     {
-      "nom": "Création et manipulation d'Anankrithe (javelots, armures, etc.)",
-      "description": "Ses créations bloquent la magie (une déflagration extrêmement forte peut les traverser).",
+      "nom": "Création et manipulation d'Anankrithe",
       "controle": 80,
-      "limites": "sa fatigue physique et sa concentration ; créer des structures exige de la précision, qu'il perd quand il agit par instinct"
-    },
-    {
-      "nom": "Accès au domaine des Prémisses",
-      "description": "Capacité héritée de Klaus (issue des expériences sur le gisement d'Astralithe), que Karn a activée par hasard pendant le duel contre Kallista (seconde mutation). Vitesse, réflexes et résistance optimisés. Il est le seul à savoir y accéder (Kénan et Kara en sont capables sans le savoir), ne peut pas expliquer comment, et peut y emmener quelqu'un par contact physique direct. Sa famille croit à une dimension de poche qui lui est propre. [Libellé « seul à savoir y accéder » : PROPOSÉ]"
+      "details": [
+        {
+          "label": "Mécanique",
+          "texte": "il crée de l'Anankrithe et lui donne la forme qu'il veut (javelots, armures, etc.). Ses créations bloquent la magie. Son Anankrithe est d'un violet sombre, à l'éclat semblable à celui de l'obsidienne (l'Anankrithe de base, celle de Maeve et d'Yvain, a la même couleur, en légèrement plus brillante). Son pouvoir tire sa source de l'Astralithe, comme tous les Astralins. Cela lui permet d'accéder aux Prémisses, même s'il ne peut pas y rester longtemps."
+        },
+        {
+          "label": "Coût",
+          "texte": "fatigue physique et concentration. Plus la pièce est grande ou complexe, plus elle coûte ; son Endurance le fait tenir longtemps."
+        },
+        {
+          "label": "Durée",
+          "texte": "une création tient tant qu'il la garde en contact avec lui ; lâchée, elle se désagrège en quelques minutes. Il peut créer des fragments qui tiennent très longtemps, mais cela lui prend beaucoup de temps et de concentration."
+        },
+        {
+          "label": "Distance",
+          "texte": "au contact."
+        },
+        {
+          "label": "Conditions",
+          "texte": "créer des structures exige de la précision, qu'il utilise par instinct avec l'habitude. Sous la colère, ses créations deviennent grossières."
+        },
+        {
+          "label": "Limites",
+          "texte": "une déflagration extrêmement forte peut traverser ses créations."
+        }
+      ]
     }
-  ],
-  "stats": {
-    "force": 70,
-    "vitesse": 75,
-    "intelligence": 55,
-    "endurance": 85,
-    "puissance": 85,
-    "precision": 70
-  }
+  ]
 }

@@ -79,7 +79,12 @@ const CHAMPS_OBLIGATOIRES = [
 ];
 
 const CHAMPS_RACINE = ["slug", "categorie", "nom", "resume", "affinite", "paragraphes"];
-const STATS_ATTENDUES = ["force", "vitesse", "intelligence", "endurance", "puissance", "precision"];
+// Deux formats valides : les 9 stats du nouveau système, ou les 6 anciennes.
+const STATS_NOUVELLES = ["force", "vitesse", "agilite", "resistance", "endurance", "connaissances", "intelligence", "precision", "puissance"];
+const STATS_ANCIENNES = ["force", "vitesse", "intelligence", "endurance", "puissance", "precision"];
+
+/** Blocs de la version auteur, jamais écrits dans le dépôt public. */
+const BLOCS_RESERVES = ["Savoir et secrets", "Données à reporter", "Statut de validation"];
 
 // ---------------------------------------------------------------------------
 // Utilitaires
@@ -111,12 +116,23 @@ function textes(d) {
   const add = (champ, v) => typeof v === "string" && v && out.push([champ, v]);
   add("nom", d.nom);
   add("resume", d.resume);
+  add("epigraphe", d.epigraphe);
   add("epoque", d.epoque);
   add("notesManquantes", d.notesManquantes);
+  add("statsTitre", d.statsTitre);
+  add("statsNote", d.statsNote);
   Object.entries(d.fiche || {}).forEach(([k, v]) => { add(`fiche.${k}`, k); add(`fiche.${k}`, v); });
   (d.paragraphes || []).forEach((p, i) => add(`paragraphes[${i}]`, p));
   (d.pouvoirs || []).forEach((p, i) => {
-    Object.entries(p).forEach(([k, v]) => add(`pouvoirs[${i}].${k}`, v));
+    Object.entries(p).forEach(([k, v]) => {
+      if (k === "details" && Array.isArray(v)) {
+        v.forEach((det, j) => {
+          if (det && typeof det === "object") { add(`pouvoirs[${i}].details[${j}].label`, det.label); add(`pouvoirs[${i}].details[${j}].texte`, det.texte); }
+        });
+        return;
+      }
+      add(`pouvoirs[${i}].${k}`, v);
+    });
   });
   return out;
 }
@@ -334,11 +350,43 @@ RULES.stats = (ctx) => {
   for (const f of ctx.valides.filter((x) => x.d.categorie === "personnages" && !A_SUPPRIMER[x.d.slug])) {
     const s = f.d.stats;
     if (!s) { r.push({ niveau: "avertissement", fiche: f.rel, champ: "stats", message: "pas de bloc stats" }); continue; }
-    if ("controle" in s) r.push({ niveau: "erreur", fiche: f.rel, champ: "stats.controle", message: "stat « controle » restante (à renommer « precision »)" });
-    for (const c of STATS_ATTENDUES) if (!(c in s)) r.push({ niveau: "erreur", fiche: f.rel, champ: `stats.${c}`, message: `stat manquante : ${c}` });
+    if ("controle" in s) r.push({ niveau: "erreur", fiche: f.rel, champ: "stats.controle", message: "stat « controle » restante (le contrôle est propre à chaque pouvoir)" });
+    // Format attendu : soit les 9 nouvelles stats, soit les 6 anciennes, jamais un mélange.
+    // Discriminant : la présence d'une des trois clés propres au nouveau format.
+    const discriminant = ["agilite", "resistance", "connaissances"].some((c) => c in s);
+    const format = discriminant ? STATS_NOUVELLES : STATS_ANCIENNES;
+    for (const c of format) if (!(c in s)) r.push({ niveau: "erreur", fiche: f.rel, champ: `stats.${c}`, message: `stat manquante : ${c}` });
+    const inconnues = Object.keys(s).filter((c) => !STATS_NOUVELLES.includes(c));
+    for (const c of inconnues) r.push({ niveau: "erreur", fiche: f.rel, champ: `stats.${c}`, message: `stat inconnue : ${c}` });
     const vals = Object.values(s);
     if (vals.length && vals.every((v) => v === 50)) r.push({ niveau: "avertissement", fiche: f.rel, champ: "stats", message: "stats placeholders (toutes à 50)" });
   }
+  return r;
+};
+
+/** Blocs réservés à la version auteur : aucune occurrence dans le dépôt (hors fichiers gitignorés). */
+RULES.blocsreserves = (ctx) => {
+  const r = [];
+  const IGNORES = ["node_modules", ".next", ".git", "out", "build", "lint-wiki.js"]; // lint-wiki.js liste les termes par nature
+  const MOTIFS_GITIGNORE = [/^sauvegarde-.*\.md$/, /^fiches-5-personnages-.*\.md$/];
+  const parcourir = (p) => {
+    for (const e of fs.readdirSync(p, { withFileTypes: true })) {
+      if (e.name.startsWith(".") && e.name !== ".specify") continue;
+      if (IGNORES.includes(e.name)) continue;
+      const q = path.join(p, e.name);
+      if (e.isDirectory()) { parcourir(q); continue; }
+      if (!/\.(json|md|tsx?|js|css|mjs)$/.test(e.name)) continue;
+      const rel = path.relative(ROOT, q);
+      if (MOTIFS_GITIGNORE.some((m) => m.test(e.name))) continue;
+      const t = fs.readFileSync(q, "utf8");
+      for (const bloc of BLOCS_RESERVES) {
+        const n = (t.match(new RegExp(bloc, "gi")) || []).length;
+        if (n) r.push({ niveau: "erreur", fiche: rel, champ: "source", terme: bloc, occurrences: n,
+          message: `bloc réservé à la version auteur « ${bloc} » ×${n} dans le dépôt public` });
+      }
+    }
+  };
+  parcourir(ROOT);
   return r;
 };
 

@@ -3,20 +3,22 @@
   "affinite": "eukosmia",
   "slug": "solon-tirel",
   "nom": "Solon Tirel",
-  "resume": "Conseiller et proviseur de l'Académie d'Aléthia, expert des frontières dimensionnelles : le premier à étudier Karn, et celui qui pourrait déjà en savoir plus qu'il ne le dit sur l'origine des Prémisses.",
+  "epigraphe": "Chaque personne a sa place sur l'échiquier de la Trame, mais pour contrôler le jeu, il faut en comprendre le fonctionnement.",
+  "resume": "Plus jeune Conseiller de l'histoire d'Aléthia, Solon Tirel dirige l'Académie et siège au Grand Conseil, à Kashimia, au nom de la province dédiée à la science et à la recherche globale. Personne ne sait vraiment d'où il vient ; la théorie la plus répandue est qu'il est né dans une famille paysanne et que son talent et son sort lui ont permis de s'élever si vite. La seule personne qu'il semble connaître depuis plus longtemps que les autres est Draken, et les deux hommes se respectent beaucoup. Expert des sorts, il est le premier à avoir étudié Karn après son invocation accidentelle. Il connaît l'existence des Prémisses et ne la révèle pas au reste du Conseil pour le moment. Il a déduit que Maeve est toujours en vie : il n'y a pas de nouvelle Égide d'Aelion et il sait que Maeve n'a pas été tuée directement. Il rend service à tous, mais personne ne sait ce qu'il se passe dans sa tête, ni l'ampleur de ses objectifs.",
   "fiche": {
+    "Âge": "43 ans",
+    "Taille": "1,75 m",
+    "Apparence": "silhouette sobre, cheveux châtains courts, yeux gris, sourire facile ; tenue de proviseur impeccable, tasse de thé toujours à portée.",
+    "Fun fact": "il boit le même thé du matin au soir en disant que le goût change agréablement et que le réchauffer avec sa magie enlève du goût",
     "Statut": "Conseiller d'Aléthia, proviseur de l'Académie d'Aléthia et plus jeune Conseiller de l'histoire de la province",
     "Origine": "Aléthia",
-    "Affiliation": "Grand Conseil (siège : Kashimia), Académie d'Aléthia",
-    "Âge": "34 ans [PROPOSÉ]",
-    "Taille": "1,75 m [PROPOSÉ]",
-    "Apparence": "[à définir]",
+    "Affiliation": "Grand Conseil, Académie d'Aléthia",
     "Spécialité": "théorie magique pure, étude des phénomènes magiques et de la mise en commun des sorts",
-    "Fun fact": "il boit le même thé du matin au soir en disant que le goût change agréablement et que le réchauffer avec sa magie enlève du goût [PROPOSÉ]",
-    "Personnalité": "Poursuit l'obsession d'une vie : comprendre la nature profonde de la Trame et, à travers elle, de l'existence. Il manœuvre les gens comme des pièces, toujours plusieurs coups d'avance, et sourit en sacrifiant un pion. Sa chaleur n'est pas un masque, mais elle n'est pas gratuite : chez lui, affection et intérêt peuvent se superposer."
+    "Personnalité": "Poursuit l'obsession d'une vie : comprendre la nature profonde de la Trame et, à travers elle, de l'existence. Il manœuvre les gens comme des pièces, toujours plusieurs coups d'avance, et sourit en sacrifiant un pion. Sa chaleur n'est pas un masque, mais elle n'est pas gratuite : chez lui, affection et intérêt peuvent se superposer.",
+    "Liens": "Karn (premier à l'avoir étudié) · Magnolia Bloodraven (étudiante, figure paternelle) · Draken (maître d'armes de l'Académie) · le Grand Conseil"
   },
   "paragraphes": [
-    "Plus jeune Conseiller de l'histoire d'Aléthia, Solon Tirel dirige l'Académie et siège au Grand Conseil, à Kashimia, au nom de la province dédiée à la science et à la recherche globale. Expert des sorts, il est le premier à avoir étudié Karn après son invocation accidentelle. Il connaît l'existence des Prémisses et ne la révèle pas au reste du Conseil pour le moment. Grâce à son pouvoir, il sait aussi que Maeve est toujours en vie, ce qui explique l'absence d'Égide d'Aelion. Il rend service à tous, mais personne ne sait ce qu'il se passe dans sa tête."
+    "Plus jeune Conseiller de l'histoire d'Aléthia, Solon Tirel dirige l'Académie et siège au Grand Conseil, à Kashimia, au nom de la province dédiée à la science et à la recherche globale. Personne ne sait vraiment d'où il vient ; la théorie la plus répandue est qu'il est né dans une famille paysanne et que son talent et son sort lui ont permis de s'élever si vite. La seule personne qu'il semble connaître depuis plus longtemps que les autres est Draken, et les deux hommes se respectent beaucoup. Expert des sorts, il est le premier à avoir étudié Karn après son invocation accidentelle. Il connaît l'existence des Prémisses et ne la révèle pas au reste du Conseil pour le moment. Il a déduit que Maeve est toujours en vie : il n'y a pas de nouvelle Égide d'Aelion et il sait que Maeve n'a pas été tuée directement. Il rend service à tous, mais personne ne sait ce qu'il se passe dans sa tête, ni l'ampleur de ses objectifs."
   ],
   "liens": [
     "alethia",
@@ -32,29 +34,76 @@
     "invocation-de-karn",
     "entretissage"
   ],
+  "stats": {
+    "force": 40,
+    "vitesse": 40,
+    "agilite": 35,
+    "resistance": 40,
+    "endurance": 50,
+    "connaissances": 85,
+    "intelligence": 95,
+    "precision": 90,
+    "puissance": 75
+  },
+  "statsNote": "Force, Vitesse et Résistance à 40 (au-dessus de 30) : amplification de son Étoffe et entraînement.",
   "pouvoirs": [
     {
-      "nom": "Magie basique et magie avancée",
-      "description": "Il maîtrise la magie usuelle comme les formes les plus poussées, dont la téléportation.",
-      "controle": 80
+      "nom": "Magie basique",
+      "controle": 90,
+      "definition": "magie-basique"
+    },
+    {
+      "nom": "Magie avancée",
+      "controle": 85,
+      "definition": "magie-avancee",
+      "details": [
+        {
+          "label": "Mécanique",
+          "texte": "il maîtrise la magie usuelle comme les formes les plus poussées, dont la téléportation."
+        },
+        {
+          "label": "Téléportation, distance",
+          "texte": "quelques kilomètres par saut vers un lieu qu'il connaît, plus loin par sauts successifs ou via une balise."
+        },
+        {
+          "label": "Téléportation, coût",
+          "texte": "Étoffe et fatigue proportionnelles à la distance et à l'espace transporté ou au nombre de personnes."
+        },
+        {
+          "label": "Conditions et limites",
+          "texte": "destination connue et dégagée."
+        }
+      ]
     },
     {
       "nom": "Insufflation de conscience",
-      "description": "Via son Étoffe, Solon projette sa conscience dans le corps d'un être vivant. Une fois installé, il perçoit la mémoire de son hôte et accède à ses secrets, mais sans aucune prise sur le corps qu'il occupe : il assiste à la vie de son hôte comme un passager clandestin.",
       "controle": 85,
-      "cout": "le sort utilise son Étoffe en continu",
-      "conditions": "la cible doit être proche de lui ; la victime n'en a pas conscience, sauf les Égides, dont le dieu s'en aperçoit",
-      "distance": "[à définir]",
-      "duree": "[à définir]",
-      "limites": "tant que sa conscience est absente, son propre corps fonctionne seul, animé par sa mémoire musculaire : il se déplace, réagit et répond par simples réflexes, sans conscience véritable de ce qu'il fait"
+      "details": [
+        {
+          "label": "Mécanique",
+          "texte": "via son Étoffe, Solon projette sa conscience dans le corps d'un être vivant. Une fois installé, il perçoit la mémoire de son hôte et accède à ses secrets, mais sans aucune prise sur le corps qu'il occupe."
+        },
+        {
+          "label": "Coût",
+          "texte": "le sort utilise son Étoffe en continu."
+        },
+        {
+          "label": "Distance",
+          "texte": "à portée de vue, une dizaine de mètres au lancement ; une fois installé, il reste lié à l'hôte à toute distance tant que le sort dure."
+        },
+        {
+          "label": "Durée",
+          "texte": "quelques heures ; jusqu'à une journée au prix d'un épuisement sévère."
+        },
+        {
+          "label": "Conditions",
+          "texte": "la victime n'en a pas conscience, sauf les Égides, dont le dieu s'en aperçoit."
+        },
+        {
+          "label": "Limites",
+          "texte": "tant que sa conscience est absente, son propre corps fonctionne seul, animé par sa mémoire musculaire : il se déplace, réagit et répond par simples réflexes, sans conscience véritable de ce qu'il fait."
+        }
+      ]
     }
-  ],
-  "stats": {
-    "force": 25,
-    "vitesse": 30,
-    "intelligence": 95,
-    "endurance": 30,
-    "puissance": 75,
-    "precision": 85
-  }
+  ]
 }

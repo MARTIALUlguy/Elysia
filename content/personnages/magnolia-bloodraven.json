@@ -3,21 +3,22 @@
   "affinite": "eukosmia",
   "slug": "magnolia-bloodraven",
   "nom": "Magnolia Bloodraven",
-  "resume": "Étudiante de l'Académie d'Aléthia : un fragment du pouvoir de Maeve, logé dans son Étoffe à sa naissance, rend sa magie immense mais incontrôlable. [PROPOSÉ]",
+  "epigraphe": "Je montrerai à tous ! Je serai la meilleure Bloodraven de l'histoire !",
+  "resume": "Magnolia est la fille aînée de la famille de mages Bloodraven. Étudiante de l'Académie d'Aléthia, elle a les yeux et les cheveux d'ambre. À sa naissance, une part du pouvoir de Maeve, envoyée depuis le Voile, s'est logée dans son Étoffe et a modifié son âme : une impureté unique qui rend sa magie immense et incontrôlable. Depuis sa naissance, ses parents investissent beaucoup pour développer son potentiel avec des cours sur la magie et la politique, mais elle n'a jamais réussi à montrer de réels talents. Ses parents ont fini par abandonner l'idée et ont reporté leurs espoirs sur sa petite sœur, pour en faire l'héritière. Sa petite sœur tient à elle, même si elle ne peut pas la voir souvent, et c'est elle qui lui a offert Caleus. À 12 ans, Solon vient au domaine Bloodraven et convainc les parents de Magnolia de la laisser venir étudier à l'Académie sous sa supervision. Depuis, elle étudie et Solon est devenu une figure paternelle pour elle, lui montrant une gentillesse et un investissement bien plus grands que ses parents. Plusieurs années plus tard, elle tente un sort de lien de contrat avec son chat Caleus, pour se rapprocher de lui ou l'utiliser comme catalyseur de ses pouvoirs. Le sort échoue avec Caleus et tire à la place Karn des Prémisses. Le lien qui les unit est le résidu du lien divin de Maeve et d'Yvain. Elle essaie d'aider Karn, se sentant coupable de l'avoir attiré sans son consentement, et en profite pour apprendre à maîtriser ses pouvoirs grâce au lien.",
   "fiche": {
-    "Statut": "étudiante à l'Académie d'Aléthia (plus de surnom)",
-    "Origine": "Aléthia",
+    "Âge": "18 ans",
+    "Taille": "1,63 m",
+    "Apparence": "jeune fille élégante aux yeux et cheveux d'ambre. Cheveux longs, dos droit. Tenue : uniforme de l'Académie (chemise, pantalon et grande veste bleue) avec des ornements d'argent, le tout toujours impeccable.",
+    "Fun fact": "elle raconte ses journées à Caleus, son chat, et lui parle de tout. Lui parler l'aide à mieux comprendre certaines théories, même s'il ne comprend rien.",
+    "Statut": "étudiante à l'Académie d'Aléthia",
+    "Origine": "Hansemar",
     "Affiliation": "famille aristocratique Bloodraven et Académie d'Aléthia",
-    "Âge": "17 ans [PROPOSÉ, cohérent avec le wiki]",
-    "Taille": "1,63 m [PROPOSÉ]",
-    "Apparence": "jeune fille aux yeux et cheveux d'ambre",
-    "Spécialité": "[à définir]",
-    "Fun fact": "elle raconte ses journées à Caleus, son chat, et lui parle de tout [PROPOSÉ]",
-    "Lien singulier": "lien entre son âme et le corps de Karn",
-    "Personnalité": "Fière et droite, d'une noblesse naturelle sans morgue : une carapace entretenue avec soin. Dessous, une faille : elle sent en elle un potentiel immense qu'elle n'arrive pas à utiliser, et chaque échec de maîtrise lui souffle qu'elle n'en sera jamais digne. Elle étudie pour prouver sa valeur plus que par soif de savoir."
+    "Spécialité": "sorts de lien et théorie magique appliquée (elle étudie pour comprendre sa propre Étoffe)",
+    "Personnalité": "Fière et droite, d'une noblesse naturelle sans morgue : une carapace entretenue avec soin. Dessous, une faille : tout le monde sent en elle un potentiel immense qu'elle n'arrive pas à utiliser, et chaque échec de maîtrise lui souffle qu'elle n'en sera jamais digne. Elle étudie pour prouver sa valeur plus que par soif de savoir.",
+    "Liens": "Karn (lien : son âme est liée au corps de Karn) · Maeve (le fragment de pouvoir dans son Étoffe) · Solon Tirel (figure paternelle) · Caleus (son chat, réconfort ; le sort de lien tenté avec lui a échoué, ils ne sont pas liés) · famille Bloodraven (ses parents, vivants, et sa petite sœur, héritière, qui lui a offert Caleus)"
   },
   "paragraphes": [
-    "Héritière de la famille de mages Bloodraven, étudiante de l'Académie d'Aléthia, aux yeux et cheveux d'ambre. À sa naissance, une part du pouvoir de Maeve, envoyée depuis le Voile, s'est logée dans son Étoffe et a modifié son âme : une impureté unique qui rend sa magie immense et incontrôlable. Elle tente un sort de lien (contrat) avec son chat Caleus, pour se rapprocher de lui ou l'utiliser comme catalyseur de ses pouvoirs. Le sort échoue avec Caleus et tire à la place Karn d'Élysia, corps et âme. Le lien qui les unit est le résidu du lien divin de Maeve et d'Yvain."
+    "Magnolia est la fille aînée de la famille de mages Bloodraven. Étudiante de l'Académie d'Aléthia, elle a les yeux et les cheveux d'ambre. À sa naissance, une part du pouvoir de Maeve, envoyée depuis le Voile, s'est logée dans son Étoffe et a modifié son âme : une impureté unique qui rend sa magie immense et incontrôlable. Depuis sa naissance, ses parents investissent beaucoup pour développer son potentiel avec des cours sur la magie et la politique, mais elle n'a jamais réussi à montrer de réels talents. Ses parents ont fini par abandonner l'idée et ont reporté leurs espoirs sur sa petite sœur, pour en faire l'héritière. Sa petite sœur tient à elle, même si elle ne peut pas la voir souvent, et c'est elle qui lui a offert Caleus. À 12 ans, Solon vient au domaine Bloodraven et convainc les parents de Magnolia de la laisser venir étudier à l'Académie sous sa supervision. Depuis, elle étudie et Solon est devenu une figure paternelle pour elle, lui montrant une gentillesse et un investissement bien plus grands que ses parents. Plusieurs années plus tard, elle tente un sort de lien de contrat avec son chat Caleus, pour se rapprocher de lui ou l'utiliser comme catalyseur de ses pouvoirs. Le sort échoue avec Caleus et tire à la place Karn des Prémisses. Le lien qui les unit est le résidu du lien divin de Maeve et d'Yvain. Elle essaie d'aider Karn, se sentant coupable de l'avoir attiré sans son consentement, et en profite pour apprendre à maîtriser ses pouvoirs grâce au lien."
   ],
   "liens": [
     "karn",
@@ -33,28 +34,57 @@
     "entretissage",
     "damian"
   ],
+  "stats": {
+    "force": 23,
+    "vitesse": 32,
+    "agilite": 40,
+    "resistance": 25,
+    "endurance": 25,
+    "connaissances": 55,
+    "intelligence": 50,
+    "precision": 35,
+    "puissance": 90
+  },
   "pouvoirs": [
     {
       "nom": "Magie basique",
-      "description": "[à définir]",
-      "controle": 10
+      "controle": 8,
+      "definition": "magie-basique",
+      "note": "Dès qu'elle force, le fragment de Maeve interfère et le résultat devient imprévisible."
     },
     {
       "nom": "Étoffe marquée par une lisière étrangère",
-      "description": "Un fragment du pouvoir de Maeve, entré dans son Étoffe à sa naissance, a modifié son âme. Impureté unique, source d'une magie immense mais incontrôlable.",
-      "controle": 1
-    },
-    {
-      "nom": "Évolution prévue (à ne pas dévoiler dans la version lecteur)",
-      "description": "Au début du récit, elle ne peut pas utiliser l'Anankrithe. Après la stabilisation liée à son évolution, elle pourra matérialiser de l'Anankrithe à volonté, même à distance."
+      "controle": 1,
+      "details": [
+        {
+          "label": "Mécanique",
+          "texte": "un fragment du pouvoir de Maeve, entré dans son Étoffe à sa naissance, a modifié son âme. Impureté unique, source d'une magie immense mais incontrôlable."
+        },
+        {
+          "label": "Déclenchement",
+          "texte": "émotions fortes (peur, colère, honte d'échouer) ou effort de maîtrise forcé, parfois sans cause apparente."
+        },
+        {
+          "label": "Effet",
+          "texte": "décharge de magie brute, bien au-delà de ce qu'elle visait. Elle ne choisit ni l'ampleur ni la forme. Effet signature : la matière en contact avec elle est légèrement modifiée (texture, couleur, densité, température ou brillance, selon les cas)."
+        },
+        {
+          "label": "Coût",
+          "texte": "épuisement rapide, étourdissements ; plus la décharge est grande, plus la fatigue est forte."
+        },
+        {
+          "label": "Durée et distance",
+          "texte": "instantanée, autour d'elle sur quelques mètres."
+        },
+        {
+          "label": "Limites",
+          "texte": "elle ne peut ni empêcher ni doser la décharge. Quand elle utilise son Étoffe pour lancer des sorts, son sang devient doré au lieu de rouge, ce qui la fait grandement souffrir."
+        },
+        {
+          "label": "Contournement",
+          "texte": "l'Anankrithe bloque la magie, mais une déflagration extrêmement forte peut la traverser, donc une décharge de Magnolia peut en faire partie."
+        }
+      ]
     }
-  ],
-  "stats": {
-    "force": 25,
-    "vitesse": 35,
-    "intelligence": 67,
-    "endurance": 35,
-    "puissance": 90,
-    "precision": 15
-  }
+  ]
 }

@@ -46,8 +46,10 @@ export default function PouvoirsGrid({ pouvoirs, pouvoirFiche }: PouvoirsGridPro
           className="card rounded-sm p-6 transition-all duration-200 hover:shadow-lg"
         >
           <h3 className="font-display text-xl text-ink mb-3">{pouvoir.nom}</h3>
-          
-          <p className="text-ink-muted leading-relaxed mb-4">{pouvoir.description}</p>
+
+          {pouvoir.description && (
+            <p className="text-ink-muted leading-relaxed mb-4">{pouvoir.description}</p>
+          )}
 
           {/* Informations supplémentaires */}
           <div className="space-y-2 text-sm">

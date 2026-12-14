@@ -17,14 +17,27 @@ const getStatColor = (value: number) => {
 const STAT_LABELS: Record<keyof Stats, string> = {
   force: "Force",
   vitesse: "Vitesse",
-  intelligence: "Intelligence",
+  agilite: "Agilité",
+  resistance: "Résistance",
   endurance: "Endurance",
-  puissance: "Puissance",
+  connaissances: "Connaissances",
+  intelligence: "Intelligence",
   precision: "Précision",
+  puissance: "Puissance",
 };
 
-// Ordre d'affichage des donuts
-const STAT_ORDER: (keyof Stats)[] = ["force", "vitesse", "intelligence", "endurance", "puissance", "precision"];
+// Ordre canonique des stats ; seules celles présentes dans l'objet sont affichées.
+const STAT_ORDER: (keyof Stats)[] = [
+  "force",
+  "vitesse",
+  "agilite",
+  "resistance",
+  "endurance",
+  "connaissances",
+  "intelligence",
+  "precision",
+  "puissance",
+];
 
 export default function StatsBlock({ stats }: StatsBlockProps) {
   if (!stats) {
@@ -35,6 +48,9 @@ export default function StatsBlock({ stats }: StatsBlockProps) {
     );
   }
 
+  // Seules les stats présentes dans l'objet sont affichées (9 pour les fiches validées, 6 sinon).
+  const ordre = STAT_ORDER.filter((k) => typeof stats[k] === "number");
+
   // Normaliser les valeurs à 0-1 pour le SVG (échelle 0-100)
   const getStrokeOffset = (value: number) => {
     const normalized = value / 100; // Convertir 0-100 à 0-1
@@ -42,11 +58,11 @@ export default function StatsBlock({ stats }: StatsBlockProps) {
     return circumference - normalized * circumference;
   };
 
-  // Coordonnées pour le radar chart (6 axes)
-  const radarPoints = STAT_ORDER.map((statKey, index) => {
-    const value = stats[statKey];
+  // Coordonnées pour le radar chart (un axe par stat présente)
+  const radarPoints = ordre.map((statKey, index) => {
+    const value = stats[statKey] ?? 0;
     const normalized = value / 100; // 0-1
-    const angle = (index * Math.PI) / 3 - Math.PI / 2; // -90° offset pour commencer en haut
+    const angle = (index * 2 * Math.PI) / ordre.length - Math.PI / 2; // -90° offset pour commencer en haut
     const radius = 100 * normalized;
     return {
       x: 150 + radius * Math.cos(angle),
@@ -72,8 +88,8 @@ export default function StatsBlock({ stats }: StatsBlockProps) {
     <div className="space-y-8">
       {/* Donuts SVG */}
       <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
-        {STAT_ORDER.map((statKey) => {
-          const value = stats[statKey];
+        {ordre.map((statKey) => {
+          const value = stats[statKey] ?? 0;
           const label = STAT_LABELS[statKey];
           const color = getStatColor(value);
           const circumference = 2 * Math.PI * 40;
@@ -147,8 +163,8 @@ export default function StatsBlock({ stats }: StatsBlockProps) {
             ))}
 
             {/* Axes */}
-            {STAT_ORDER.map((statKey, index) => {
-              const angle = (index * Math.PI) / 3 - Math.PI / 2;
+            {ordre.map((statKey, index) => {
+              const angle = (index * 2 * Math.PI) / ordre.length - Math.PI / 2;
               const label = STAT_LABELS[statKey];
               return (
                 <g key={`axis-${statKey}`}>
@@ -187,7 +203,7 @@ export default function StatsBlock({ stats }: StatsBlockProps) {
 
             {/* Points du polygone */}
             {radarPoints.map((point, index) => {
-              const value = stats[STAT_ORDER[index]];
+              const value = stats[ordre[index]] ?? 0;
               return (
                 <circle
                   key={`point-${index}`}

@@ -3,20 +3,22 @@
   "affinite": "entre-deux",
   "slug": "maeve",
   "nom": "Maeve",
-  "resume": "Ancienne Égide d'Aelion, scellée dans le Voile depuis 400 ans (temps d'Eukosmia) ; l'histoire collective la dit morte pendant la confrontation, ce qui est faux. [PROPOSÉ]",
+  "epigraphe": "On m'a privée de ma liberté, on m'a privée de mon amour, et maintenant on veut me priver de mon existence.",
+  "resume": "Choisie à 12 ans pour devenir l'Égide d'Aelion, dieu de la matière, Maeve incarne une part de son pouvoir divin pendant 23 ans, sous la surveillance constante du Grand Conseil et des dieux. Aimée d'Yvain depuis l'enfance, elle crée avec son aide l'Anankrithe, puis conçoit avec lui l'accès à un espace entre les dimensions, hors de ce monde : les Prémisses. L'ancienne Égide de Vaereth, avec qui elle était amie, y célèbre leur union. Ce mariage mélange leurs âmes et leurs Étoffes et les soustrait au contrôle d'Aelion : c'est la transgression. Pendant plusieurs mois, tout va pour le mieux, jusqu'à ce que son lien avec Yvain l'empêche d'accomplir une cérémonie. La transgression est révélée, ce qui entraîne une altercation entre le Grand Conseil et les Égides d'un côté, Maeve et Yvain de l'autre. Pour les affronter, les dieux prennent possession des Égides avec l'aide des Conseillers. Maeve est scellée dans le Voile à 35 ans, pendant qu'Yvain est exilé aléatoirement à Élysia. Elle y lutte depuis 400 ans pour ne pas être corrompue et envoie une part de son pouvoir vers Eukosmia, où elle se loge dans l'Étoffe de Magnolia à sa naissance, sans savoir ce qu'elle est devenue.",
   "fiche": {
-    "Statut": "ancienne Égide d'Aelion, scellée dans le Voile depuis 400 ans (temps d'Eukosmia) ; l'histoire collective la dit morte pendant la confrontation, ce qui est faux",
+    "Âge": "435 ans (35 ans + 400 ans de Voile), apparence figée à 35 ans depuis son scellement",
+    "Taille": "1,65 m",
+    "Apparence": "femme d'environ 35 ans, mince, cheveux longs et en désordre, regard vif et un peu absent, mains qui gardent le geste de celle qui touche la pierre. Yeux et cheveux ambrés. Tenue : longue robe rouge avec beaucoup d'ornements en or.",
+    "Fun fact": "elle collectionne depuis l'enfance les pierres en fonction de leurs textures et de leur aspect",
+    "Statut": "Égide d'Aelion, scellée dans le Voile depuis 400 ans (temps d'Eukosmia), pouvoirs d'Égide partiellement perdus ; l'histoire collective la dit morte pendant la confrontation, ce qui est faux",
     "Origine": "Amadrys",
     "Affiliation": "cercle des Égides (Aelion)",
-    "Âge": "435 ans (35 ans + 400 ans de Voile), apparence figée à 35 ans depuis son scellement",
-    "Taille": "1,68 m [PROPOSÉ]",
-    "Apparence": "femme d'environ 35 ans [reste à définir]",
-    "Spécialité": "[à définir]",
-    "Fun fact": "elle collectionne depuis l'enfance les pierres aux textures inédites [PROPOSÉ]",
-    "Personnalité": "Curieuse sans limite, elle explore tout ce qui l'attire et suit ses impulsions en veillant à ne jamais nuire à autrui. Durant son service d'Égide, elle masquait cette nature libre derrière la retenue ; la solitude du Voile a fait resurgir l'enfant qu'elle avait enterrée, sans retenue : lumineuse, imprévisible, inquiétante."
+    "Spécialité": "création de matière et conception d'espaces (Anankrithe, Prémisses)",
+    "Personnalité": "Curieuse sans limite, elle explore tout ce qui l'attire et suit ses impulsions en veillant à ne jamais nuire à autrui. Durant son service d'Égide, elle masquait cette nature libre derrière la retenue ; la solitude du Voile a fait resurgir l'enfant qu'elle avait enterrée, sans retenue : lumineuse, imprévisible, inquiétante.",
+    "Liens": "Yvain (époux) · l'ancienne Égide de Vaereth (a célébré leur union) · Karn (relié à elle par les Prémisses et l'Astralithe) · Magnolia (fragment de son pouvoir dans son Étoffe) · Aelion (le dieu qu'elle servait, qui ne peut plus la posséder)"
   },
   "paragraphes": [
-    "Choisie à 12 ans pour devenir l'Égide d'Aelion, dieu de la matière, Maeve incarne une part de son pouvoir divin pendant 23 ans, sous la surveillance constante du Grand Conseil et des dieux. Aimée d'Yvain depuis l'enfance, elle crée avec un peu de son aide théorique l'Anankrithe, une matière qui bloque la magie et la magie divine, puis conçoit avec lui l'accès à un espace entre les dimensions, hors de ce monde : les Prémisses. L'ancienne Égide de Vaereth y célèbre leur union. Ce mariage mélange leurs âmes et leurs Étoffes et les soustrait au contrôle d'Aelion : c'est la transgression. Pour les affronter, Yvain et elle, les dieux prennent possession des Égides de Vaereth et d'Ithariel (cette dernière meurt de ses blessures) avec l'aide des Conseillers encore en vie. Maeve est scellée dans le Voile à 35 ans, Yvain est exilé à Élysia. Elle y lutte depuis 400 ans pour ne pas être corrompue et envoie une part de son pouvoir vers Eukosmia, où elle se loge dans l'Étoffe de Magnolia à sa naissance. Elle ignore ce qu'elle est devenue."
+    "Choisie à 12 ans pour devenir l'Égide d'Aelion, dieu de la matière, Maeve incarne une part de son pouvoir divin pendant 23 ans, sous la surveillance constante du Grand Conseil et des dieux. Aimée d'Yvain depuis l'enfance, elle crée avec son aide l'Anankrithe, puis conçoit avec lui l'accès à un espace entre les dimensions, hors de ce monde : les Prémisses. L'ancienne Égide de Vaereth, avec qui elle était amie, y célèbre leur union. Ce mariage mélange leurs âmes et leurs Étoffes et les soustrait au contrôle d'Aelion : c'est la transgression. Pendant plusieurs mois, tout va pour le mieux, jusqu'à ce que son lien avec Yvain l'empêche d'accomplir une cérémonie. La transgression est révélée, ce qui entraîne une altercation entre le Grand Conseil et les Égides d'un côté, Maeve et Yvain de l'autre. Pour les affronter, les dieux prennent possession des Égides avec l'aide des Conseillers. Maeve est scellée dans le Voile à 35 ans, pendant qu'Yvain est exilé aléatoirement à Élysia. Elle y lutte depuis 400 ans pour ne pas être corrompue et envoie une part de son pouvoir vers Eukosmia, où elle se loge dans l'Étoffe de Magnolia à sa naissance, sans savoir ce qu'elle est devenue."
   ],
   "liens": [
     "aelion",
@@ -37,24 +39,62 @@
     "grand-conseil",
     "vaereth"
   ],
+  "stats": {
+    "force": 55,
+    "vitesse": 57,
+    "agilite": 65,
+    "resistance": 75,
+    "endurance": 75,
+    "connaissances": 95,
+    "intelligence": 70,
+    "precision": 80,
+    "puissance": 97
+  },
+  "statsNote": "Force et Vitesse sont sous la base d'Égide (65) : conséquence du mariage, qui lui a retiré une partie de ses pouvoirs d'Égide.",
   "pouvoirs": [
     {
       "nom": "Magie basique",
-      "description": "[à définir]"
+      "controle": 95,
+      "definition": "magie-basique"
     },
     {
-      "nom": "Création et manipulation de la matière (Anankrithe comprise)",
-      "description": "Pouvoir donné par Aelion mais aussi à elle, logé dans son Étoffe. Depuis le Voile, elle concentre une partie de son pouvoir pour l'envoyer vers Eukosmia. Elle a créé l'Anankrithe (avec un peu d'aide théorique d'Yvain), une matière qui bloque la magie et la magie divine.",
+      "nom": "Magie avancée",
+      "controle": 85,
+      "definition": "magie-avancee"
+    },
+    {
+      "nom": "Création et manipulation de la matière (Anankrithe comprise, pouvoir d'Aelion)",
       "controle": 95,
-      "limites": "son Étoffe est très vaste, mais ses sorts lui coûtent beaucoup"
+      "details": [
+        {
+          "label": "Mécanique",
+          "texte": "pouvoir donné par Aelion mais aussi à elle, logé dans son Étoffe. Elle crée de la matière ou remodèle la matière existante. Elle a créé l'Anankrithe (avec un peu d'aide d'Yvain), une matière qui bloque la magie humaine et divine. Cela lui permet d'avoir un grand contrôle sur les Prémisses ainsi qu'un accès à volonté."
+        },
+        {
+          "label": "Coût",
+          "texte": "son Étoffe est très vaste, mais ses sorts lui coûtent beaucoup. Le coût croît avec la taille et la complexité : modeler coûte peu, créer de rien coûte beaucoup, une structure épaisse d'Anankrithe coûte le plus. Cependant, du fait de sa nature d'Égide, elle a rarement à s'en préoccuper."
+        },
+        {
+          "label": "Durée",
+          "texte": "ce qu'elle crée reste en place sans entretien. L'Anankrithe est permanente."
+        },
+        {
+          "label": "Distance",
+          "texte": "à portée de vue, quelques dizaines de mètres à l'intérieur du Voile."
+        },
+        {
+          "label": "Conditions",
+          "texte": "concentration et intention claire pour des résultats optimaux. Si elle est en mouvement, il lui faut un peu plus d'une seconde."
+        },
+        {
+          "label": "Limites",
+          "texte": "depuis le mariage, son Étoffe est liée à celle d'Yvain, ce qui fait qu'elle n'a plus tout accès à ses pouvoirs d'Égide. Le Voile ne lui permet pas de créer un portail suffisamment grand tout en maintenant la barrière qui le repousse : elle ne peut envoyer qu'un fragment."
+        },
+        {
+          "label": "Contournement",
+          "texte": "une structure fine ne protège presque rien, une déflagration de magie extrêmement forte traverse l'Anankrithe."
+        }
+      ]
     }
-  ],
-  "stats": {
-    "force": 55,
-    "vitesse": 60,
-    "intelligence": 75,
-    "endurance": 70,
-    "puissance": 90,
-    "precision": 75
-  }
+  ]
 }

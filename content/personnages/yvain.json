@@ -3,21 +3,22 @@
   "affinite": "elysia",
   "slug": "yvain",
   "nom": "Yvain",
-  "resume": "Mortel aimé de Maeve, exilé après leur transgression dans la dimension devenue Élysia, où il créa l'Astralithe en y infusant toute sa magie et son âme à la fin de sa vie.",
+  "epigraphe": "Personne, ni homme ni dieu, ne m'empêchera de la garder à mes côtés.",
+  "resume": "Mortel d'Amadrys, Yvain aime Maeve depuis l'enfance, bien avant qu'elle ne devienne Égide d'Aelion. Quand elle doit entrer au service d'Aelion à Kashimia, il la suit et entre à son service. Il conçoit plus tard avec elle l'Anankrithe ainsi que l'accès aux Prémisses, où l'ancienne Égide de Vaereth célèbre leur union. Le mariage mélange leurs âmes et leurs Étoffes et fait de lui un pseudo-Égide hors de portée d'Aelion. Après la transgression et le combat qui s'ensuit, Maeve est scellée dans le Voile alors que lui est exilé à Élysia, où il parcourt le monde pour trouver un moyen de retrouver Maeve et de la rejoindre. Il y crée et laisse un peu partout l'Astralithe, déclinaison de l'Anankrithe de Maeve. À la fin de sa vie, il y infuse toute sa magie. Son corps meurt et devient un gros gisement d'Astralithe, alors qu'il a réussi à envoyer son âme dans les Prémisses, où elle demeure sans corps : la Trame n'étant pas connectée aux Prémisses, elle ne retourne pas à la Trame. Il ressuscite plus tard Karn, mort face à Kallista alors qu'il se trouvait dans les Prémisses, grâce à son lien avec l'Astralithe que porte Karn, qui sert de relais, le lieu rendant en grande partie ce retour possible, et le renvoie à Élysia. Il ne peut pas faire la même chose avec Kallista, dont il se contente d'observer l'âme.",
   "fiche": {
-    "Statut": "pseudo-Égide (mortel, décédé) ; époux de Maeve ; créateur de l'Astralithe ; son corps est devenu un gisement d'Astralithe sur Élysia à sa mort ; son âme demeure sans corps dans les Prémisses, d'où elle ne retourne pas à la Trame (non connectée aux Prémisses) [PROPOSÉ pour « pseudo-Égide » comme libellé]",
+    "Âge": "décédé à environ 70 ans (35 ans au bannissement)",
+    "Taille": "1,75 m",
+    "Apparence": "plutôt mince, yeux et cheveux bruns, mains légèrement abîmées, regard posé. À la fin de sa vie : cheveux gris et traits creusés par l'exil. Tenue conventionnelle de l'assistance des Égides (longue cape, chemise et pantalon, tout rouge avec des ornements or et argent).",
+    "Fun fact": "il gardait toujours une pierre plate dans sa poche et ne résistait jamais à une eau calme, le ricochet était son duel d'enfance favori avec Maeve",
+    "Statut": "pseudo-Égide (mortel, décédé), exilé à Élysia ; époux de Maeve ; créateur de l'Astralithe ; son corps est devenu un gisement d'Astralithe sur Élysia à sa mort ; son âme demeure sans corps dans les Prémisses, d'où elle ne retourne pas à la Trame (non connectée aux Prémisses)",
     "Origine": "Amadrys",
     "Affiliation": "culte d'Aelion",
-    "Exil": "Élysia",
-    "Âge": "décédé à environ 70 ans (35 ans au bannissement, comme Maeve)",
-    "Taille": "1,76 m [PROPOSÉ]",
-    "Apparence": "[à définir]",
-    "Spécialité": "[à définir]",
-    "Fun fact": "il gardait toujours une pierre plate dans sa poche et ne résistait jamais à une eau calme, le ricochet était son duel d'enfance favori avec Maeve [PROPOSÉ]",
-    "Personnalité": "Réfléchi plus qu'insouciant, il pèse chaque risque avant d'agir, mais une fois sa décision prise, il s'y tient avec une obstination douce et inflexible. Profondément attaché aux siens, il ne se ménage jamais pour défendre ce qui compte, et garde toute sa combativité face à l'adversité."
+    "Spécialité": "expérimentation méthodique (matière, Astralithe, Prémisses)",
+    "Personnalité": "Réfléchi plus qu'insouciant, il pèse chaque risque avant d'agir, mais une fois sa décision prise, il s'y tient avec une obstination douce et inflexible. Profondément attaché aux siens et à Maeve, il ne se ménage jamais pour défendre ce qui compte pour lui.",
+    "Liens": "Maeve (épouse, aimée depuis l'enfance) · l'ancienne Égide de Vaereth (a célébré leur union) · Karn (héritier involontaire de son empreinte, son corps a été ressuscité par Yvain)"
   },
   "paragraphes": [
-    "Mortel d'Amadrys, Yvain aime Maeve depuis l'enfance, bien avant qu'elle ne devienne Égide d'Aelion. Il conçoit avec elle l'accès aux Prémisses, où l'ancienne Égide de Vaereth célèbre leur union. Le mariage mélange leurs âmes et leurs Étoffes et fait de lui un pseudo-Égide hors de portée d'Aelion. Maeve est scellée dans le Voile, lui est exilé à Élysia, où il parcourt le monde pour trouver un moyen de retrouver Maeve et de la rejoindre, laissant un peu partout l'Astralithe, déclinaison de l'Anankrithe de Maeve qu'il a créée. À la fin de sa vie, il y infuse toute sa magie. Son corps meurt et devient un gros gisement d'Astralithe, son âme gagne les Prémisses, où elle demeure sans corps : la Trame n'étant pas connectée aux Prémisses, elle ne retourne pas à la Trame. Il ressuscite plus tard Karn, mort face à Kallista, et le renvoie à Élysia."
+    "Mortel d'Amadrys, Yvain aime Maeve depuis l'enfance, bien avant qu'elle ne devienne Égide d'Aelion. Quand elle doit entrer au service d'Aelion à Kashimia, il la suit et entre à son service. Il conçoit plus tard avec elle l'Anankrithe ainsi que l'accès aux Prémisses, où l'ancienne Égide de Vaereth célèbre leur union. Le mariage mélange leurs âmes et leurs Étoffes et fait de lui un pseudo-Égide hors de portée d'Aelion. Après la transgression et le combat qui s'ensuit, Maeve est scellée dans le Voile alors que lui est exilé à Élysia, où il parcourt le monde pour trouver un moyen de retrouver Maeve et de la rejoindre. Il y crée et laisse un peu partout l'Astralithe, déclinaison de l'Anankrithe de Maeve. À la fin de sa vie, il y infuse toute sa magie. Son corps meurt et devient un gros gisement d'Astralithe, alors qu'il a réussi à envoyer son âme dans les Prémisses, où elle demeure sans corps : la Trame n'étant pas connectée aux Prémisses, elle ne retourne pas à la Trame. Il ressuscite plus tard Karn, mort face à Kallista alors qu'il se trouvait dans les Prémisses, grâce à son lien avec l'Astralithe que porte Karn, qui sert de relais, le lieu rendant en grande partie ce retour possible, et le renvoie à Élysia. Il ne peut pas faire la même chose avec Kallista, dont il se contente d'observer l'âme."
   ],
   "liens": [
     "maeve",
@@ -35,27 +36,59 @@
     "transgression-de-maeve",
     "vaereth"
   ],
+  "statsTitre": "à son apogée, mortel pseudo-Égide",
+  "stats": {
+    "force": 45,
+    "vitesse": 45,
+    "agilite": 45,
+    "resistance": 65,
+    "endurance": 65,
+    "connaissances": 90,
+    "intelligence": 80,
+    "precision": 85,
+    "puissance": 85
+  },
+  "statsNote": "Force, Vitesse et Agilité sont à la limite de l'entraînement humain (45). Résistance et Endurance sont à la base d'Égide (65), ce qui cadre avec son statut de pseudo-Égide.",
   "pouvoirs": [
     {
       "nom": "Magie basique",
-      "description": "[à définir]"
+      "controle": 80,
+      "definition": "magie-basique"
+    },
+    {
+      "nom": "Magie avancée",
+      "controle": 60,
+      "definition": "magie-avancee"
     },
     {
       "nom": "Création et manipulation de la matière",
-      "description": "Issue du mélange de son Étoffe et de celle de Maeve par le mariage. Il en a infusé la totalité dans l'Astralithe à la fin de sa vie. Il a créé l'Astralithe, déclinaison de l'Anankrithe de Maeve.",
-      "controle": 50
-    },
-    {
-      "nom": "Accès limité aux Prémisses",
-      "description": "De son vivant, il pouvait s'y rendre et les contrôler un peu. Aucun accès à la magie dimensionnelle."
+      "controle": 75,
+      "details": [
+        {
+          "label": "Mécanique",
+          "texte": "issue du mélange de son Étoffe et de celle de Maeve par le mariage. Il en a infusé la totalité dans l'Astralithe à la fin de sa vie. Il a créé l'Astralithe, déclinaison de l'Anankrithe de Maeve. Cela lui permet d'avoir un certain contrôle sur les Prémisses ainsi qu'un accès."
+        },
+        {
+          "label": "Coût",
+          "texte": "fatigue lourde dès qu'il crée de grandes quantités. Il ne possède pas des réserves aussi immenses que celles de Maeve."
+        },
+        {
+          "label": "Durée",
+          "texte": "ce qu'il crée dure. L'Astralithe est permanente et se diffuse."
+        },
+        {
+          "label": "Distance",
+          "texte": "une dizaine de mètres."
+        },
+        {
+          "label": "Conditions",
+          "texte": "concentration. Il procède par visualisation méthodique, une couche à la fois."
+        },
+        {
+          "label": "Limites",
+          "texte": "c'est un fragment de pouvoir qu'il ne maîtrise pas totalement, alors que ses gestes sont très précis."
+        }
+      ]
     }
-  ],
-  "stats": {
-    "force": 40,
-    "vitesse": 45,
-    "intelligence": 80,
-    "endurance": 50,
-    "puissance": 70,
-    "precision": 60
-  }
+  ]
 }

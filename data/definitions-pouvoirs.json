@@ -1,0 +1,10 @@
+{
+  "magie-basique": {
+    "titre": "Magie basique",
+    "texte": "magie utilitaire d'Eukosmia (allumer une flamme, chauffer ou refroidir un objet, produire une lumière). Portée : quelques mètres. Coût : normal. Limite : aucun effet de combat sérieux. Puissance de référence : 30. Le contrôle est propre à chaque personnage. Bloquée par l'Anankrithe."
+  },
+  "magie-avancee": {
+    "titre": "Magie avancée",
+    "texte": "magie utilitaire spécifique d'Eukosmia (déplacer un objet, téléportation, création complexe, grosse déflagration, soins). Portée : quelques mètres (sauf téléportation). Coût : assez important. Limite : demande une incantation et n'est pas à la portée de tout le monde. Puissance de référence : 45. Le contrôle est propre à chaque personnage. Bloquée par l'Anankrithe."
+  }
+}
